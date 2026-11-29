@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-11-29T07:55:28.108589+00:00",
+  "checked_utc": "2026-11-29T18:14:22.275263+00:00",
   "scope": "GitHub runner only; not Link3 Broadband or IPTV Pro",
   "main_playlist_changed": false,
   "channels_expected": [
@@ -36,7 +36,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.8,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -52,7 +52,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.8,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -84,7 +84,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.8,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -100,7 +100,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.8,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -116,7 +116,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 4.2,
+      "elapsed_seconds": 4.5,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -132,7 +132,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 5.3,
+      "elapsed_seconds": 4.9,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -148,7 +148,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.8,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -164,7 +164,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 5.3,
+      "elapsed_seconds": 4.9,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     }
   ],
