@@ -1,6 +1,6 @@
 {
-  "created_utc": "2026-10-27",
-  "purpose": "Find NEW Bengali animated/cartoon channels. Only add after decoded moving video. Audio language, actual animated programming and user Link3 reliability require separate check. Never add same stream from different mirrors or existing Main channels.",
+  "created_utc": "2026-12-02T00:00:00Z",
+  "purpose": "Find NEW Bengali animated/cartoon channels. Only add after decoded moving video. Audio language, actual animated programming and user Link3 reliability require separate check. Never add same stream from different mirrors or existing Main channels. Additional non-BDIX public Jio/Tata Play direct-TS candidates added for media/audio/resolution inspection; no Main playlist changes.",
   "sources": [
     {
       "program": "Nikki",
@@ -89,6 +89,46 @@
       "category": "Dedicated cartoon; Bengali audio unknown",
       "eligible": true,
       "source": "sm-monirulislam/SM-IPTV Cartoon.m3u"
+    },
+    {
+      "program": "Disney HD Hindi",
+      "label": "Tata Play Disney India Hindi direct TS",
+      "url": "https://tplay.dinesh29.com.np/live/tataplay-universal/disney/index.ts",
+      "category": "Disney Channel India; Hindi kids channel",
+      "eligible": true,
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "fahadskt/IPTV-Playlists Live: Tata Play channel ts114 Disney, group-title Hindi;Animation;Kids;Cartoons",
+        "freedish2024/personal-project.sr Kids: Tata Play channel ts114 Disney, group-title Hindi;Animation;Kids;Cartoons"
+      ],
+      "source": "Two independent public Tata Play M3U lists; channel ts114, Disney, Hindi group; official Tata Play channel image. Not Disney Junior."
+    },
+    {
+      "program": "Sonic Bangla",
+      "label": "Jio Universal Sonic Bangla direct TS",
+      "url": "https://jio.dinesh29.com.np/live/jio-universal/sonic-bangla/index.ts",
+      "category": "Bengali cartoon channel",
+      "eligible": true,
+      "expected_audio": "bn",
+      "identity_sources": [
+        "ABIDHASANIPTV/JIO_CINEMA jio_cinema.m3u: Jio ID 1345 Sonic Bangla, Bengali group, official Jio logo",
+        "Junan02/bdiptvtest check ok.m3u: Jio ID 1345 Sonic Bangla, official Jio Sonic Bangla logo"
+      ],
+      "source": "Two independent public Jio M3U lists; global Jio universal host, direct MPEG-TS."
+    },
+    {
+      "program": "Sonic Hindi",
+      "label": "Jio Universal Sonic Hindi direct TS",
+      "url": "https://jio.dinesh29.com.np/live/jio-universal/sonic-hindi/index.ts",
+      "category": "Hindi cartoon channel",
+      "eligible": true,
+      "expected_audio": "hi",
+      "identity_sources": [
+        "freedish2024/personal-project.sr All bangla mcd.m3u: Sonic Nickelodeon Tata/Jio feed, Hindi group",
+        "Zahidsdlbd/jio mix.m3u8: Jio Sonic Hindi ID 815, official Sonic Hindi logo"
+      ],
+      "source": "Public Jio universal M3U stream; non-BDIX Nepal-hosted relay. Verify Hindi audio metadata; do not infer from channel name alone."
     }
   ]
 }
