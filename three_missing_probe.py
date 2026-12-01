@@ -11,7 +11,7 @@ import re
 import subprocess
 import urllib.parse
 from pathlib import Path
-from update import fetch_hls_bytes, allowed, direct_media_ok
+from update import fetch_hls_bytes, allowed, direct_media_ok, request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
@@ -219,13 +219,6 @@ CANDIDATES = [
         "evidence": "github.com/skmasum98/IPTV - Sonic Bangla label",
         "expected_audio": "bn",
     },
-    {
-        "channel": "Sonic Bangla",
-        "url": "http://14.102.123.50:5001/live/1345.m3u",
-        "evidence": "github.com/RhqAB/TV - Sonic Bangla label and channel id 1345",
-        "expected_audio": "bn",
-    },
-
     # 2026-10-25: Independently listed on public GitHub M3U files, all
     # read-only probes. Not user-confirmed; no changes to the main playlist.
     {"channel":"Disney HD Hindi",
@@ -269,6 +262,64 @@ CANDIDATES = [
     # 2026-10-28 newly discovered public playlist links, independent HLS segment and audio-metadata tests only.
     {"channel":"Sonic Hindi","url":"https://keralamaxtv.com/vt/stream.m3u8?id=Sonic_Nickelodeon","evidence":"github.com/freedish2024/personal-project.sr Allinkids.Com, labeled Sonic; Hindi not independently confirmed","expected_audio":"hi"},
     {"channel":"Sonic Bangla","url":"https://mhdtv.co.in/jio/app/live/1345/Sonic_Bangla/index.m3u8","evidence":"github.com/Hasibfy37/Iptv Final.m3u, explicitly Sonic Bangla 1345","expected_audio":"bn"},
+
+    # 2026-12-02: fresh public non-BDIX-oriented endpoints plus the existing
+    # user-confirmed Disney Main pin as a quality/identity baseline.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://ranapkz.site/TATABD/play.php?id=167551&format=.m3u8",
+        "evidence": "Existing Main pin; user confirmed Link3 playback with RANAPK User-Agent. Public lists map ID 167551 to Disney Channel India (not Disney Junior); this run must still verify Hindi audio and >=720p.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "user_verified_link3": True,
+        "already_published": True,
+        "identity_sources": [
+            "github.com/moajzim47/moajzimofficials: Disney HD, ID 167551, RANAPK player header",
+            "github.com/rbhanwala/tv: Disney Channel India (not Disney Junior), ID 167551",
+        ],
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://116.90.120.149:8000/play/a11r/index.m3u8",
+        "evidence": "github.com/whytechofficial/FliXtended assets/live_tv/ganga.m3u explicitly labels Disney Channel India HD; tvg-id DisneyChannelIndiaHD.ta@HD. Audio language must be checked; reject if Tamil or unknown.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/whytechofficial/FliXtended: Disney Channel India HD",
+            "github.com/Xenon-V/iptv: DisneyChannel.in@HD mapping and official Disney Channel HD logo",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://70.39.83.58:8278/sonichindikdin/playlist.m3u8",
+        "evidence": "github.com/Sonuiptvnew/Sonuiptvnew sonuiptv-kids.m3u explicitly labels Sonic Hindi and uses the Jio Sonic Hindi logo. Host 70.39.83.0/24 is announced by AS46844 PNAP-CHG FDCS (US hosting), not a Bangladesh BDIX prefix.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Sonuiptvnew/Sonuiptvnew: exact URL labelled Sonic Hindi with Jio Sonic Hindi logo",
+            "github.com/nepalicana/iptv: Jio channel ID 815 mapped to Sonic Hindi with official Jio logo",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://103.151.60.162:2122/play/a02v/index.m3u8?hls",
+        "evidence": "iptv-org/iptv streams/in.m3u lists this as Sonic (576p); a separate public Xenon-V/iptv list maps Sonic.in@SD. Hindi audio is not assumed and must be confirmed by stream metadata.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/iptv-org/iptv streams/in.m3u: Sonic (576p)",
+            "github.com/Xenon-V/iptv india_us.m3u8: Sonic.in@SD and official Sonic logo",
+        ],
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://madplay.live/hls/jiotv/stream.php?id=1345&e=.m3u8",
+        "evidence": "github.com/Mrlivetv/Fredlix playlist.html publishes the public Jio 1345 relay; independent public Jio playlists map channel ID 1345 to Sonic Bangla/Bengali. The same host's ID 815 route previously timed out, so this distinct ID/path must pass fresh checks.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Mrlivetv/Fredlix: public Jio ID 1345 relay",
+            "github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8: ID 1345 Sonic Bangla, Bengali group, official Jio logo",
+        ],
+    },
+
 ]
 
 def is_media_fragment(data):
@@ -279,12 +330,24 @@ def is_media_fragment(data):
         return True
     return False
 
+def normalise_language(value):
+    value = str(value or "").strip().lower().replace("_", "-").split("-", 1)[0]
+    return {
+        "hin": "hi", "hindi": "hi",
+        "ben": "bn", "beng": "bn", "bengali": "bn", "bangla": "bn",
+    }.get(value, value)
+
+
 def test(entry):
     result = {**entry, "manifest_ok": False, "media_segment_verified": False,
-              "advertised_max_height": 0, "advertised_audio_languages": [],
+              "advertised_max_height": 0, "verified_video_height": 0,
+              "advertised_audio_languages": [], "ffprobe_audio_languages": [],
+              "decoded_video_height": 0, "video_decode_ok": False,
+              "identity_evidence_count": len(set(entry.get("identity_sources", []))),
               "channel_identity_verified": False, "hindi_or_bangla_audio_verified": False,
-              "link3_verified": False, "publish_eligible": False,
-              "note": "GitHub runner-only test. Playlist is unchanged."}
+              "link3_verified": bool(entry.get("user_verified_link3", False)),
+              "publish_eligible": False,
+              "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback."}
     current = entry["url"]
     if not allowed(current):
         result["error"] = "URL excluded by existing source-safety filter"
@@ -306,8 +369,9 @@ def test(entry):
                 if line.startswith("#EXT-X-MEDIA:") and "TYPE=AUDIO" in line:
                     m = re.search(r'LANGUAGE="([^"]+)"', line, re.I)
                     if m:
-                        languages.add(m.group(1).lower())
+                        languages.add(normalise_language(m.group(1)))
             result["advertised_audio_languages"] = sorted(languages)
+            result["hindi_or_bangla_audio_verified"] = entry["expected_audio"] in languages
             if "#EXT-X-STREAM-INF" in text:
                 variants = []
                 for i, line in enumerate(lines[:-1]):
@@ -341,24 +405,86 @@ def test(entry):
             # or channel identity. Never publish automatically from ffprobe.
             if result["media_segment_verified"]:
                 try:
-                    command = ["ffprobe", "-v", "error", "-rw_timeout", "5000000",
-                               "-probesize", "300000", "-analyzeduration", "1200000",
-                               "-show_entries", "stream=codec_type,codec_name,width,height:stream_tags=language,title",
-                               "-of", "json", entry["url"]]
-                    proc = subprocess.run(command, capture_output=True, text=True, timeout=18, check=False)
+                    headers = request_headers(entry["url"], 24000)
+                    command = ["ffprobe", "-v", "error", "-rw_timeout", "8000000"]
+                    if headers.get("User-Agent"):
+                        command.extend(["-user_agent", headers["User-Agent"]])
+                    extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
+                    if extra_headers:
+                        command.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+                    command.extend([
+                        "-probesize", "500000", "-analyzeduration", "2000000",
+                        "-show_entries", "stream=codec_type,codec_name,width,height:stream_tags=language,title,service_name,handler_name",
+                        "-of", "json", entry["url"],
+                    ])
+                    proc = subprocess.run(command, capture_output=True, text=True, timeout=24, check=False)
                     if proc.returncode == 0 and proc.stdout.strip():
                         details = json.loads(proc.stdout)
-                        result["ffprobe_streams"] = details.get("streams", [])[:8]
+                        streams = details.get("streams", [])[:8]
+                        result["ffprobe_streams"] = streams
+                        audio_languages = {
+                            normalise_language(stream.get("tags", {}).get("language"))
+                            for stream in streams
+                            if stream.get("codec_type") == "audio" and stream.get("tags", {}).get("language")
+                        }
+                        result["ffprobe_audio_languages"] = sorted(audio_languages)
+                        result["hindi_or_bangla_audio_verified"] = (
+                            entry["expected_audio"] in (languages | audio_languages)
+                        )
+                        heights = [
+                            int(stream.get("height", 0))
+                            for stream in streams
+                            if stream.get("codec_type") == "video" and str(stream.get("height", "")).isdigit()
+                        ]
+                        result["decoded_video_height"] = max(heights, default=0)
+                        result["verified_video_height"] = max(
+                            result["advertised_max_height"], result["decoded_video_height"]
+                        )
                     else:
                         result["ffprobe_error"] = (proc.stderr or "ffprobe returned no stream data")[:200]
+                    # Decode one actual video frame; manifest and segment bytes alone
+                    # do not prove that the media payload is decodable.
+                    decode = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", "8000000"]
+                    if headers.get("User-Agent"):
+                        decode.extend(["-user_agent", headers["User-Agent"]])
+                    if extra_headers:
+                        decode.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+                    decode.extend(["-i", entry["url"], "-map", "0:v:0", "-frames:v", "1", "-f", "null", "-"])
+                    decoded = subprocess.run(decode, capture_output=True, text=True, timeout=28, check=False)
+                    result["video_decode_ok"] = decoded.returncode == 0
+                    if not result["video_decode_ok"]:
+                        result["video_decode_error"] = (decoded.stderr or "video frame decode failed")[-220:]
                 except Exception as exc:
                     result["ffprobe_error"] = type(exc).__name__ + ": " + str(exc)[:160]
-            if entry.get("min_height") and result["advertised_max_height"] < entry["min_height"]:
-                result["note"] += " Disney HD requirement not verified."
+            identity_sources = list(dict.fromkeys(entry.get("identity_sources", [])))
+            result["identity_evidence_sources"] = identity_sources
+            result["identity_evidence_count"] = len(identity_sources)
+            # Require two independent public source mappings plus matching
+            # stream-language metadata. Labels alone never verify audio.
+            result["channel_identity_verified"] = (
+                result["identity_evidence_count"] >= 2
+                and result["hindi_or_bangla_audio_verified"]
+            )
+            result["verified_video_height"] = max(
+                result["advertised_max_height"], result["decoded_video_height"]
+            )
+            height_ok = (
+                not entry.get("min_height")
+                or result["verified_video_height"] >= entry["min_height"]
+            )
+            result["publish_eligible"] = bool(
+                result["media_segment_verified"]
+                and result["video_decode_ok"]
+                and result["channel_identity_verified"]
+                and result["hindi_or_bangla_audio_verified"]
+                and height_ok
+            )
+            if entry.get("min_height") and not height_ok:
+                result["note"] += " Disney HD >=720p requirement not verified."
             if not result["media_segment_verified"]:
                 result["note"] += " No valid MPEG-TS/fMP4 fragment fetched."
-            # Channel identity requires independently inspected video/audio or
-            # an authenticated provider mapping, not merely a public M3U label.
+            if result["publish_eligible"]:
+                result["note"] += " Runner media, frame-decode, two-source identity and audio-language gates passed; Link3 playback is still unverified."
             return result
         result["error"] = "Nested HLS manifest depth exceeded"
     except Exception as exc:
