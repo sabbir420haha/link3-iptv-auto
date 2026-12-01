@@ -263,7 +263,7 @@ CANDIDATES = [
     {"channel":"Sonic Hindi","url":"https://keralamaxtv.com/vt/stream.m3u8?id=Sonic_Nickelodeon","evidence":"github.com/freedish2024/personal-project.sr Allinkids.Com, labeled Sonic; Hindi not independently confirmed","expected_audio":"hi"},
     {"channel":"Sonic Bangla","url":"https://mhdtv.co.in/jio/app/live/1345/Sonic_Bangla/index.m3u8","evidence":"github.com/Hasibfy37/Iptv Final.m3u, explicitly Sonic Bangla 1345","expected_audio":"bn"},
 
-    # 2026-12-02: fresh public non-BDIX-oriented endpoints plus the existing
+    # 2026-12-02 run: fresh public non-BDIX-oriented endpoints plus the existing
     # user-confirmed Disney Main pin as a quality/identity baseline.
     {
         "channel": "Disney HD Hindi",
@@ -411,7 +411,7 @@ def test(entry):
                         command.extend(["-user_agent", headers["User-Agent"]])
                     extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
                     if extra_headers:
-                        command.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+                        command.extend(["-headers", "".join(f"{k}: {v}\r\n" for k, v in extra_headers.items())])
                     command.extend([
                         "-probesize", "500000", "-analyzeduration", "2000000",
                         "-show_entries", "stream=codec_type,codec_name,width,height:stream_tags=language,title,service_name,handler_name",
@@ -448,7 +448,7 @@ def test(entry):
                     if headers.get("User-Agent"):
                         decode.extend(["-user_agent", headers["User-Agent"]])
                     if extra_headers:
-                        decode.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+                        decode.extend(["-headers", "".join(f"{k}: {v}\r\n" for k, v in extra_headers.items())])
                     decode.extend(["-i", entry["url"], "-map", "0:v:0", "-frames:v", "1", "-f", "null", "-"])
                     decoded = subprocess.run(decode, capture_output=True, text=True, timeout=28, check=False)
                     result["video_decode_ok"] = decoded.returncode == 0
