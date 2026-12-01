@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-10-27T14:16:20.296619+00:00",
+  "checked_utc": "2026-12-01T23:59:59.303232+00:00",
   "notes": "Video frames and audio presence do not prove Bengali spoken language, animated content, stable 24/7 availability or rights. All user added feeds stay TEST only.",
   "results": [
     {
@@ -98,7 +98,7 @@
       "frames": 0,
       "distinct": 0,
       "audio": false,
-      "error": "[Errno 111] Connection refused: 'http://14.102.123.50:5001/live/1345.m3u8'"
+      "error": "[Errno 110] Connection timed out: 'http://14.102.123.50:5001/live/1345.m3u8'"
     },
     {
       "program": "Sonic Bangla",
@@ -158,19 +158,70 @@
       "category": "Dedicated cartoon; Bengali audio unknown",
       "eligible": true,
       "source": "sm-monirulislam/SM-IPTV Cartoon.m3u",
-      "opened": true,
-      "moving_video": true,
-      "frames": 8,
-      "distinct": 8,
+      "opened": false,
+      "moving_video": false,
+      "frames": 0,
+      "distinct": 0,
       "audio": false,
-      "audio_languages": [],
-      "streams": [
-        {
-          "codec": "h264",
-          "width": 960,
-          "height": 540
-        }
-      ]
+      "error": "[Errno 5] Input/output error: 'https://live20.bozztv.com/giatvplayout7/giatv-209622/tracks-v1a1/mono.ts.m3u8'"
+    },
+    {
+      "program": "Disney HD Hindi",
+      "label": "Tata Play Disney India Hindi direct TS",
+      "url": "https://tplay.dinesh29.com.np/live/tataplay-universal/disney/index.ts",
+      "category": "Disney Channel India; Hindi kids channel",
+      "eligible": true,
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "fahadskt/IPTV-Playlists Live: Tata Play channel ts114 Disney, group-title Hindi;Animation;Kids;Cartoons",
+        "freedish2024/personal-project.sr Kids: Tata Play channel ts114 Disney, group-title Hindi;Animation;Kids;Cartoons"
+      ],
+      "source": "Two independent public Tata Play M3U lists; channel ts114, Disney, Hindi group; official Tata Play channel image. Not Disney Junior.",
+      "opened": false,
+      "moving_video": false,
+      "frames": 0,
+      "distinct": 0,
+      "audio": false,
+      "error": "[Errno 5] Input/output error: 'https://tplay.dinesh29.com.np/live/tataplay-universal/disney/index.ts'"
+    },
+    {
+      "program": "Sonic Bangla",
+      "label": "Jio Universal Sonic Bangla direct TS",
+      "url": "https://jio.dinesh29.com.np/live/jio-universal/sonic-bangla/index.ts",
+      "category": "Bengali cartoon channel",
+      "eligible": true,
+      "expected_audio": "bn",
+      "identity_sources": [
+        "ABIDHASANIPTV/JIO_CINEMA jio_cinema.m3u: Jio ID 1345 Sonic Bangla, Bengali group, official Jio logo",
+        "Junan02/bdiptvtest check ok.m3u: Jio ID 1345 Sonic Bangla, official Jio Sonic Bangla logo"
+      ],
+      "source": "Two independent public Jio M3U lists; global Jio universal host, direct MPEG-TS.",
+      "opened": false,
+      "moving_video": false,
+      "frames": 0,
+      "distinct": 0,
+      "audio": false,
+      "error": "[Errno 5] Input/output error: 'https://jio.dinesh29.com.np/live/jio-universal/sonic-bangla/index.ts'"
+    },
+    {
+      "program": "Sonic Hindi",
+      "label": "Jio Universal Sonic Hindi direct TS",
+      "url": "https://jio.dinesh29.com.np/live/jio-universal/sonic-hindi/index.ts",
+      "category": "Hindi cartoon channel",
+      "eligible": true,
+      "expected_audio": "hi",
+      "identity_sources": [
+        "freedish2024/personal-project.sr All bangla mcd.m3u: Sonic Nickelodeon Tata/Jio feed, Hindi group",
+        "Zahidsdlbd/jio mix.m3u8: Jio Sonic Hindi ID 815, official Sonic Hindi logo"
+      ],
+      "source": "Public Jio universal M3U stream; non-BDIX Nepal-hosted relay. Verify Hindi audio metadata; do not infer from channel name alone.",
+      "opened": false,
+      "moving_video": false,
+      "frames": 0,
+      "distinct": 0,
+      "audio": false,
+      "error": "[Errno 5] Input/output error: 'https://jio.dinesh29.com.np/live/jio-universal/sonic-hindi/index.ts'"
     }
   ]
 }
