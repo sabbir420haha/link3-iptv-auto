@@ -32,9 +32,12 @@ def _candidate_request_headers(uri, cap):
     if host == "ranapkz.site":
         # The user-confirmed main Disney pin is served only with this UA.
         headers["User-Agent"] = "RANAPK"
-    if host == "cdn.pishow.tv":
+    if host == "cdn.pishow.tv" or host in {"cdn-2.pishow.tv", "cdn-4.pishow.tv"}:
         # Exact ordinary Android UA published beside the Disney HD M3U entry.
         headers["User-Agent"] = "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
+    if host == "homair-tv-production.up.railway.app":
+        path = urllib.parse.urlsplit(uri).path
+        headers["Referer"] = "https://www.yupptv.com/livetv" if path.endswith("/SONIC.m3u8") else "https://www.yupptv.com/"
     return headers
 update_module.request_headers = _candidate_request_headers
 
@@ -1198,6 +1201,32 @@ CANDIDATES = [
             "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo"
         ],
         "source_network_note": "Alternate PiShow CDN host; resolve IP/ASN and verify globally routed non-BDIX before publication."
+    },
+
+
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://homair-tv-production.up.railway.app/api/play/SONIC.m3u8",
+        "evidence": "farhad04/LiveTv-m3u public playlist publishes this exact endpoint as SONIC and supplies the YuppTV Referer; cross-check Jio ID 815 Hindi mapping and verify actual speech/channel.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/farhad04/LiveTv-m3u/KB Live Tv 121 Channel v1.2.m3u: exact endpoint labelled SONIC with source-provided YuppTV Referer",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping",
+            "github.com/theForg8/SomethingOrdinary/Check.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
+        ],
+        "source_network_note": "Railway.app public host; verify resolved IP and returned media-segment host are globally routed and non-BDIX before publication."
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://homair-tv-production.up.railway.app/api/play/Sonic%20(576p).m3u8",
+        "evidence": "farhad04/LiveTv-m3u public playlist publishes this exact 576p Sonic endpoint and supplies the YuppTV Referer; test whether it is the Hindi Sonic feed, not a generic or alternate-language Sonic channel.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/farhad04/LiveTv-m3u/KB Live Tv 121 Channel v1.2.m3u: exact endpoint labelled Sonic (576p) with source-provided YuppTV Referer",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping",
+            "github.com/theForg8/SomethingOrdinary/Check.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
+        ],
+        "source_network_note": "Railway.app public host; verify resolved IP and returned media-segment host are globally routed and non-BDIX before publication."
     },
 
 ]
