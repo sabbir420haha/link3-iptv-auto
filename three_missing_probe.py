@@ -1162,9 +1162,7 @@ CANDIDATES = [
             "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official logo"
         ],
         "source_network_note": "Public Pishow CDN hostname; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
-    }
-
-
+    },
     {
         "channel": "Sonic Bangla",
         "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=1345",
