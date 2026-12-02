@@ -32,6 +32,9 @@ def _candidate_request_headers(uri, cap):
     if host == "ranapkz.site":
         # The user-confirmed main Disney pin is served only with this UA.
         headers["User-Agent"] = "RANAPK"
+    if host == "ranapk.online":
+        # Public OPPLEX source M3U explicitly requires the RANAPK UA.
+        headers["User-Agent"] = "RANAPK"
     if host == "cdn.pishow.tv" or host in {"cdn-2.pishow.tv", "cdn-4.pishow.tv"}:
         # Exact ordinary Android UA published beside the Disney HD M3U entry.
         headers["User-Agent"] = "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
