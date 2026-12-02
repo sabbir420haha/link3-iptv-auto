@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 7,
-  "checked_utc": "2026-12-02T06:30:06.855044+00:00",
+  "skipped_duplicate_or_user_failed": 11,
+  "checked_utc": "2026-12-02T06:46:40.086027+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 138,
+  "candidate_count": 140,
   "verified_media_candidates": 1,
   "speech_checked_candidates": 0,
   "speech_detector": "unavailable",
@@ -2627,7 +2627,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 526: <none>",
+      "error": "ValueError: No readable HLS data: The read operation timed out",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -4304,6 +4304,81 @@
       "identity_evidence_sources": [
         "github.com/sohelkhan812421/boss/SOHELKHAN2025IPTV.m3u: exact URL labelled Sonic Bangla ID 1345",
         "github.com/rkbro23/rk_playlist/JIOTV.m3u: independent Sonic Bangla ID 1345 and Bengali language mapping"
+      ]
+    },
+    {
+      "channel": "Disney HD Hindi",
+      "url": "https://cloud.plus-dns.com/live/88752.m3u8",
+      "evidence": "Two public M3U sources label this exact feed Disney Channel and list Disney Junior separately at 88753. Require Hindi speech, actual India-feed identity and >=720p before publication.",
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "github.com/tahsin-i-naim/iptv/Channel-List-One.m3u: exact feed labelled DISNEY CHANNEL, distinct from NICKELODEON and NICK JR",
+        "github.com/sohelkhan812421/boss/SOHELKHANIPTV2025.m3u: exact feed labelled Disney Channel; Disney Junior separately listed at 88753"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -5] No address associated with hostname>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/tahsin-i-naim/iptv/Channel-List-One.m3u: exact feed labelled DISNEY CHANNEL, distinct from NICKELODEON and NICK JR",
+        "github.com/sohelkhan812421/boss/SOHELKHANIPTV2025.m3u: exact feed labelled Disney Channel; Disney Junior separately listed at 88753"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://14.102.123.50:9080/play/a05z",
+      "evidence": "Independent public M3U lists from Ferdos-Live-Tv, Mrlivetv and Mostak label this exact endpoint SONIC with the Sonic logo. It is not assumed to be Bangla; Bengali speech must be verified.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/Ferdos-Live-Tv/VIP/dd.m3u: exact endpoint labelled SONIC with official Sonic logo",
+        "github.com/Mrlivetv/BD_Playlist_by_-Fredflix1.m3u/index.m3u: exact endpoint labelled SONIC with Sonic logo",
+        "github.com/Mostak840590/BD_Playlist_400-_Channels/index.m3u: independent exact endpoint labelled SONIC"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/Ferdos-Live-Tv/VIP/dd.m3u: exact endpoint labelled SONIC with official Sonic logo",
+        "github.com/Mrlivetv/BD_Playlist_by_-Fredflix1.m3u/index.m3u: exact endpoint labelled SONIC with Sonic logo",
+        "github.com/Mostak840590/BD_Playlist_400-_Channels/index.m3u: independent exact endpoint labelled SONIC"
       ]
     }
   ]
