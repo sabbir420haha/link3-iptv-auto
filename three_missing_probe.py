@@ -883,7 +883,7 @@ CANDIDATES = [
             "github.com/Little-Singham/G/M3U8: exact endpoint, ID 11667, SONIC",
             "github.com/Arsks12/stalker/mixed.m3u: independent ID 11667 labelled SONIC HINDI"
         ]
-    }
+    },
 
 
     # 2026-12-02 additional India-HD Disney candidates from independent public M3U mirrors.
