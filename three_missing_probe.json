@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 3,
-  "checked_utc": "2026-12-01T23:57:07.031011+00:00",
+  "checked_utc": "2026-12-02T00:00:25.521428+00:00",
   "scope": "GitHub Actions network, NOT Link3. No channel identities confirmed.",
   "candidate_count": 113,
   "verified_media_candidates": 2,
@@ -195,7 +195,7 @@
       "link3_verified": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error"
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden"
     },
     {
       "channel": "Disney HD Hindi",
