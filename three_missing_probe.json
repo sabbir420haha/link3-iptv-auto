@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 6,
-  "checked_utc": "2026-12-02T00:26:35.882350+00:00",
+  "checked_utc": "2026-12-02T00:30:33.417474+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 123,
   "verified_media_candidates": 2,
@@ -1292,7 +1292,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 522: <none>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2837,7 +2837,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 522: <none>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact Disney Channel endpoint; Disney Junior is a separate entry",
@@ -2905,7 +2905,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 522: <none>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Hindi id and official channel logo",
@@ -3001,7 +3001,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 522: <none>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Bangla id and official channel logo",
