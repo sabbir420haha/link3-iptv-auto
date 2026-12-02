@@ -1228,6 +1228,32 @@ CANDIDATES = [
         "source_network_note": "Railway.app public host; verify resolved IP and returned media-segment host are globally routed and non-BDIX before publication."
     },
 
+
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://live.balajibroadband.com:3500/live/815.m3u8",
+        "evidence": "moajzimofficials public M3U lists this exact URL among alternatives under 112.SONIC; Jio ID 815 independently maps to Sonic Hindi/Hindi. Verify actual stream and language.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/moajzim47/moajzimofficials/It's-Unique-Hexa-MoAj-STREAMZ-PLAY.M3U: exact URL listed under 112.SONIC",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping",
+            "github.com/theForg8/SomethingOrdinary/Check.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
+        ],
+        "source_network_note": "Balaji Broadband is a Mumbai, India ISP (AS134047); verify live subdomain resolves within its India ASN before publication."
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
+        "evidence": "SM-IPTV and independent public M3Us publish this exact URL as Sonic Bangla with its official logo; Jio ID 1345 independently maps to Bengali Sonic Bangla.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/sm-monirulislam/SM-IPTV/Cartoon.m3u: exact URL labelled Sonic Bangla with official logo",
+            "github.com/robiroy11/My-iptv/m3u: exact URL independently labelled Sonic Bangla",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "Balaji Broadband is a Mumbai, India ISP (AS134047); verify live subdomain resolves within its India ASN before publication."
+    },
+
 ]
 
 def is_media_fragment(data):
