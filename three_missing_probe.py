@@ -1301,6 +1301,11 @@ def test(entry):
         languages = set()
         for _ in range(4):
             body, _ = fetch_hls_bytes(current, 24000, 9)
+            manifest_host = urllib.parse.urlsplit(current).hostname
+            if manifest_host:
+                result.setdefault("manifest_hosts", [])
+                if manifest_host not in result["manifest_hosts"]:
+                    result["manifest_hosts"].append(manifest_host)
             text = body.decode("utf-8-sig", "replace")
             if "#EXTM3U" not in text[:500]:
                 result["error"] = "No HLS manifest"
@@ -1334,6 +1339,20 @@ def test(entry):
                 result["error"] = "No media-segment entries"
                 return result
             fragments = [urllib.parse.urljoin(current, x) for x in lines if not x.startswith("#")]
+            segment_hosts = sorted({
+                urllib.parse.urlsplit(uri).hostname
+                for uri in fragments
+                if urllib.parse.urlsplit(uri).hostname
+            })
+            result["media_segment_hosts"] = segment_hosts
+            result["media_segment_host_ips"] = {}
+            for segment_host in segment_hosts:
+                try:
+                    result["media_segment_host_ips"][segment_host] = sorted({
+                        item[4][0] for item in socket.getaddrinfo(segment_host, None, type=socket.SOCK_STREAM)
+                    })
+                except Exception as exc:
+                    result["media_segment_host_ips"][segment_host] = ["DNS_ERROR: " + type(exc).__name__]
             for uri in reversed(fragments[-3:]):
                 try:
                     fragment, ctype = fetch_hls_bytes(uri, 8192, 9)
