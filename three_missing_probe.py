@@ -1174,6 +1174,32 @@ CANDIDATES = [
         "source_network_note": "Cloudflare Workers edge is globally routed; verify returned media-segment host/path does not expose a Bangladesh-only/BDIX origin before publication."
     },
 
+
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://cdn-2.pishow.tv/live/1622/master.m3u8",
+        "evidence": "Alternate public PiShow CDN host for channel ID 1622, derived from the same exact Disney Channel HD India M3U mapping; test-only until the actual feed proves Hindi audio and >=720p.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/m3u-iptv/live/index.m3u: exact PiShow channel ID 1622 labelled DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
+            "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo"
+        ],
+        "source_network_note": "Alternate PiShow CDN host; resolve IP/ASN and verify globally routed non-BDIX before publication."
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://cdn-4.pishow.tv/live/1622/master.m3u8",
+        "evidence": "Alternate public PiShow CDN host for channel ID 1622, derived from the same exact Disney Channel HD India M3U mapping; test-only until the actual feed proves Hindi audio and >=720p.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/m3u-iptv/live/index.m3u: exact PiShow channel ID 1622 labelled DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
+            "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo"
+        ],
+        "source_network_note": "Alternate PiShow CDN host; resolve IP/ASN and verify globally routed non-BDIX before publication."
+    },
+
 ]
 
 def is_media_fragment(data):
