@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 15,
-  "checked_utc": "2026-12-02T12:24:07.536107+00:00",
+  "skipped_duplicate_or_user_failed": 16,
+  "checked_utc": "2026-12-02T12:34:08.993885+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 150,
+  "candidate_count": 153,
   "verified_media_candidates": 1,
   "speech_checked_candidates": 0,
   "speech_detector": "unavailable",
@@ -34,7 +34,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -150,7 +150,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -386,7 +386,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -1408,7 +1408,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2064,7 +2064,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2415,7 +2415,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2533,7 +2533,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2562,7 +2562,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2685,7 +2685,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -3383,7 +3383,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix: public Jio ID 1345 relay",
@@ -4299,7 +4299,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/sohelkhan812421/boss/SOHELKHAN2025IPTV.m3u: exact URL labelled Sonic Bangla ID 1345",
@@ -4738,6 +4738,120 @@
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: direct Sonic Bangla backup HLS URL"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://hiskidxd.com/T5/JIOTV/app/live.php?id=815&e=.m3u8",
+      "evidence": "Fresh public Jio M3U maps ID 815 to Sonic Hindi with official Jio logo; require decoded Hindi audio and usable HLS segments.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Hindi with official Jio Sonic Hindi logo",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 maps to Sonic Hindi/Hindi",
+        "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Hindi with official Jio Sonic Hindi logo",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 maps to Sonic Hindi/Hindi",
+        "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://hiskidxd.com/T5/JIOTV/app/live.php?id=1345&e=.m3u8",
+      "evidence": "Fresh public Jio M3U maps ID 1345 to Sonic Bangla with official Jio logo; require decoded Bengali audio and usable HLS segments.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Bangla with official Jio Sonic Bangla logo",
+        "github.com/Maxmentor/Max-LiveTv-Web/master-playlist.m3u: Jio ID 1345 maps to Sonic Bangla, Bengali",
+        "github.com/Bhavesh0a/index2/Index2.html: Jio ID 1345 maps to Sonic Bangla, Bengali"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Bangla with official Jio Sonic Bangla logo",
+        "github.com/Maxmentor/Max-LiveTv-Web/master-playlist.m3u: Jio ID 1345 maps to Sonic Bangla, Bengali",
+        "github.com/Bhavesh0a/index2/Index2.html: Jio ID 1345 maps to Sonic Bangla, Bengali"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://fifabangladesh2-xyz-ekkj.spidy.online/VHOD/NEW/go.php?id=Sonic_Nickelodeon_voot_MOB",
+      "evidence": "Fresh public M3U labels this public endpoint Sonic Hindi; endpoint must return readable HLS and actual Hindi audio before it can qualify.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/Shaharum1010/Cartoon-channel-/Shaharum: exact endpoint labelled Sonic Hindi",
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: Jio ID 815 maps to Sonic Hindi",
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: explicit Hindi audio track for Sonic Nickelodeon"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/Shaharum1010/Cartoon-channel-/Shaharum: exact endpoint labelled Sonic Hindi",
+        "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: Jio ID 815 maps to Sonic Hindi",
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: explicit Hindi audio track for Sonic Nickelodeon"
       ]
     }
   ]
