@@ -944,7 +944,7 @@ CANDIDATES = [
             "github.com/arshdeep1112/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 815 Sonic Hindi/Hindi mapping and official logo",
             "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
         ],
-        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN."
+        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN.",
         "network_verified_non_bdix": True,
     },
     {
@@ -957,7 +957,8 @@ CANDIDATES = [
             "github.com/arshdeep1112/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo",
             "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
         ],
-        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN."
+        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN.",
+        "network_verified_non_bdix": True,
     },
     {
         "channel": "Sonic Hindi",
@@ -969,7 +970,7 @@ CANDIDATES = [
             "github.com/aks2312/OIJ/Jiotry: exact HLS endpoint labelled Sonic Nickeloden",
             "github.com/Sonuiptvnew/Sonuiptvnew/sonuiptvjunennew.m3u: exact HLS endpoint labelled Sonic"
         ],
-        "source_network_note": "144.217.70.181 is announced by AS16276 OVH SAS, Canada; globally routed, non-BDIX."
+        "source_network_note": "144.217.70.181 is announced by AS16276 OVH SAS, Canada; globally routed, non-BDIX.",
         "network_verified_non_bdix": True,
     },
     {
@@ -1018,7 +1019,7 @@ CANDIDATES = [
             "github.com/Iptvbdfree/DHAKA-FLIX/Tv.m3u: exact endpoint independently labelled Sonic_Bangla",
             "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
         ],
-        "source_network_note": "103.139.171.0/24 is announced by AS138311 Limerick Technologies Pvt Ltd, India; non-BDIX."
+        "source_network_note": "103.139.171.0/24 is announced by AS138311 Limerick Technologies Pvt Ltd, India; non-BDIX.",
         "network_verified_non_bdix": True,
     },
 
