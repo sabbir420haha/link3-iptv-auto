@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: link3-three-missing-probe
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   probe:
@@ -30,8 +30,10 @@ jobs:
           git reset --hard origin/main
       - name: Install FFmpeg and FFprobe for media checks
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
           ffprobe -version | head -n 1
           ffmpeg -version | head -n 1
       - name: Install optional speech-language detector
