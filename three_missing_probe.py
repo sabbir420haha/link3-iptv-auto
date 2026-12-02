@@ -945,6 +945,7 @@ CANDIDATES = [
             "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
         ],
         "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN."
+        "network_verified_non_bdix": True,
     },
     {
         "channel": "Sonic Bangla",
@@ -969,6 +970,7 @@ CANDIDATES = [
             "github.com/Sonuiptvnew/Sonuiptvnew/sonuiptvjunennew.m3u: exact HLS endpoint labelled Sonic"
         ],
         "source_network_note": "144.217.70.181 is announced by AS16276 OVH SAS, Canada; globally routed, non-BDIX."
+        "network_verified_non_bdix": True,
     },
     {
         "channel": "Sonic Bangla",
@@ -1017,6 +1019,7 @@ CANDIDATES = [
             "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
         ],
         "source_network_note": "103.139.171.0/24 is announced by AS138311 Limerick Technologies Pvt Ltd, India; non-BDIX."
+        "network_verified_non_bdix": True,
     },
 
 
@@ -1456,6 +1459,7 @@ def main():
             not row.get("min_height")
             or row.get("verified_video_height", 0) >= row["min_height"]
         )
+        row["network_verified_non_bdix"] = bool(row.get("network_verified_non_bdix", False))
         row["publish_eligible"] = bool(
             row.get("media_segment_verified")
             and row.get("video_decode_ok")
@@ -1464,6 +1468,7 @@ def main():
             and row.get("hindi_or_bangla_audio_verified")
             and not row.get("language_evidence_conflict")
             and height_ok
+            and row["network_verified_non_bdix"]
         )
         if row["publish_eligible"]:
             publish_ready += 1
@@ -1479,6 +1484,7 @@ def main():
         "speech_checked_candidates": len(speech_rows),
         "speech_detector": speech_detector,
         "publish_eligible_candidates": publish_ready,
+        "network_verified_non_bdix_candidates": sum(bool(x.get("network_verified_non_bdix")) for x in results),
         "publication_authorized": False,
         "candidates": results,
     }
