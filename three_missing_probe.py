@@ -885,6 +885,35 @@ CANDIDATES = [
         ]
     }
 
+
+    # 2026-12-02 additional India-HD Disney candidates from independent public M3U mirrors.
+    # Disney Junior and Disney International HD have separate IDs; require the exact DisneyChannel.in@HD
+    # feed, >=720p decoded video and Hindi audio before considering any publication.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://66.102.126.10:8000/play/a013/index.m3u8",
+        "evidence": "Multiple public M3Us label this exact endpoint Disney Channel (India) HD 1080p; Hindi audio still must be proven.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Raul824/music_m3u/in-iptv-playlist.m3u8: exact URL, DisneyChannel.in@HD, Disney Channel (India) HD 1080p",
+            "github.com/omkaarsavant/iptv/iptv.m3u: independent exact URL and DisneyChannel.in@HD 1080p",
+            "github.com/MehmanDadashov/aura-iptv/playlists/kids.m3u: exact URL, Disney Channel India HD 1080p, separate Disney Junior"
+        ]
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://66.102.120.18:8000/play/a013/index.m3u8",
+        "evidence": "Independent public M3Us label this endpoint Disney Channel India HD 1080p, with Disney Junior on a separate stream ID.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Arivunidhi-S/PersonalPortfolio/mu3/4: exact URL, tvg-id DisneyChannel.in@HD, Disney Channel HD",
+            "github.com/rakeshnirzari1/parimaltv/india_working_channels.m3u: exact URL, DisneyChannel.in@HD 1080p and separate Disney International HD",
+            "github.com/SajadTroy/openstream/streams/in.m3u: exact URL, DisneyChannel.in@HD 1080p and separate Disney Junior"
+        ]
+    },
+
 ]
 
 def is_media_fragment(data):
