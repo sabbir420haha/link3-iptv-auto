@@ -197,7 +197,13 @@ CANDIDATES = [
     {"channel":"Disney HD Hindi","url":"https://sambhavilove1769.000webhostapp.com/Denver/Dhoom.php?id=11385","evidence":"github.com/infinitytechcmp/msx tataplay.m3u; labeled IN: DISNEY CHANNEL HINDI HD, unverified","expected_audio":"hi","min_height":720},
     {"channel":"Sonic Hindi","url":"https://madplay.live/jiotv/app/live/815/null/index.m3u8","evidence":"github.com/hasanmamunctg/hasanmamunctg manik; Jio ID 815 explicitly Sonic Hindi","expected_audio":"hi"},
     {"channel":"Sonic Hindi","url":"https://madplay.live/player/jiotv.php?id=sonic_Hindi_MOB/Fallback/index.m3u8","evidence":"github.com/tvs6/livetv; explicitly Sonic Hindi channel ID","expected_audio":"hi"},
-    {"channel":"Sonic Bangla","url":"https://serverbackupchannel.xyz/jiotvchannel/app/live/1345/Sonic_Bangla/index.m3u8","evidence":"github.com/Hasibfy37/Iptv Final.m3u; explicitly Sonic Bangla","expected_audio":"bn"},
+    {"channel":"Sonic Bangla","url":"https://serverbackupchannel.xyz/jiotvchannel/app/live/1345/Sonic_Bangla/index.m3u8",
+     "evidence":"Public M3U exposes a JioTV channel-ID 1345 relay; probe separately and do not assume it is usable.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/Hasibfy37/Iptv/Final.m3u: exact URL path and channel label Sonic Bangla",
+       "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: JioTV Sonic Bangla channel ID and official logo"
+     ]},
     {"channel":"Sonic Bangla","url":"https://jiotv.nayeemparvez.workers.dev/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8","evidence":"github.com/freedish2024/personal-project.sr Kids; explicitly Sonic Bangla MOB","expected_audio":"bn"},
     {"channel":"Sonic Bangla","url":"http://103.135.208.14/live/ibox/bd/58.m3u8","evidence":"github.com/fahadskt/IPTV-Playlists Old/IBOX TV; explicitly Sonic Bangla; may be BDIX-only","expected_audio":"bn"},
     {"channel":"Sonic Bangla","url":"https://madplay.live/jiotv/app/live/1345/null/index.m3u8","evidence":"github.com/hasanmamunctg/hasanmamunctg manik; Jio ID 1345 explicitly Sonic Bangla","expected_audio":"bn"},
@@ -225,16 +231,26 @@ CANDIDATES = [
     # read-only probes. Not user-confirmed; no changes to the main playlist.
     {"channel":"Disney HD Hindi",
      "url":"https://live.dinesh29.com.np/stream/jiotvplus/disneychannel/master.m3u8",
-     "evidence":"github.com/channeliptv0/IPTV Master/jiotvplus.m3u.m3u8; explicitly Disney Channel (not Disney Junior), but Hindi/HD unknown",
-     "expected_audio":"hi","min_height":720},
+     "evidence":"Three independent public M3U sources map this exact JioTV+ endpoint to Disney Channel and list Disney Junior separately; verify Hindi audio and >=720p.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact Disney Channel endpoint; Disney Junior is a separate entry",
+       "github.com/MohitSK/merateevee/dinesh29-assorted: exact Disney Channel endpoint; Disney Junior is a separate entry",
+       "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: exact endpoint with separate Disney Channel and Disney Junior logos"
+     ]},
     {"channel":"Disney HD Hindi",
      "url":"https://web.cwabdtv.eu.org/live/disnepchannel/index.m3u8",
      "evidence":"github.com/tvbd/m3uplayer tplay/main.js; Disney server alternative, identity/language/HD unconfirmed",
      "expected_audio":"hi","min_height":720},
     {"channel":"Sonic Hindi",
      "url":"https://live.dinesh29.com.np/stream/jiotvplus/sonichindi/master.m3u8",
-     "evidence":"github.com/hardiksaini10/rdp nash.m3u; explicitly Sonic Hindi",
-     "expected_audio":"hi"},
+     "evidence":"Three independent public M3U lists identify this exact JioTV+ endpoint as Sonic Hindi; retry with longer timeout.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Hindi id and official channel logo",
+       "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Hindi id and official channel logo",
+       "github.com/hardiksaini10/rdp/nash.m3u: exact URL and Sonic Hindi channel logo"
+     ]},
     {"channel":"Sonic Hindi",
      "url":"https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=sonic_Hindi&q=800&e=junk.m3u8",
      "evidence":"github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8; Sonic Hindi Jio 815",
@@ -245,8 +261,13 @@ CANDIDATES = [
      "expected_audio":"hi"},
     {"channel":"Sonic Bangla",
      "url":"https://live.dinesh29.com.np/stream/jiotvplus/sonicbangla/master.m3u8",
-     "evidence":"github.com/channeliptv0/IPTV Master/jiotvplus.m3u.m3u8; explicitly Sonic Bangla",
-     "expected_audio":"bn"},
+     "evidence":"Three independent public M3U lists identify this exact JioTV+ endpoint as Sonic Bangla; retry with longer timeout.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Bangla id and official channel logo",
+       "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Bangla id and official channel logo",
+       "github.com/Raisanbd/moive-rplex/toffee.m3u: exact URL and Sonic Bangla channel artwork"
+     ]},
     {"channel":"Sonic Bangla",
      "url":"https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=Sonic_Bangla&q=800&e=junk.m3u8",
      "evidence":"github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8; Sonic Bangla Jio 1345",
@@ -416,6 +437,35 @@ CANDIDATES = [
         ],
     },
 
+    {"channel":"Sonic Hindi","url":"https://jcevents.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
+     "evidence":"Fresh public JioCinema catalog and M3U sources identify this exact endpoint as Sonic, Hindi; old expired cookie headers are intentionally omitted.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/ttoor5/discoveryplus/jc.json: exact JCHLS URL, Sonic name, Hindi language and official Sonic artwork",
+       "github.com/MohammadKobirShah/KobirIPTV: exact JCHLS URL, tvg-id 815, Hindi language and official Sonic artwork"
+     ]},
+    {"channel":"Sonic Hindi","url":"https://prod-sports-hin-fa.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
+     "evidence":"Alternative JioCinema Hindi CDN hostname exposed by a public Sonic channel playlist; no cookies or DRM handling.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: Jio Sonic Hindi mapping and this alternate CDN endpoint",
+       "github.com/Maxmentor/JioCinema-M3U-Playlist/Jiocinema.m3u: JC_SonicNick mapped to Sonic Hindi with official artwork"
+     ]},
+    {"channel":"Sonic Hindi","url":"https://prod-ent-live-gm.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/JC_SonicNick-audio_98841_hin=98800-video=301200/master.m3u8",
+     "evidence":"Public player page exposes the Hindi-specific JioCinema Sonic audio rendition; probe without cookies or DRM handling.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/Samarthsattani66/Tg-teamrohitoffical4500: exact HLS variant path explicitly contains audio_..._hin",
+       "github.com/Maxmentor/JioCinema-M3U-Playlist: JC_SonicNick mapped to Sonic Hindi with official artwork"
+     ]},
+    {"channel":"Disney HD Hindi","url":"https://allinonereborn.000webhostapp.com/Dhoom.php?id=11385",
+     "evidence":"Two public Tata Play M3U lists label ID 11385 Disney Channel Hindi HD and list Disney Junior separately as ID 2096; verify real India feed, Hindi audio and >=720p.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/swapnilpachare2/tv/freedishPlayer.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD",
+       "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
+     ]},
+
 ]
 
 def is_media_fragment(data):
@@ -521,6 +571,9 @@ def test(entry):
                         details = json.loads(proc.stdout)
                         streams = details.get("streams", [])[:8]
                         result["ffprobe_streams"] = streams
+                        audio_streams = [stream for stream in streams if stream.get("codec_type") == "audio"]
+                        result["audio_stream_present"] = bool(audio_streams)
+                        result["audio_stream_count"] = len(audio_streams)
                         audio_languages = {
                             normalise_language(stream.get("tags", {}).get("language"))
                             for stream in streams
@@ -623,8 +676,8 @@ def verify_speech_language(row, model):
         row["speech_text_chars"] = chars
         row["speech_language_verified"] = (
             language == row.get("expected_audio")
-            and probability >= 0.65
-            and chars >= 15
+            and probability >= 0.72
+            and chars >= 25
         )
         row["speech_model"] = "faster-whisper-base"
     except Exception as exc:
@@ -683,8 +736,12 @@ def main():
         metadata_match = bool(expected and expected in metadata_languages)
         speech_match = bool(row.get("speech_language_verified"))
         row["hindi_or_bangla_audio_verified"] = metadata_match or speech_match
+        row["metadata_language_mismatch"] = bool(
+            metadata_languages and expected not in metadata_languages
+        )
+        # Strong spoken-language detection can override a mislabelled HLS tag.
         row["language_evidence_conflict"] = bool(
-            metadata_languages and expected not in metadata_languages and speech_match
+            row["metadata_language_mismatch"] and not speech_match
         )
         identity_sources = list(dict.fromkeys(row.get("identity_sources", [])))
         row["identity_evidence_sources"] = identity_sources
