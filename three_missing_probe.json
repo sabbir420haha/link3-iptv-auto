@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 12,
-  "checked_utc": "2026-12-02T06:54:26.185616+00:00",
+  "skipped_duplicate_or_user_failed": 13,
+  "checked_utc": "2026-12-02T07:01:23.641062+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 141,
+  "candidate_count": 145,
   "verified_media_candidates": 1,
   "speech_checked_candidates": 0,
   "speech_detector": "unavailable",
@@ -2627,7 +2627,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 526: <none>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -4414,6 +4414,150 @@
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "pastecode.io public IPTV M3U (2022): exact endpoint labelled Disney Channel HD"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "http://103.140.254.2:3500/live/815.m3u8",
+      "evidence": "Public HLS list labels channel ID 815 SONIC; independent JioTV channel map identifies ID 815 as Sonic Hindi with Hindi language and official logo. Verify actual spoken Hindi.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/KaneenApp/NeuroSources/playlist/b1otto-Kids.m3u: exact endpoint /live/815.m3u8 labelled SONIC in Hindi kids group",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 explicitly Sonic Hindi, tvg-language Hindi"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/KaneenApp/NeuroSources/playlist/b1otto-Kids.m3u: exact endpoint /live/815.m3u8 labelled SONIC in Hindi kids group",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 explicitly Sonic Hindi, tvg-language Hindi"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://103.140.254.2:3500/live/1345.m3u8",
+      "evidence": "Public Notes.io M3U labels exact endpoint Sonic Bangla, ID 1345, Bengali language and official Jio logo; independent JioTV list maps ID 1345 to Sonic Bangla. Verify actual Bengali speech.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "notes.io/euScX: exact endpoint /live/1345.m3u8 labelled Sonic Bangla, tvg-language Bengali",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 1345 explicitly Sonic Bangla, tvg-language Bengali"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "notes.io/euScX: exact endpoint /live/1345.m3u8 labelled Sonic Bangla, tvg-language Bengali",
+        "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 1345 explicitly Sonic Bangla, tvg-language Bengali"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://jioapi.sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
+      "evidence": "Two public Jio M3U sources label this exact API URL Sonic Bangla, ID 1345, Bengali language and official Jio logo.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/SArun61/IPTV/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali",
+        "github.com/Jazzdar1/darfree.tv/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/SArun61/IPTV/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali",
+        "github.com/Jazzdar1/darfree.tv/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
+      "evidence": "Two public Jio M3U/Gist sources label this exact API URL Sonic Bangla, ID 1345, Bengali language and official Jio logo.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "gist.github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46: exact API URL labelled Sonic Bangla, ID 1345, Bengali",
+        "gist.github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9: exact API URL labelled Sonic Bangla, ID 1345, Bengali"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "gist.github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46: exact API URL labelled Sonic Bangla, ID 1345, Bengali",
+        "gist.github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9: exact API URL labelled Sonic Bangla, ID 1345, Bengali"
       ]
     }
   ]
