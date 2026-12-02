@@ -700,6 +700,54 @@ CANDIDATES = [
         ]
     },
 
+    # 2026-12-02 fresh public M3U discoveries; no BDIX IP endpoints or old failed URLs.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://stream-7b694ce7e.nmbs.top/m3u/Kids/c86abe8bd6.m3u8",
+        "evidence": "Two independent public playlists label this exact direct HLS URL Disney Channel Hindi; India identity, Hindi audio and >=720p remain mandatory.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/technl/Hanssettings/e2_hanssettings_19e_23e/userbouquet.stream_jeugd.tv: exact URL labelled Disney Channel Hindi",
+            "github.com/lolz1990/my/kids.m3u: exact URL labelled Disney Hindi",
+            "github.com/Abhiboss07/HindiIPTVValidator/ENHANCED_HINDI_GUIDE.md: Disney Channel Hindi, country IN",
+            "iptv-org channel metadata for DisneyChannel.in: India channel identity and supported Hindi language"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://hiskidxd.com/T5/JIOTV/app/live.php?id=815&e=.m3u8",
+        "evidence": "Fresh public Jio M3U maps ID 815 to Sonic Hindi with official Jio logo; require decoded Hindi audio and usable HLS segments.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Hindi with official Jio Sonic Hindi logo",
+            "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 maps to Sonic Hindi/Hindi",
+            "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://hiskidxd.com/T5/JIOTV/app/live.php?id=1345&e=.m3u8",
+        "evidence": "Fresh public Jio M3U maps ID 1345 to Sonic Bangla with official Jio logo; require decoded Bengali audio and usable HLS segments.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: exact URL labelled Sonic Bangla with official Jio Sonic Bangla logo",
+            "github.com/Maxmentor/Max-LiveTv-Web/master-playlist.m3u: Jio ID 1345 maps to Sonic Bangla, Bengali",
+            "github.com/Bhavesh0a/index2/Index2.html: Jio ID 1345 maps to Sonic Bangla, Bengali"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://fifabangladesh2-xyz-ekkj.spidy.online/VHOD/NEW/go.php?id=Sonic_Nickelodeon_voot_MOB",
+        "evidence": "Fresh public M3U labels this public endpoint Sonic Hindi; endpoint must return readable HLS and actual Hindi audio before it can qualify.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Shaharum1010/Cartoon-channel-/Shaharum: exact endpoint labelled Sonic Hindi",
+            "github.com/GhostHostBD/tvlink/Jio TV hiskidxd: Jio ID 815 maps to Sonic Hindi",
+            "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: explicit Hindi audio track for Sonic Nickelodeon"
+        ]
+    },
+
 ]
 
 def is_media_fragment(data):
