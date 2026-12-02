@@ -6,7 +6,6 @@ on:
     paths:
       - three_missing_probe.py
       - update.py
-      - .github/workflows/three-missing-probe.yml
   workflow_dispatch:
 
 permissions:
@@ -35,6 +34,9 @@ jobs:
           sudo apt-get install -y -qq ffmpeg
           ffprobe -version | head -n 1
           ffmpeg -version | head -n 1
+      - name: Install optional speech-language detector
+        run: python -m pip install --disable-pip-version-check --quiet faster-whisper==1.1.1
+        continue-on-error: true
       - name: Compile read-only probe
         run: python -m py_compile update.py three_missing_probe.py
       - name: Probe HLS manifests, media segments, stream metadata and one decoded frame
