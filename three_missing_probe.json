@@ -1,11 +1,11 @@
 {
   "skipped_duplicate_or_user_failed": 6,
-  "checked_utc": "2026-12-02T00:10:18.256609+00:00",
+  "checked_utc": "2026-12-02T00:26:35.882350+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 119,
+  "candidate_count": 123,
   "verified_media_candidates": 2,
-  "speech_checked_candidates": 0,
-  "speech_detector": "unavailable",
+  "speech_checked_candidates": 1,
+  "speech_detector": "unavailable: ModuleNotFoundError: No module named 'requests'",
   "publish_eligible_candidates": 0,
   "publication_authorized": false,
   "candidates": [
@@ -35,6 +35,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -63,6 +64,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -91,6 +93,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -119,6 +122,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -147,6 +151,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -176,6 +181,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -204,6 +210,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -232,6 +239,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -261,6 +269,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -290,6 +299,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -319,6 +329,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -347,6 +358,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -375,6 +387,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -403,6 +416,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -431,6 +445,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -460,6 +475,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -488,6 +504,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -516,6 +533,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -544,6 +562,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -572,6 +591,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -600,6 +620,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -628,6 +649,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -656,6 +678,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -684,6 +707,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -712,6 +736,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 530: <none>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -740,6 +765,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 530: <none>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -768,6 +794,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -796,6 +823,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -825,6 +853,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -854,6 +883,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -882,6 +912,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -910,6 +941,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -938,6 +970,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 402: Payment Required",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -967,6 +1000,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 402: Payment Required",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -996,6 +1030,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1024,6 +1059,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1052,6 +1088,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1080,6 +1117,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1108,6 +1146,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1136,6 +1175,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1165,6 +1205,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1194,6 +1235,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1222,6 +1264,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1250,6 +1293,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: The read operation timed out",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1278,6 +1322,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1306,6 +1351,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1334,6 +1380,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1362,6 +1409,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1390,6 +1438,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1418,6 +1467,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1447,6 +1497,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1475,6 +1526,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1514,7 +1566,9 @@
           ]
         }
       ],
-      "identity_evidence_sources": []
+      "audio_stream_count": 0,
+      "identity_evidence_sources": [],
+      "metadata_language_mismatch": false
     },
     {
       "channel": "Sonic Hindi",
@@ -1542,6 +1596,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1570,6 +1625,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1598,6 +1654,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1626,6 +1683,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1654,6 +1712,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1682,6 +1741,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1710,6 +1770,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1740,6 +1801,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: filtered remote URL",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1768,6 +1830,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1797,6 +1860,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1826,6 +1890,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1854,6 +1919,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1882,6 +1948,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1910,6 +1977,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1938,6 +2006,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1967,6 +2036,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -1995,6 +2065,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2023,6 +2094,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2051,6 +2123,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -5] No address associated with hostname>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2079,6 +2152,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2107,6 +2181,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2135,6 +2210,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2164,6 +2240,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2192,6 +2269,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2220,6 +2298,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2249,6 +2328,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2278,6 +2358,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2306,6 +2387,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2334,6 +2416,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2362,6 +2445,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2391,6 +2475,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2420,6 +2505,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2448,6 +2534,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2476,13 +2563,18 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
       "channel": "Sonic Bangla",
       "url": "https://serverbackupchannel.xyz/jiotvchannel/app/live/1345/Sonic_Bangla/index.m3u8",
-      "evidence": "github.com/Hasibfy37/Iptv Final.m3u; explicitly Sonic Bangla",
+      "evidence": "Public M3U exposes a JioTV channel-ID 1345 relay; probe separately and do not assume it is usable.",
       "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/Hasibfy37/Iptv/Final.m3u: exact URL path and channel label Sonic Bangla",
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: JioTV Sonic Bangla channel ID and official logo"
+      ],
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -2491,7 +2583,7 @@
       "ffprobe_audio_languages": [],
       "decoded_video_height": 0,
       "video_decode_ok": false,
-      "identity_evidence_count": 0,
+      "identity_evidence_count": 2,
       "channel_identity_verified": false,
       "hindi_or_bangla_audio_verified": false,
       "link3_verified": false,
@@ -2504,7 +2596,11 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
-      "identity_evidence_sources": []
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/Hasibfy37/Iptv/Final.m3u: exact URL path and channel label Sonic Bangla",
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: JioTV Sonic Bangla channel ID and official logo"
+      ]
     },
     {
       "channel": "Sonic Bangla",
@@ -2532,6 +2628,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 526: <none>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2560,6 +2657,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2588,6 +2686,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2616,6 +2715,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -5] No address associated with hostname>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2645,6 +2745,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: Remote end closed connection without response",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2673,6 +2774,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2701,14 +2803,20 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
       "channel": "Disney HD Hindi",
       "url": "https://live.dinesh29.com.np/stream/jiotvplus/disneychannel/master.m3u8",
-      "evidence": "github.com/channeliptv0/IPTV Master/jiotvplus.m3u.m3u8; explicitly Disney Channel (not Disney Junior), but Hindi/HD unknown",
+      "evidence": "Three independent public M3U sources map this exact JioTV+ endpoint to Disney Channel and list Disney Junior separately; verify Hindi audio and >=720p.",
       "expected_audio": "hi",
       "min_height": 720,
+      "identity_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact Disney Channel endpoint; Disney Junior is a separate entry",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact Disney Channel endpoint; Disney Junior is a separate entry",
+        "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: exact endpoint with separate Disney Channel and Disney Junior logos"
+      ],
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -2717,7 +2825,7 @@
       "ffprobe_audio_languages": [],
       "decoded_video_height": 0,
       "video_decode_ok": false,
-      "identity_evidence_count": 0,
+      "identity_evidence_count": 3,
       "channel_identity_verified": false,
       "hindi_or_bangla_audio_verified": false,
       "link3_verified": false,
@@ -2730,7 +2838,12 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: The read operation timed out",
-      "identity_evidence_sources": []
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact Disney Channel endpoint; Disney Junior is a separate entry",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact Disney Channel endpoint; Disney Junior is a separate entry",
+        "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: exact endpoint with separate Disney Channel and Disney Junior logos"
+      ]
     },
     {
       "channel": "Disney HD Hindi",
@@ -2759,13 +2872,19 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
       "channel": "Sonic Hindi",
       "url": "https://live.dinesh29.com.np/stream/jiotvplus/sonichindi/master.m3u8",
-      "evidence": "github.com/hardiksaini10/rdp nash.m3u; explicitly Sonic Hindi",
+      "evidence": "Three independent public M3U lists identify this exact JioTV+ endpoint as Sonic Hindi; retry with longer timeout.",
       "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Hindi id and official channel logo",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Hindi id and official channel logo",
+        "github.com/hardiksaini10/rdp/nash.m3u: exact URL and Sonic Hindi channel logo"
+      ],
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -2774,7 +2893,7 @@
       "ffprobe_audio_languages": [],
       "decoded_video_height": 0,
       "video_decode_ok": false,
-      "identity_evidence_count": 0,
+      "identity_evidence_count": 3,
       "channel_identity_verified": false,
       "hindi_or_bangla_audio_verified": false,
       "link3_verified": false,
@@ -2787,7 +2906,12 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: The read operation timed out",
-      "identity_evidence_sources": []
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Hindi id and official channel logo",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Hindi id and official channel logo",
+        "github.com/hardiksaini10/rdp/nash.m3u: exact URL and Sonic Hindi channel logo"
+      ]
     },
     {
       "channel": "Sonic Hindi",
@@ -2815,6 +2939,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2843,13 +2968,19 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
       "channel": "Sonic Bangla",
       "url": "https://live.dinesh29.com.np/stream/jiotvplus/sonicbangla/master.m3u8",
-      "evidence": "github.com/channeliptv0/IPTV Master/jiotvplus.m3u.m3u8; explicitly Sonic Bangla",
+      "evidence": "Three independent public M3U lists identify this exact JioTV+ endpoint as Sonic Bangla; retry with longer timeout.",
       "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Bangla id and official channel logo",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Bangla id and official channel logo",
+        "github.com/Raisanbd/moive-rplex/toffee.m3u: exact URL and Sonic Bangla channel artwork"
+      ],
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -2858,7 +2989,7 @@
       "ffprobe_audio_languages": [],
       "decoded_video_height": 0,
       "video_decode_ok": false,
-      "identity_evidence_count": 0,
+      "identity_evidence_count": 3,
       "channel_identity_verified": false,
       "hindi_or_bangla_audio_verified": false,
       "link3_verified": false,
@@ -2871,7 +3002,12 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: The read operation timed out",
-      "identity_evidence_sources": []
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Bangla id and official channel logo",
+        "github.com/MohitSK/merateevee/dinesh29-assorted: exact URL, Sonic Bangla id and official channel logo",
+        "github.com/Raisanbd/moive-rplex/toffee.m3u: exact URL and Sonic Bangla channel artwork"
+      ]
     },
     {
       "channel": "Sonic Bangla",
@@ -2899,6 +3035,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2927,6 +3064,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2956,6 +3094,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -2984,6 +3123,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -3012,6 +3152,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -3040,6 +3181,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "No HLS manifest",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -3068,6 +3210,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -3096,6 +3239,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
     {
@@ -3124,14 +3268,14 @@
       "channel_identity_verified": false,
       "hindi_or_bangla_audio_verified": false,
       "link3_verified": true,
-      "audio_stream_present": false,
+      "audio_stream_present": true,
       "speech_language": null,
       "speech_language_probability": 0.0,
       "speech_text_chars": 0,
       "speech_language_verified": false,
-      "language_evidence_conflict": false,
+      "language_evidence_conflict": true,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Speech and stream language metadata conflict; manual review required.",
       "ffprobe_streams": [
         {
           "codec_name": "h264",
@@ -3148,10 +3292,12 @@
           }
         }
       ],
+      "audio_stream_count": 1,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, ID 167551, RANAPK player header",
         "github.com/rbhanwala/tv: Disney Channel India (not Disney Junior), ID 167551"
-      ]
+      ],
+      "metadata_language_mismatch": true
     },
     {
       "channel": "Disney HD Hindi",
@@ -3184,6 +3330,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/whytechofficial/FliXtended: Disney Channel India HD",
         "github.com/Xenon-V/iptv: DisneyChannel.in@HD mapping and official Disney Channel HD logo"
@@ -3219,6 +3366,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Sonuiptvnew/Sonuiptvnew: exact URL labelled Sonic Hindi with Jio Sonic Hindi logo",
         "github.com/nepalicana/iptv: Jio channel ID 815 mapped to Sonic Hindi with official Jio logo"
@@ -3254,6 +3402,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix: public Jio ID 1345 relay",
         "github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8: ID 1345 Sonic Bangla, Bengali group, official Jio logo"
@@ -3290,6 +3439,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, Tata/Jio ID 167551",
         "github.com/rbhanwala/tv: Disney Channel India, not Disney Junior, ID 167551"
@@ -3325,6 +3475,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 815, Sonic Hindi, language Hindi, official Jio logo",
         "github.com/nepalicana/iptv Jio FHD playlist: ID 815 Sonic Hindi, official logo"
@@ -3360,6 +3511,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 1345, Sonic Bangla, language Bengali, official Jio logo",
         "github.com/arshdeep1112/Indian-IPTV: ID 1345 Sonic Bangla, Bengali group, official Jio logo"
@@ -3395,6 +3547,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/sashagor786/iptv10.m3u8: Sonic_Bangla Jio relay",
         "tvbd/json tv/tv.json: ID 1345 Sonic Bangla, language Bengali"
@@ -3430,6 +3583,7 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Hasibfy37/Iptv Final.m3u: Sonic Nickelodeon direct rendition with audio_..._hin",
         "tvbd/json tv/tv.json: Jio ID 815 Sonic Hindi, language Hindi"
@@ -3465,9 +3619,155 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Hasibfy37/Iptv Final.m3u: Sonic Nickelodeon direct rendition with audio_..._hin",
         "tvbd/json tv/tv.json: Jio ID 815 Sonic Hindi, language Hindi"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://jcevents.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
+      "evidence": "Fresh public JioCinema catalog and M3U sources identify this exact endpoint as Sonic, Hindi; old expired cookie headers are intentionally omitted.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/ttoor5/discoveryplus/jc.json: exact JCHLS URL, Sonic name, Hindi language and official Sonic artwork",
+        "github.com/MohammadKobirShah/KobirIPTV: exact JCHLS URL, tvg-id 815, Hindi language and official Sonic artwork"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/ttoor5/discoveryplus/jc.json: exact JCHLS URL, Sonic name, Hindi language and official Sonic artwork",
+        "github.com/MohammadKobirShah/KobirIPTV: exact JCHLS URL, tvg-id 815, Hindi language and official Sonic artwork"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://prod-sports-hin-fa.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
+      "evidence": "Alternative JioCinema Hindi CDN hostname exposed by a public Sonic channel playlist; no cookies or DRM handling.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: Jio Sonic Hindi mapping and this alternate CDN endpoint",
+        "github.com/Maxmentor/JioCinema-M3U-Playlist/Jiocinema.m3u: JC_SonicNick mapped to Sonic Hindi with official artwork"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/sreshtantbohidar/WATCH-LIVE-TV/channels.m3u: Jio Sonic Hindi mapping and this alternate CDN endpoint",
+        "github.com/Maxmentor/JioCinema-M3U-Playlist/Jiocinema.m3u: JC_SonicNick mapped to Sonic Hindi with official artwork"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://prod-ent-live-gm.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/JC_SonicNick-audio_98841_hin=98800-video=301200/master.m3u8",
+      "evidence": "Public player page exposes the Hindi-specific JioCinema Sonic audio rendition; probe without cookies or DRM handling.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/Samarthsattani66/Tg-teamrohitoffical4500: exact HLS variant path explicitly contains audio_..._hin",
+        "github.com/Maxmentor/JioCinema-M3U-Playlist: JC_SonicNick mapped to Sonic Hindi with official artwork"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/Samarthsattani66/Tg-teamrohitoffical4500: exact HLS variant path explicitly contains audio_..._hin",
+        "github.com/Maxmentor/JioCinema-M3U-Playlist: JC_SonicNick mapped to Sonic Hindi with official artwork"
+      ]
+    },
+    {
+      "channel": "Disney HD Hindi",
+      "url": "https://allinonereborn.000webhostapp.com/Dhoom.php?id=11385",
+      "evidence": "Two public Tata Play M3U lists label ID 11385 Disney Channel Hindi HD and list Disney Junior separately as ID 2096; verify real India feed, Hindi audio and >=720p.",
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "github.com/swapnilpachare2/tv/freedishPlayer.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD",
+        "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/swapnilpachare2/tv/freedishPlayer.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD",
+        "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
       ]
     }
   ]
