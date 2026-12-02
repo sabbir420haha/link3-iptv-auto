@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 13,
-  "checked_utc": "2026-12-02T07:01:23.641062+00:00",
+  "skipped_duplicate_or_user_failed": 15,
+  "checked_utc": "2026-12-02T12:24:07.536107+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 145,
+  "candidate_count": 150,
   "verified_media_candidates": 1,
   "speech_checked_candidates": 0,
   "speech_detector": "unavailable",
@@ -34,7 +34,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -150,7 +150,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -386,7 +386,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -1408,7 +1408,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2064,7 +2064,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2415,7 +2415,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2533,7 +2533,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2562,7 +2562,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -2685,7 +2685,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": []
     },
@@ -3274,7 +3274,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: The read operation timed out",
+      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, ID 167551, RANAPK player header",
@@ -3383,7 +3383,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix: public Jio ID 1345 relay",
@@ -3975,7 +3975,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/fakeall12398-sketch/JIO_TV/kids.m3u: exact URL labelled IN Disney HD, separate Disney Junior entry",
@@ -4558,6 +4558,186 @@
       "identity_evidence_sources": [
         "gist.github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46: exact API URL labelled Sonic Bangla, ID 1345, Bengali",
         "gist.github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9: exact API URL labelled Sonic Bangla, ID 1345, Bengali"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=1578400.m3u8",
+      "evidence": "Public Jio Voot master exposes this exact 720p rendition on the explicit Hindi audio track; reject protected/DRM or geo-blocked responses.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1280x720 Hindi audio rendition",
+        "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1280x720 Hindi audio rendition",
+        "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=2600000.m3u8",
+      "evidence": "Public Jio Voot master exposes this exact 1080p rendition on the explicit Hindi audio track; reject protected/DRM or geo-blocked responses.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1920x1080 Hindi audio rendition",
+        "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1920x1080 Hindi audio rendition",
+        "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://robi.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+      "evidence": "Public M3Us explicitly label this Robi/DigiJadoo direct HLS endpoint Sonic Bangla; verify real Bengali audio and live segments.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/jibon5259/Iptv/play.m3u: exact URL labelled Sonic [BANGLA]",
+        "github.com/jibon5259/Iptv/ipzone.m3u: exact URL labelled JD_Sonic with official Sonic logo",
+        "github.com/vraomoturi/smartiptv-playlist/New Playlists/09-09-2020 AMARNETTV LIVE IPTV.m3u: exact URL labelled Sonic [BANGLA]"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/jibon5259/Iptv/play.m3u: exact URL labelled Sonic [BANGLA]",
+        "github.com/jibon5259/Iptv/ipzone.m3u: exact URL labelled JD_Sonic with official Sonic logo",
+        "github.com/vraomoturi/smartiptv-playlist/New Playlists/09-09-2020 AMARNETTV LIVE IPTV.m3u: exact URL labelled Sonic [BANGLA]"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://robi.iptv.digijadoo.net:443/live/sonic/chunks.m3u8",
+      "evidence": "Public M3U lists this exact port-443 endpoint under Sonic Bangla; probe separately from the default-port URL.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: exact URL labelled Sonic Bangla",
+        "github.com/jibon5259/Iptv/play.m3u: same Robi Sonic [BANGLA] service on default port"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 2,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: exact URL labelled Sonic Bangla",
+        "github.com/jibon5259/Iptv/play.m3u: same Robi Sonic [BANGLA] service on default port"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://stream.amrbd.com/Sonic/tracks-v1a1/mono.m3u8",
+      "evidence": "A public M3U lists this direct HLS backup immediately after its Sonic Bangla entry; exploratory only until a second independent exact-URL identity source is found.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: direct Sonic Bangla backup HLS URL"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 1,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: direct Sonic Bangla backup HLS URL"
       ]
     }
   ]
