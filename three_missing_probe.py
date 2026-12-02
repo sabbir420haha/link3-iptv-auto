@@ -6,6 +6,8 @@ audio language, broadcast rights, or Link3 IPTV Pro playback.
 """
 import concurrent.futures
 import datetime
+import os
+import tempfile
 import json
 import re
 import subprocess
@@ -320,6 +322,100 @@ CANDIDATES = [
         ],
     },
 
+
+    # 2026-12-02 fresh global Jio/Cloudflare relays and the Discovery-worker family.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://app-re.sm-monirul-islam-rs.workers.dev/Disny-Channel-Hindi/index.m3u8",
+        "evidence": "Public directory candidate on the same global Cloudflare Worker family as the user-confirmed Discovery Bangla relay. Exact public source specifies OTT-KING TV 1.0 User-Agent; Hindi and >=720p still require verification.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/moajzim47/moajzimofficials: Disney HD, Tata/Jio ID 167551",
+            "github.com/rbhanwala/tv: Disney Channel India, not Disney Junior, ID 167551",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://app-re.sm-monirul-islam-rs.workers.dev/sonic-hindi/index.m3u8",
+        "evidence": "Fresh route candidate on the same public Cloudflare Worker family as the user-confirmed Discovery Bangla relay; validate actual channel and Hindi audio before use.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "tvbd/json tv/tv.json: Jio ID 815, Sonic Hindi, language Hindi, official Jio logo",
+            "github.com/nepalicana/iptv Jio FHD playlist: ID 815 Sonic Hindi, official logo",
+        ],
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://app-re.sm-monirul-islam-rs.workers.dev/sonic-bangla/index.m3u8",
+        "evidence": "Retry of the public Sonic Bangla route on the same Cloudflare Worker family as Discovery Bangla; older runner audit was unsuccessful, so this remains a fresh recheck only.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "tvbd/json tv/tv.json: Jio ID 1345, Sonic Bangla, language Bengali, official Jio logo",
+            "github.com/arshdeep1112/Indian-IPTV: ID 1345 Sonic Bangla, Bengali group, official Jio logo",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://jio.drmlive.au/jio/bpk-tv/sonic_Hindi_MOB/Fallback/index.m3u8",
+        "evidence": "tvbd/json tv/tv.json publishes this exact public HLS URL for Jio channel 815, Sonic Hindi, language Hindi, official Jio logo.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "tvbd/json tv/tv.json: ID 815 Sonic Hindi, Hindi",
+            "github.com/nepalicana/iptv Jio FHD playlist: ID 815 Sonic Hindi",
+        ],
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://jio.drmlive.au/jio/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8",
+        "evidence": "tvbd/json tv/tv.json publishes this exact public HLS URL for Jio channel 1345, Sonic Bangla, language Bengali, official Jio logo.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "tvbd/json tv/tv.json: ID 1345 Sonic Bangla, Bengali",
+            "github.com/arshdeep1112/Indian-IPTV: ID 1345 Sonic Bangla, Bengali group",
+        ],
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://cdn.nayeemparvez.workers.dev/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8",
+        "evidence": "Fresh Cloudflare Worker HLS URL listed in freedish2024/Sun.m3u as Sonic Bangla; cross-check Jio ID 1345 and Bengali language against tvbd/json.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "freedish2024/Sun.m3u: Sonic Bangla Jio Worker HLS URL",
+            "tvbd/json tv/tv.json: ID 1345 Sonic Bangla, language Bengali",
+        ],
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://rcsfacility.com/jiotv/live.php?c=Sonic_Bangla&q=1200&e=junk.m3u8",
+        "evidence": "Fresh public Jio relay listed in sashagor786/iptv10.m3u8 as Sonic Bangla; expected audio must be confirmed by HLS/FFprobe/Whisper.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/sashagor786/iptv10.m3u8: Sonic_Bangla Jio relay",
+            "tvbd/json tv/tv.json: ID 1345 Sonic Bangla, language Bengali",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=765200.m3u8",
+        "evidence": "Fresh direct Jio rendition URL from public Hasibfy37/Iptv M3U; URL explicitly selects Hindi audio. This is a different rendition URL from the previously user-reported failing master index.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Hasibfy37/Iptv Final.m3u: Sonic Nickelodeon direct rendition with audio_..._hin",
+            "tvbd/json tv/tv.json: Jio ID 815 Sonic Hindi, language Hindi",
+        ],
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=765200.m3u8",
+        "evidence": "HTTP variant of the public direct Jio Hindi rendition; distinct from the failed HTTPS master URL and tested without DRM or authentication bypass.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Hasibfy37/Iptv Final.m3u: Sonic Nickelodeon direct rendition with audio_..._hin",
+            "tvbd/json tv/tv.json: Jio ID 815 Sonic Hindi, language Hindi",
+        ],
+    },
+
 ]
 
 def is_media_fragment(data):
@@ -345,7 +441,7 @@ def test(entry):
               "decoded_video_height": 0, "video_decode_ok": False,
               "identity_evidence_count": len(set(entry.get("identity_sources", []))),
               "channel_identity_verified": False, "hindi_or_bangla_audio_verified": False,
-              "link3_verified": bool(entry.get("user_verified_link3", False)),
+              "link3_verified": bool(entry.get("user_verified_link3", False)),\n              "audio_stream_present": False, "speech_language": None,\n              "speech_language_probability": 0.0, "speech_text_chars": 0,\n              "speech_language_verified": False, "language_evidence_conflict": False,
               "publish_eligible": False,
               "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback."}
     current = entry["url"]
@@ -491,6 +587,53 @@ def test(entry):
         result["error"] = type(exc).__name__ + ": " + str(exc)[:140]
     return result
 
+def verify_speech_language(row, model):
+    """Detect spoken language from a short audio sample; store no transcript."""
+    path = None
+    try:
+        headers = request_headers(row["url"], 24000)
+        handle = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
+        path = handle.name
+        handle.close()
+        command = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", "10000000"]
+        if headers.get("User-Agent"):
+            command.extend(["-user_agent", headers["User-Agent"]])
+        extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
+        if extra_headers:
+            command.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+        command.extend([
+            "-i", row["url"], "-map", "0:a:0", "-t", "25",
+            "-vn", "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", path,
+        ])
+        extracted = subprocess.run(command, capture_output=True, text=True, timeout=55, check=False)
+        if extracted.returncode != 0:
+            row["speech_error"] = (extracted.stderr or "audio extraction failed")[-240:]
+            return
+        segments, info = model.transcribe(path, beam_size=1, vad_filter=True)
+        chars = 0
+        for segment in segments:
+            chars += len((segment.text or "").strip())
+        language = str(getattr(info, "language", "") or "").lower()
+        probability = float(getattr(info, "language_probability", 0.0) or 0.0)
+        row["speech_language"] = language or None
+        row["speech_language_probability"] = round(probability, 3)
+        row["speech_text_chars"] = chars
+        row["speech_language_verified"] = (
+            language == row.get("expected_audio")
+            and probability >= 0.65
+            and chars >= 15
+        )
+        row["speech_model"] = "faster-whisper-base"
+    except Exception as exc:
+        row["speech_error"] = type(exc).__name__ + ": " + str(exc)[:180]
+    finally:
+        if path and os.path.exists(path):
+            try:
+                os.unlink(path)
+            except OSError:
+                pass
+
+
 def main():
     # Do not repeatedly probe URLs the user already reported as broken or
     # explicitly excluded. Deduplicate independent public-list mirrors too.
@@ -512,12 +655,68 @@ def main():
         to_probe.append(entry)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         results = list(pool.map(test, to_probe))
+
+    speech_rows = [
+        row for row in results
+        if row.get("media_segment_verified")
+        and row.get("video_decode_ok")
+        and row.get("audio_stream_present")
+    ]
+    speech_detector = "unavailable"
+    if speech_rows:
+        try:
+            from faster_whisper import WhisperModel
+            model = WhisperModel("base", device="cpu", compute_type="int8")
+            speech_detector = "faster-whisper-base"
+            for row in speech_rows:
+                verify_speech_language(row, model)
+        except Exception as exc:
+            speech_detector = "unavailable: " + type(exc).__name__ + ": " + str(exc)[:160]
+
+    publish_ready = 0
+    for row in results:
+        expected = row.get("expected_audio")
+        metadata_languages = set(row.get("advertised_audio_languages", [])) | set(row.get("ffprobe_audio_languages", []))
+        metadata_match = bool(expected and expected in metadata_languages)
+        speech_match = bool(row.get("speech_language_verified"))
+        row["hindi_or_bangla_audio_verified"] = metadata_match or speech_match
+        row["language_evidence_conflict"] = bool(
+            metadata_languages and expected not in metadata_languages and speech_match
+        )
+        identity_sources = list(dict.fromkeys(row.get("identity_sources", [])))
+        row["identity_evidence_sources"] = identity_sources
+        row["identity_evidence_count"] = len(identity_sources)
+        row["channel_identity_verified"] = (
+            row["identity_evidence_count"] >= 2
+            and row["hindi_or_bangla_audio_verified"]
+        )
+        height_ok = (
+            not row.get("min_height")
+            or row.get("verified_video_height", 0) >= row["min_height"]
+        )
+        row["publish_eligible"] = bool(
+            row.get("media_segment_verified")
+            and row.get("video_decode_ok")
+            and row.get("audio_stream_present")
+            and row.get("channel_identity_verified")
+            and row.get("hindi_or_bangla_audio_verified")
+            and not row.get("language_evidence_conflict")
+            and height_ok
+        )
+        if row["publish_eligible"]:
+            publish_ready += 1
+        if row.get("language_evidence_conflict"):
+            row["note"] += " Speech and stream language metadata conflict; manual review required."
+
     report = {
         "skipped_duplicate_or_user_failed": skipped,
         "checked_utc": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-        "scope": "GitHub Actions network, NOT Link3. No channel identities confirmed.",
+        "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
         "candidate_count": len(results),
         "verified_media_candidates": sum(bool(x["media_segment_verified"]) for x in results),
+        "speech_checked_candidates": len(speech_rows),
+        "speech_detector": speech_detector,
+        "publish_eligible_candidates": publish_ready,
         "publication_authorized": False,
         "candidates": results,
     }
