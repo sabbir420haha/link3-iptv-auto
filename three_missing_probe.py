@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Audio-language audit is rerun with PyAV <19 for compatible faster-whisper decoding.
+# Audio-language audit is rerun with PyAV <19 for compatible faster-whisper decoding (2026-12-02 retry).
 """Read-only, runner-only checks of newly discovered public IPTV candidates.
 Never changes channels.json, playlist.m3u or pinned user-confirmed streams.
 A network-accessible HLS fragment does not establish stream identity,
