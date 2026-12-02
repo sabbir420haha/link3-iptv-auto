@@ -1160,6 +1160,20 @@ CANDIDATES = [
         "source_network_note": "Public Pishow CDN hostname; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
     }
 
+
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=1345",
+        "evidence": "A public 2026 M3U gist labels this exact Cloudflare Worker URL Sonic Bangla; Jio ID 1345 is independently mapped to Sonic Bangla/Bengali with the official Jio logo. The worker is a relay, so validate its returned manifest and segments rather than trusting the label.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "gist.github.com/bdrajgaming654-byte/ea6e9c0920c99ecaf2fe454336462d6a: exact worker URL labelled Sonic Bangla",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping",
+            "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "Cloudflare Workers edge is globally routed; verify returned media-segment host/path does not expose a Bangladesh-only/BDIX origin before publication."
+    },
+
 ]
 
 def is_media_fragment(data):
