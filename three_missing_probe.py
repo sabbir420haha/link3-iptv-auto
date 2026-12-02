@@ -28,6 +28,9 @@ def _candidate_request_headers(uri, cap):
         headers["User-Agent"] = "stream"
     if host == "116.90.120.149":
         headers["User-Agent"] = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+    if host == "ranapkz.site":
+        # The user-confirmed main Disney pin is served only with this UA.
+        headers["User-Agent"] = "RANAPK"
     return headers
 update_module.request_headers = _candidate_request_headers
 
@@ -619,6 +622,83 @@ CANDIDATES = [
        "gist.github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46: exact API URL labelled Sonic Bangla, ID 1345, Bengali",
        "gist.github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9: exact API URL labelled Sonic Bangla, ID 1345, Bengali"
      ]},
+
+    # 2026-12-02 fresh public direct-HLS sources (not the old proxy wrappers).
+    # All labels remain leads only; media, decoded audio, spoken language and
+    # Disney India >=720p are checked below before any publication.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://70.39.83.58:8278/disneychannelhindikdin/playlist.m3u8",
+        "evidence": "Three public M3Us label this exact direct HLS URL Disney Channel Hindi; require actual Disney Channel India identity, Hindi audio and >=720p.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvfree: exact URL labelled Disney Channel [H] under Kids Hindi",
+            "github.com/imranemon1/emon/New bdix connected.m3u: exact URL labelled Disney Channel under the Indian group",
+            "github.com/riyad456/supernetIPTV/live: exact URL labelled Disney Channel-Hindi (2)"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://70.39.83.58:8278/sonichindikdin/playlist.m3u8",
+        "evidence": "Multiple public M3Us label this exact direct HLS URL Sonic Hindi/Nickelodeon Sonic Hindi; spoken Hindi must still be verified.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Sonuiptvnew/Sonuiptvnew/sonuiptv-kids.m3u: exact URL labelled Sonic Hindi, Jio ID 004 and official Sonic Hindi logo",
+            "github.com/Robertlittle2469/porn/Kids Playlist/kids.m3u: exact URL labelled Sonic Hindi, Jio ID 004",
+            "github.com/imranemon1/emon/Iptv.m3u: exact URL listed in the Kids section as Sonic 2"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=1578400.m3u8",
+        "evidence": "Public Jio Voot master exposes this exact 720p rendition on the explicit Hindi audio track; reject protected/DRM or geo-blocked responses.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1280x720 Hindi audio rendition",
+            "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=2600000.m3u8",
+        "evidence": "Public Jio Voot master exposes this exact 1080p rendition on the explicit Hindi audio track; reject protected/DRM or geo-blocked responses.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact 1920x1080 Hindi audio rendition",
+            "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio channel ID 815 with Hindi audio mapping"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://robi.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+        "evidence": "Public M3Us explicitly label this Robi/DigiJadoo direct HLS endpoint Sonic Bangla; verify real Bengali audio and live segments.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/jibon5259/Iptv/play.m3u: exact URL labelled Sonic [BANGLA]",
+            "github.com/jibon5259/Iptv/ipzone.m3u: exact URL labelled JD_Sonic with official Sonic logo",
+            "github.com/vraomoturi/smartiptv-playlist/New Playlists/09-09-2020 AMARNETTV LIVE IPTV.m3u: exact URL labelled Sonic [BANGLA]"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://robi.iptv.digijadoo.net:443/live/sonic/chunks.m3u8",
+        "evidence": "Public M3U lists this exact port-443 endpoint under Sonic Bangla; probe separately from the default-port URL.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: exact URL labelled Sonic Bangla",
+            "github.com/jibon5259/Iptv/play.m3u: same Robi Sonic [BANGLA] service on default port"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://stream.amrbd.com/Sonic/tracks-v1a1/mono.m3u8",
+        "evidence": "A public M3U lists this direct HLS backup immediately after its Sonic Bangla entry; exploratory only until a second independent exact-URL identity source is found.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: direct Sonic Bangla backup HLS URL"
+        ]
+    },
 
 ]
 
