@@ -13,6 +13,7 @@ import json
 import re
 import subprocess
 import urllib.parse
+import socket
 from pathlib import Path
 from update import fetch_hls_bytes, allowed, direct_media_ok, request_headers
 
@@ -976,7 +977,7 @@ CANDIDATES = [
         "expected_audio": "bn",
         "identity_sources": [
             "github.com/Hasibfy37/Iptv/Final.m3u: exact HLS URL labelled Sonic Bangla",
-            "github.com/arshdeep1122/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo",
             "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
         ],
         "source_network_note": "Hostname ASN/region must be resolved and verified before publication."
@@ -1002,6 +1003,20 @@ CANDIDATES = [
             "github.com/arshdeep1122/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo"
         ],
         "source_network_note": "Public host; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
+    },
+
+
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://103.139.171.5:5001/jiotvplus/live.php?c=Sonic_Bangla&q=800&e=.m3u8",
+        "evidence": "Sonuiptvnew and Iptvbdfree publish this exact public Jio relay as Sonic_Bangla; Jio ID 1345 independently maps to Sonic Bangla/Bengali.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Sonuiptvnew/Sonuiptvnew/sonuiptvjunennew.m3u: exact endpoint labelled Sonic_Bangla",
+            "github.com/Iptvbdfree/DHAKA-FLIX/Tv.m3u: exact endpoint independently labelled Sonic_Bangla",
+            "github.com/Developer-Kishor/livetv/channels.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "103.139.171.0/24 is announced by AS138311 Limerick Technologies Pvt Ltd, India; non-BDIX."
     },
 
 ]
@@ -1036,6 +1051,14 @@ def test(entry):
               "publish_eligible": False,
               "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback."}
     current = entry["url"]
+    if entry.get("source_network_note"):
+        host = urllib.parse.urlsplit(current).hostname
+        try:
+            result["resolved_ips"] = sorted({
+                item[4][0] for item in socket.getaddrinfo(host, None, type=socket.SOCK_STREAM)
+            })
+        except Exception as exc:
+            result["dns_error"] = type(exc).__name__ + ": " + str(exc)[:140]
     if not allowed(current):
         result["error"] = "URL excluded by existing source-safety filter"
         return result
