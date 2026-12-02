@@ -16,6 +16,21 @@ import urllib.parse
 from pathlib import Path
 from update import fetch_hls_bytes, allowed, direct_media_ok, request_headers
 
+import update as update_module
+
+# Match the ordinary player headers explicitly published by the source M3U files.
+# This affects only the read-only probe; no token or DRM handling is added.
+_original_request_headers = update_module.request_headers
+def _candidate_request_headers(uri, cap):
+    headers = _original_request_headers(uri, cap)
+    host = (urllib.parse.urlsplit(uri).hostname or "").lower()
+    if host == "4ce5e2d62ee2c10e43c709f9b87c44d5.streamhost.cc":
+        headers["User-Agent"] = "stream"
+    if host == "116.90.120.149":
+        headers["User-Agent"] = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+    return headers
+update_module.request_headers = _candidate_request_headers
+
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
     # 2026-11-03: independent public GitHub listings, non-BDIX-oriented HTTPS
@@ -566,6 +581,43 @@ CANDIDATES = [
      "expected_audio":"hi","min_height":720,
      "identity_sources":[
        "pastecode.io public IPTV M3U (2022): exact endpoint labelled Disney Channel HD"
+     ]},
+
+    # 2026-12-02 new public non-BDIX source leads with independent channel labels.
+    {"channel":"Disney HD Hindi","url":"http://116.90.120.149:8000/play/a11r/index.m3u8",
+     "evidence":"Two independent public M3U lists identify this exact feed as Disney Channel India HD (1080p); verify actual Hindi speech and decoded >=720p video before publication.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/Teekpoqid/iptv/iptvorg-hindi.m3u: exact URL labelled Disney Channel (India) HD (1080p), separate from Disney Junior",
+       "github.com/whytechofficial/FliXtended/assets/live_tv/ganga.m3u: exact URL labelled Disney Channel India HD"
+     ]},
+    {"channel":"Sonic Hindi","url":"http://103.140.254.2:3500/live/815.m3u8",
+     "evidence":"Public HLS list labels channel ID 815 SONIC; independent JioTV channel map identifies ID 815 as Sonic Hindi with Hindi language and official logo. Verify actual spoken Hindi.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/KaneenApp/NeuroSources/playlist/b1otto-Kids.m3u: exact endpoint /live/815.m3u8 labelled SONIC in Hindi kids group",
+       "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 815 explicitly Sonic Hindi, tvg-language Hindi"
+     ]},
+    {"channel":"Sonic Bangla","url":"http://103.140.254.2:3500/live/1345.m3u8",
+     "evidence":"Public Notes.io M3U labels exact endpoint Sonic Bangla, ID 1345, Bengali language and official Jio logo; independent JioTV list maps ID 1345 to Sonic Bangla. Verify actual Bengali speech.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "notes.io/euScX: exact endpoint /live/1345.m3u8 labelled Sonic Bangla, tvg-language Bengali",
+       "github.com/SArun61/IPTV/Jio.m3u: Jio channel ID 1345 explicitly Sonic Bangla, tvg-language Bengali"
+     ]},
+    {"channel":"Sonic Bangla","url":"https://jioapi.sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
+     "evidence":"Two public Jio M3U sources label this exact API URL Sonic Bangla, ID 1345, Bengali language and official Jio logo.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/SArun61/IPTV/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali",
+       "github.com/Jazzdar1/darfree.tv/Jio.m3u: exact API URL labelled Sonic Bangla, Bengali"
+     ]},
+    {"channel":"Sonic Bangla","url":"https://sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
+     "evidence":"Two public Jio M3U/Gist sources label this exact API URL Sonic Bangla, ID 1345, Bengali language and official Jio logo.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "gist.github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46: exact API URL labelled Sonic Bangla, ID 1345, Bengali",
+       "gist.github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9: exact API URL labelled Sonic Bangla, ID 1345, Bengali"
      ]},
 
 ]
