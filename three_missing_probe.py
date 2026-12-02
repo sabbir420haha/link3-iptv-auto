@@ -35,6 +35,9 @@ def _candidate_request_headers(uri, cap):
     if host == "ranapk.online":
         # Public OPPLEX source M3U explicitly requires the RANAPK UA.
         headers["User-Agent"] = "RANAPK"
+    if host == "port.denver1769.fun":
+        # Public OPPLEX source M3U explicitly requires this player UA.
+        headers["User-Agent"] = "Denver1769"
     if host == "cdn.pishow.tv" or host in {"cdn-2.pishow.tv", "cdn-4.pishow.tv"}:
         # Exact ordinary Android UA published beside the Disney HD M3U entry.
         headers["User-Agent"] = "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
@@ -1277,6 +1280,19 @@ CANDIDATES = [
     {"channel": "Sonic Bangla", "url": "https://ott.bingebd.com/live/ngrp:sonic_all/chunklist.m3u8", "evidence": "Public BingeBD M3U sources expose the exact sonic_all feed as Sonic / Sonic (Bangla) with the official Sonic logo; verify Bengali audio and non-BDIX origin.", "expected_audio": "bn", "identity_sources": ["github.com/Shetara/ab/Web-Tv: BingeBD Sonic feed with official Sonic logo", "github.com/lolz1990/my/bngbd: exact sonic_all HLS URL explicitly labelled Sonic (Bangla)", "github.com/skmasum98/IPTV/myiptv.m3u8: independent Sonic Bangla feed under same BingeBD provider"], "source_network_note": "Resolve Binge manifest and segment hosts; confirm the route is globally accessible and not BDIX-only before publication."},
     {"channel": "Sonic Bangla", "url": "http://ott.bingebd.com/live/ngrp:sonic_all/Live-TV™.m3u8", "evidence": "Public BingeBD M3U sources expose the exact sonic_all feed as Sonic / Sonic (Bangla) with the official Sonic logo; verify Bengali audio and non-BDIX origin.", "expected_audio": "bn", "identity_sources": ["github.com/Shetara/ab/Web-Tv: BingeBD Sonic feed with official Sonic logo", "github.com/lolz1990/my/bngbd: exact sonic_all HLS URL explicitly labelled Sonic (Bangla)", "github.com/skmasum98/IPTV/myiptv.m3u8: independent Sonic Bangla feed under same BingeBD provider"], "source_network_note": "Resolve Binge manifest and segment hosts; confirm the route is globally accessible and not BDIX-only before publication."},
     {"channel": "Sonic Bangla", "url": "http://ott.bingebd.com/live/ngrp:sonic_all/chunklist.m3u8", "evidence": "Public BingeBD M3U sources expose the exact sonic_all feed as Sonic / Sonic (Bangla) with the official Sonic logo; verify Bengali audio and non-BDIX origin.", "expected_audio": "bn", "identity_sources": ["github.com/Shetara/ab/Web-Tv: BingeBD Sonic feed with official Sonic logo", "github.com/lolz1990/my/bngbd: exact sonic_all HLS URL explicitly labelled Sonic (Bangla)", "github.com/skmasum98/IPTV/myiptv.m3u8: independent Sonic Bangla feed under same BingeBD provider"], "source_network_note": "Resolve Binge manifest and segment hosts; confirm the route is globally accessible and not BDIX-only before publication."},
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://port.denver1769.fun/oplx5.m3u8?id=167551",
+        "evidence": "moajzim47/moajzimofficials public M3U lists OPPLEX ID 167551 as DISNEY HD and explicitly supplies User-Agent Denver1769; verify actual India identity, Hindi audio, >=720p and non-BDIX media origin.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/moajzim47/moajzimofficials/It's-Unique-Hexa-MoAj-STREAMZ-PLAY.M3U: exact ID 167551 Disney HD mapping and source-published Denver1769 UA",
+            "github.com/rbhanwala/tv/tv.html: independent OPPLEX ID 167551 labelled Disney Channel India, separate from Junior",
+            "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India EPG identity"
+        ],
+        "source_network_note": "Resolve manifest and media hosts; require globally routed non-BDIX ASN evidence before publication."
+    },
 ]
 
 def is_media_fragment(data):
