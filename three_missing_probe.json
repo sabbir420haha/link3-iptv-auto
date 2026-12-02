@@ -1,11 +1,11 @@
 {
   "skipped_duplicate_or_user_failed": 6,
-  "checked_utc": "2026-12-02T00:30:33.417474+00:00",
+  "checked_utc": "2026-12-02T00:41:38.770206+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 123,
+  "candidate_count": 125,
   "verified_media_candidates": 2,
   "speech_checked_candidates": 1,
-  "speech_detector": "unavailable: ModuleNotFoundError: No module named 'requests'",
+  "speech_detector": "faster-whisper-base",
   "publish_eligible_candidates": 0,
   "publication_authorized": false,
   "candidates": [
@@ -3297,6 +3297,7 @@
         "github.com/moajzim47/moajzimofficials: Disney HD, ID 167551, RANAPK player header",
         "github.com/rbhanwala/tv: Disney Channel India (not Disney Junior), ID 167551"
       ],
+      "speech_error": "TypeError: open() got an unexpected keyword argument 'metadata_errors'",
       "metadata_language_mismatch": true
     },
     {
@@ -3329,7 +3330,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno 113] No route to host>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/whytechofficial/FliXtended: Disney Channel India HD",
@@ -3768,6 +3769,86 @@
       "identity_evidence_sources": [
         "github.com/swapnilpachare2/tv/freedishPlayer.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD",
         "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "http://14.102.123.50:5001/live/815.m3u8",
+      "evidence": "Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 815 to Sonic Hindi/Hindi; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
+        "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 4,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
+        "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
+      ]
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://14.102.123.50:5001/live/1345.m3u8",
+      "evidence": "Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 1345 to Sonic Bangla/Bengali; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
+        "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 4,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
+        "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
       ]
     }
   ]
