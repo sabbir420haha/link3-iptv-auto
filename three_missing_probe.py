@@ -553,6 +553,21 @@ CANDIDATES = [
        "github.com/Mostak840590/BD_Playlist_400-_Channels/index.m3u: independent exact endpoint labelled SONIC"
      ]},
 
+    # 2026-12-02 additional public HLS endpoints found in independent M3U files.
+    {"channel":"Sonic Hindi","url":"http://4ce5e2d62ee2c10e43c709f9b87c44d5.streamhost.cc/m3u8/Kids/4415aa98f2f6f59.m3u8",
+     "evidence":"Two public M3U sources explicitly label this exact URL SONIC NICKELODEON SONIC HINDI; the source M3U declares User-Agent=stream. Verify HLS media and spoken Hindi.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/junaid33/dark/india.m3u: exact URL labelled SONIC NICKELODEON SONIC HINDI",
+       "github.com/imranemon1/emon/Playlist-Kids.m3u8: exact URL labelled SONIC NICKELODEON SONIC HINDI"
+     ]},
+    {"channel":"Disney HD Hindi","url":"http://103.131.212.138:8000/play/a03u/index.m3u8",
+     "evidence":"One public PasteCode M3U labels this endpoint Disney Channel HD. Test only as a lead; require independent India/Disney identity evidence, Hindi audio and >=720p before publication.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "pastecode.io public IPTV M3U (2022): exact endpoint labelled Disney Channel HD"
+     ]},
+
 ]
 
 def is_media_fragment(data):
