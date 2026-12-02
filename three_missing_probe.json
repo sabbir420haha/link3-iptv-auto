@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 11,
-  "checked_utc": "2026-12-02T06:46:40.086027+00:00",
+  "skipped_duplicate_or_user_failed": 12,
+  "checked_utc": "2026-12-02T06:54:26.185616+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 140,
+  "candidate_count": 141,
   "verified_media_candidates": 1,
   "speech_checked_candidates": 0,
   "speech_detector": "unavailable",
@@ -4379,6 +4379,41 @@
         "github.com/Ferdos-Live-Tv/VIP/dd.m3u: exact endpoint labelled SONIC with official Sonic logo",
         "github.com/Mrlivetv/BD_Playlist_by_-Fredflix1.m3u/index.m3u: exact endpoint labelled SONIC with Sonic logo",
         "github.com/Mostak840590/BD_Playlist_400-_Channels/index.m3u: independent exact endpoint labelled SONIC"
+      ]
+    },
+    {
+      "channel": "Disney HD Hindi",
+      "url": "http://103.131.212.138:8000/play/a03u/index.m3u8",
+      "evidence": "One public PasteCode M3U labels this endpoint Disney Channel HD. Test only as a lead; require independent India/Disney identity evidence, Hindi audio and >=720p before publication.",
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "pastecode.io public IPTV M3U (2022): exact endpoint labelled Disney Channel HD"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 1,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "pastecode.io public IPTV M3U (2022): exact endpoint labelled Disney Channel HD"
       ]
     }
   ]
