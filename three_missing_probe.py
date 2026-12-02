@@ -40,6 +40,7 @@ def _candidate_request_headers(uri, cap):
         headers["Referer"] = "https://www.yupptv.com/livetv" if path.endswith("/SONIC.m3u8") else "https://www.yupptv.com/"
     return headers
 update_module.request_headers = _candidate_request_headers
+request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
