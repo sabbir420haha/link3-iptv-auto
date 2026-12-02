@@ -748,6 +748,143 @@ CANDIDATES = [
         ]
     },
 
+
+    # 2026-12-02 fresh non-BDIX-oriented public Jio/Tata relays.
+    # Read-only probes only: require live media bytes, two independent identity sources,
+    # actual Hindi/Bengali audio, and Disney >=720p before any playlist publication.
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://jio.jiotv.link/api/app/live.php?id=815&e=.m3u8",
+        "evidence": "Fresh public Jio M3U maps this endpoint to Sonic Hindi, Jio ID 815, Hindi audio and official logo.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: exact URL, ID 815, Sonic Hindi, tvg-language Hindi",
+            "github.com/swapnilpachare2/tv/jiotv.m3u: independent ID 815 mapping to Sonic Hindi, Hindi"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://jio.jiotv.link/api/app/live.php?id=1345&e=.m3u8",
+        "evidence": "Fresh public Jio M3U maps this endpoint to Sonic Bangla, Jio ID 1345, Bengali audio and official logo.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: exact URL, ID 1345, Sonic Bangla, tvg-language Bengali",
+            "github.com/swapnilpachare2/tv/jiotv.m3u: independent ID 1345 mapping to Sonic Bangla, Bengali"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://qrpay.fun/TS-JioTV-main/app/live.php?id=815&e=.m3u8",
+        "evidence": "Fresh public JioTV M3U explicitly labels this endpoint Sonic Hindi with Hindi language.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/swapnilpachare2/tv/jiotv.m3u: exact URL, ID 815, Sonic Hindi, Hindi",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: independent ID 815 mapping to Sonic Hindi, Hindi"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://qrpay.fun/TS-JioTV-main/app/live.php?id=1345&e=.m3u8",
+        "evidence": "Fresh public JioTV M3U explicitly labels this endpoint Sonic Bangla with Bengali language.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/swapnilpachare2/tv/jiotv.m3u: exact URL, ID 1345, Sonic Bangla, Bengali",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: independent ID 1345 mapping to Sonic Bangla, Bengali"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://techmaxlive.ml/live.php?c=sonic_Hindi&q=1200&e=junk.m3u8",
+        "evidence": "Public M3U explicitly labels this as Sonic Hindi; test only as a fresh public HLS candidate.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/rudrow/iptv/shima: exact endpoint labelled Sonic Hindi",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: Jio ID 815 maps to Sonic Hindi with Hindi language and official logo"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://snehjiotv.in1.bitmana.io/snehjioox.php?c=Sonic_Bangla&q=1200&e=junk.m3u8",
+        "evidence": "Public Jio FHD M3U explicitly labels this endpoint Sonic Bangla, ID 1345, with the official Sonic Bangla logo.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/nepalicana/iptv/Jio FHD.m3u8: exact endpoint, ID 1345, Sonic Bangla and official logo",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: independent ID 1345 mapping to Sonic Bangla, Bengali"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://4v9v.short.gy/sonban.m3u8",
+        "evidence": "Public M3U labels this short HLS endpoint SONIC BANGLA; redirect and actual feed identity must be verified.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/rudrow/iptv/shima: exact endpoint labelled SONIC.BANGLA LTWS",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: Jio ID 1345 maps to Sonic Bangla with Bengali language and official logo"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://condo-located-vitamins-please.trycloudflare.com/app/live.php?id=815&e=.m3u8",
+        "evidence": "Public Jio M3U explicitly labels this Cloudflare endpoint Sonic Hindi, ID 815, Hindi language.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Azeemkureshi/My-Playlist/My.Playlist.m3u8: exact endpoint, ID 815, Sonic Hindi, tvg-language Hindi",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: independent ID 815 mapping to Sonic Hindi, Hindi"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://condo-located-vitamins-please.trycloudflare.com/app/live.php?id=1345&e=.m3u8",
+        "evidence": "Public Jio M3U explicitly labels this Cloudflare endpoint Sonic Bangla, ID 1345, Bengali language.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Azeemkureshi/My-Playlist/My.Playlist.m3u8: exact endpoint, ID 1345, Sonic Bangla, tvg-language Bengali",
+            "github.com/AlahiMajnurOsama/Tv/JioTv.m3u: independent ID 1345 mapping to Sonic Bangla, Bengali"
+        ]
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://jasss.whf.bz/SAINI/play.m3u8?id=11639",
+        "evidence": "Fresh public M3U labels this Tata relay DISNEY CHANNEL INDIA; HD and Hindi audio remain unverified.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Arsks12/stalker/mixed.m3u: exact endpoint labelled DISNEY CHANNEL INDIA; Disney Junior is a separate ID",
+            "github.com/Little-Singham/G/M3U8: independent Tata channel ID 11639 mapped to DISNEY CHANNEL INDIA"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://jasss.whf.bz/SAINI/play.m3u8?id=11667",
+        "evidence": "Fresh public M3U explicitly labels this Tata relay SONIC HINDI.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Arsks12/stalker/mixed.m3u: exact endpoint labelled SONIC HINDI",
+            "github.com/Little-Singham/G/M3U8: independent Tata channel ID 11667 mapped to SONIC"
+        ]
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://mini.allinonereborn.site/tatatv/tatatvnew.php?id=11639",
+        "evidence": "Fresh public M3U labels this Tata relay DISNEY CHANNEL INDIA; no assumption of HD or Hindi audio.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Little-Singham/G/M3U8: exact endpoint, ID 11639, DISNEY CHANNEL INDIA",
+            "github.com/Arsks12/stalker/mixed.m3u: independent ID 11639 labelled DISNEY CHANNEL INDIA; Disney Junior is separate"
+        ]
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://mini.allinonereborn.site/tatatv/tatatvnew.php?id=11667",
+        "evidence": "Fresh public M3U labels this Tata relay SONIC; Hindi audio must be proven by stream metadata or speech.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Little-Singham/G/M3U8: exact endpoint, ID 11667, SONIC",
+            "github.com/Arsks12/stalker/mixed.m3u: independent ID 11667 labelled SONIC HINDI"
+        ]
+    }
+
 ]
 
 def is_media_fragment(data):
