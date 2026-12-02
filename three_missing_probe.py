@@ -31,6 +31,9 @@ def _candidate_request_headers(uri, cap):
     if host == "ranapkz.site":
         # The user-confirmed main Disney pin is served only with this UA.
         headers["User-Agent"] = "RANAPK"
+    if host == "cdn.pishow.tv":
+        # Exact ordinary Android UA published beside the Disney HD M3U entry.
+        headers["User-Agent"] = "Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)"
     return headers
 update_module.request_headers = _candidate_request_headers
 
@@ -912,6 +915,93 @@ CANDIDATES = [
             "github.com/rakeshnirzari1/parimaltv/india_working_channels.m3u: exact URL, DisneyChannel.in@HD 1080p and separate Disney International HD",
             "github.com/SajadTroy/openstream/streams/in.m3u: exact URL, DisneyChannel.in@HD 1080p and separate Disney Junior"
         ]
+    },
+
+
+    # 2026-12-03 fresh global/non-BDIX-oriented public-list discoveries.
+    # Read-only runner checks. No playlist changes until every channel passes
+    # actual media, decode, channel identity, audio-language and Disney HD gates.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://cdn.pishow.tv/live/1622/master.m3u8",
+        "evidence": "m3u-iptv/live index.m3u labels this exact Pishow endpoint DISNEY CHANNEL HD with tvg-id DISNEY.CHANNEL.in and a separate Disney JR entry; source publishes the ordinary Dalvik UA. Hindi audio and >=720p must be verified from the actual manifest/streams.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
+            "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
+        ],
+        "source_network_note": "Public Pishow CDN hostname; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://103.168.18.83/zan/app/live.php?id=815&e=.m3u8",
+        "evidence": "imlovekumar/Loves kids M3U exposes this exact Jio ID 815 endpoint as Sonic Hindi with Hindi tvg-language and official Jio logo; verify live media and spoken/metadata language.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/imlovekumar/Loves/kids: exact endpoint, Jio ID 815, Sonic Hindi, Hindi language and official logo",
+            "github.com/arshdeep1112/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 815 Sonic Hindi/Hindi mapping and official logo",
+            "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
+        ],
+        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN."
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://103.168.18.83/zan/app/live.php?id=1345&e=.m3u8",
+        "evidence": "imlovekumar/Loves kids M3U exposes this exact Jio ID 1345 endpoint as Sonic Bangla with Bengali tvg-language and official Jio logo; verify live media and spoken/metadata language.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/imlovekumar/Loves/kids: exact endpoint, Jio ID 1345, Sonic Bangla, Bengali language and official logo",
+            "github.com/arshdeep1112/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo",
+            "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "103.168.18.0/24 is announced by AS138246 Netclues Technologies Private Limited, India; not a Bangladesh BDIX ASN."
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
+        "evidence": "Multiple public M3Us publish this exact HLS endpoint as Sonic/Sonic Hindi; this no-token variant is distinct from the optional token=test URL. Verify actual channel/audio before any use.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Vikassm73/AjaykRepo/Zips/India.m3u: exact HLS endpoint labelled Sonic Nickeloden",
+            "github.com/aks2312/OIJ/Jiotry: exact HLS endpoint labelled Sonic Nickeloden",
+            "github.com/Sonuiptvnew/Sonuiptvnew/sonuiptvjunennew.m3u: exact HLS endpoint labelled Sonic"
+        ],
+        "source_network_note": "144.217.70.181 is announced by AS16276 OVH SAS, Canada; globally routed, non-BDIX."
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://serverbackupchannel.xyz/jiotvchannel/app/live/1345/Sonic_Bangla/index.m3u8",
+        "evidence": "Hasibfy37/Iptv Final.m3u publishes this exact public HLS path as Sonic Bangla; cross-check Jio ID 1345/Bengali and verify the host is not Bangladesh-only before any publication.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Hasibfy37/Iptv/Final.m3u: exact HLS URL labelled Sonic Bangla",
+            "github.com/arshdeep1122/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo",
+            "github.com/Mrlivetv/Fredlix/jiotv.m3u: independent Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "Hostname ASN/region must be resolved and verified before publication."
+    },
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://madplay.live/hls/jiotv/stream.php?id=815&e=.m3u8",
+        "evidence": "HTTP transport variant of the public Jio 815 HLS relay listed by Mrlivetv/Fredlix; HTTPS variant previously failed certificate validation, so this is a separate read-only test and no TLS verification is disabled.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/Mrlivetv/Fredlix/playlist.html: public Jio ID 815 Sonic Hindi relay",
+            "github.com/arshdeep1122/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 815 Sonic Hindi/Hindi mapping and official logo"
+        ],
+        "source_network_note": "Public host; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://madplay.live/hls/jiotv/stream.php?id=1345&e=.m3u8",
+        "evidence": "HTTP transport variant of the public Jio 1345 HLS relay listed by Mrlivetv/Fredlix; HTTPS variant previously failed certificate validation, so this is a separate read-only test and no TLS verification is disabled.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Mrlivetv/Fredlix/playlist.html: public Jio ID 1345 Sonic Bangla relay",
+            "github.com/arshdeep1122/Indian-IPTV/channels/iptv_kids.m3u8: independent Jio ID 1345 Sonic Bangla/Bengali mapping and official logo"
+        ],
+        "source_network_note": "Public host; verify globally routable resolution and reject Bangladesh-only/BDIX routing before publication."
     },
 
 ]
