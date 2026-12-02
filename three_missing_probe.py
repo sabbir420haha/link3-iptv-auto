@@ -502,6 +502,57 @@ CANDIDATES = [
     {"channel":"Sonic Hindi","url":"http://103.84.57.155:8000/play/a03y/index.m3u8","evidence":"Independent public lists label the exact feed Nickelodeon Sonic; spoken Hindi must be verified rather than inferred from its generic name","expected_audio":"hi","identity_sources":["github.com/softonfile/iptv/in-bd.m3u8: exact URL labelled Nickelodeon Sonic (MULTI), official Sonic logo","github.com/KMABIDHASAN63/XYZ/Website.m3u: exact URL labelled NICKELODEON SONIC"]},
     {"channel":"Sonic Bangla","url":"https://mini1.allinonereborn.xyz/jiotv-ww192/app/ts_live_1345.m3u8","evidence":"Public JioTV M3U lists ID 1345 as Sonic Bangla; alternate Jio proxy route not previously probed","expected_audio":"bn","identity_sources":["github.com/sohelkhan812421/boss/SOHELKHAN2025IPTV.m3u: exact URL labelled Sonic Bangla ID 1345","github.com/rkbro23/rk_playlist/JIOTV.m3u: independent Sonic Bangla ID 1345 and Bengali language mapping"]},
 
+    # 2026-12-02 fresh public non-BDIX source discoveries; audit only.
+    # Disney feeds must prove India/Disney Channel identity, Hindi speech and >=720p;
+    # a separate Disney Junior URL in the same source is explicitly not accepted.
+    {"channel":"Disney HD Hindi","url":"https://feed.play.mv/live/10005200/QjZ4g9TmAa/master.m3u8",
+     "evidence":"Public M3U sources: tipslab/indian-bangla-iptv premium-fhd.m3u explicitly says Disney Channel (Hindi); imranemon1/emon Iptv.m3u and Robertlittle2469 Kids Playlist independently label Disney Channel Hindi. Hindi, India identity and >=720p still require media verification.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/tipslab/indian-bangla-iptv/premium-fhd.m3u: exact feed explicitly labelled Disney Channel (Hindi)",
+       "github.com/imranemon1/emon/Iptv.m3u: exact feed labelled Disney Channel-Hindi 3, separate from Disney Junior",
+       "github.com/Robertlittle2469/porn/Kids Playlist/kids.m3u: exact feed labelled Disney Channel Hindi; Disney Junior separately listed"
+     ]},
+    {"channel":"Disney HD Hindi","url":"https://cloud.plus-dns.com/live/88752.m3u8",
+     "evidence":"Two public M3U sources label this exact feed Disney Channel and list Disney Junior separately at 88753. Require Hindi speech, actual India-feed identity and >=720p before publication.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/tahsin-i-naim/iptv/Channel-List-One.m3u: exact feed labelled DISNEY CHANNEL, distinct from NICKELODEON and NICK JR",
+       "github.com/sohelkhan812421/boss/SOHELKHANIPTV2025.m3u: exact feed labelled Disney Channel; Disney Junior separately listed at 88753"
+     ]},
+    {"channel":"Disney HD Hindi","url":"https://disneyhindi-lh.akamaihd.net/i/disneyhindi_1@174991/master.m3u8",
+     "evidence":"Public Hindi IPTV validator M3U explicitly labels this Akamai hostname Disney Channel Hindi [IN] [International Hindi]; verify current HLS, speech and >=720p.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/Abhiboss07/HindiIPTVValidator/ENHANCED_HINDI_GUIDE.md: exact Akamai URL labelled Disney Channel Hindi, country IN"
+     ]},
+    # Jio CDN publishes a channel-specific Hindi audio rendition; do not use a
+    # generic Sonic master if this explicit rendition is reachable.
+    {"channel":"Sonic Hindi","url":"https://prod-ent-live-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=765200.m3u8",
+     "evidence":"github.com/Hasibfy37/Iptv/Final.m3u publishes this exact Sonic Jio Hindi rendition; ak-office-pvt/aklive-v3 Voot master independently lists the Sonic Hindi audio rendition. Require live media, decoded audio and spoken Hindi.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/Hasibfy37/Iptv/Final.m3u: exact URL follows the Sonic channel label and names the Hindi audio rendition",
+       "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: independent Sonic master lists Hindi audio rendition with resolution variants"
+     ]},
+    {"channel":"Sonic Hindi","url":"https://prod-sports-north-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/Sonic_Nickelodeon_voot_MOB-audio_98835_hin=98800-video=765200.m3u8",
+     "evidence":"Independent public Jio Voot master lists this exact Hindi audio rendition for Sonic Nickelodeon; test direct rendition rather than the previously failing generic master.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/ak-office-pvt/aklive-v3/master/m3u8/Voot/Sonic_Nickelodeon.m3u8: exact Sonic Hindi rendition and variant metadata",
+       "github.com/Hasibfy37/Iptv/Final.m3u: Sonic Jio feed with Hindi audio track mapping"
+     ]},
+    # Public sources label this endpoint SONIC; spoken Bengali must be detected
+    # before it can be accepted as the requested Sonic Bangla channel.
+    {"channel":"Sonic Bangla","url":"http://14.102.123.50:9080/play/a05z",
+     "evidence":"Independent public M3U lists from Ferdos-Live-Tv, Mrlivetv and Mostak label this exact endpoint SONIC with the Sonic logo. It is not assumed to be Bangla; Bengali speech must be verified.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/Ferdos-Live-Tv/VIP/dd.m3u: exact endpoint labelled SONIC with official Sonic logo",
+       "github.com/Mrlivetv/BD_Playlist_by_-Fredflix1.m3u/index.m3u: exact endpoint labelled SONIC with Sonic logo",
+       "github.com/Mostak840590/BD_Playlist_400-_Channels/index.m3u: independent exact endpoint labelled SONIC"
+     ]},
+
 ]
 
 def is_media_fragment(data):
