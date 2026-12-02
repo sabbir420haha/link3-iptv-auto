@@ -593,6 +593,11 @@ def request_headers(uri, cap):
 
 def fetch_hls_bytes(uri, cap=24000, timeout=9):
     """Try standard HLS byte Range then ordinary GET. Never download more than cap."""
+    host = (urllib.parse.urlsplit(uri).hostname or "").lower()
+    if host.endswith("dinesh29.com.np"):
+        timeout = max(timeout, 20)  # public Nepal relay has slower first-byte response
+    elif host.endswith("000webhostapp.com"):
+        timeout = max(timeout, 14)
     if not allowed(uri):
         raise ValueError("filtered remote URL")
     h = request_headers(uri, cap)
