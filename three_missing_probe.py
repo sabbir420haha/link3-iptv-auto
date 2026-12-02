@@ -466,6 +466,25 @@ CANDIDATES = [
        "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
      ]},
 
+    {"channel":"Sonic Hindi","url":"http://14.102.123.50:5001/live/815.m3u8",
+     "evidence":"Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 815 to Sonic Hindi/Hindi; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+       "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
+       "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
+       "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
+     ]},
+    {"channel":"Sonic Bangla","url":"http://14.102.123.50:5001/live/1345.m3u8",
+     "evidence":"Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 1345 to Sonic Bangla/Bengali; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/BDIXIPTVHUB/BDIXIPTVHUB/jio_tv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+       "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
+       "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
+       "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
+     ]},
+
 ]
 
 def is_media_fragment(data):
