@@ -555,7 +555,9 @@ def test(entry):
             if result["media_segment_verified"]:
                 try:
                     headers = request_headers(entry["url"], 24000)
-                    command = ["ffprobe", "-v", "error", "-rw_timeout", "8000000"]
+                    probe_host = (urllib.parse.urlsplit(entry["url"]).hostname or "").lower()
+                    probe_timeout_us = 20000000 if probe_host.endswith("dinesh29.com.np") else 8000000
+                    command = ["ffprobe", "-v", "error", "-rw_timeout", str(probe_timeout_us)]
                     if headers.get("User-Agent"):
                         command.extend(["-user_agent", headers["User-Agent"]])
                     extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
@@ -596,7 +598,7 @@ def test(entry):
                         result["ffprobe_error"] = (proc.stderr or "ffprobe returned no stream data")[:200]
                     # Decode one actual video frame; manifest and segment bytes alone
                     # do not prove that the media payload is decodable.
-                    decode = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", "8000000"]
+                    decode = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", str(probe_timeout_us)]
                     if headers.get("User-Agent"):
                         decode.extend(["-user_agent", headers["User-Agent"]])
                     if extra_headers:
@@ -651,7 +653,9 @@ def verify_speech_language(row, model):
         handle = tempfile.NamedTemporaryFile(suffix=".wav", delete=False)
         path = handle.name
         handle.close()
-        command = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", "10000000"]
+        speech_host = (urllib.parse.urlsplit(row["url"]).hostname or "").lower()
+        speech_timeout_us = 20000000 if speech_host.endswith("dinesh29.com.np") else 10000000
+        command = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-rw_timeout", str(speech_timeout_us)]
         if headers.get("User-Agent"):
             command.extend(["-user_agent", headers["User-Agent"]])
         extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
