@@ -441,7 +441,10 @@ def test(entry):
               "decoded_video_height": 0, "video_decode_ok": False,
               "identity_evidence_count": len(set(entry.get("identity_sources", []))),
               "channel_identity_verified": False, "hindi_or_bangla_audio_verified": False,
-              "link3_verified": bool(entry.get("user_verified_link3", False)),\n              "audio_stream_present": False, "speech_language": None,\n              "speech_language_probability": 0.0, "speech_text_chars": 0,\n              "speech_language_verified": False, "language_evidence_conflict": False,
+              "link3_verified": bool(entry.get("user_verified_link3", False)),
+              "audio_stream_present": False, "speech_language": None,
+              "speech_language_probability": 0.0, "speech_text_chars": 0,
+              "speech_language_verified": False, "language_evidence_conflict": False,
               "publish_eligible": False,
               "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback."}
     current = entry["url"]
@@ -600,7 +603,7 @@ def verify_speech_language(row, model):
             command.extend(["-user_agent", headers["User-Agent"]])
         extra_headers = {k: v for k, v in headers.items() if k.lower() != "user-agent"}
         if extra_headers:
-            command.extend(["-headers", "".join(f"{k}: {v}\\r\\n" for k, v in extra_headers.items())])
+            command.extend(["-headers", "".join(f"{k}: {v}\r\n" for k, v in extra_headers.items())])
         command.extend([
             "-i", row["url"], "-map", "0:a:0", "-t", "25",
             "-vn", "-ac", "1", "-ar", "16000", "-c:a", "pcm_s16le", path,
