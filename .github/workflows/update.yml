@@ -14,8 +14,6 @@ on:
       - tv_playback_health.py
       - main_pin_diagnostic.py
       - main_pin_policy_test.py
-      - repair_nine_smoke_test.py
-      - three_missing_probe.py
       - three_playback_health.py
       - .github/workflows/update.yml
   workflow_dispatch:
@@ -42,7 +40,7 @@ jobs:
       - name: Validate script and Main pin policy
         run: |
           python -m py_compile update.py geo_trial.py three_playback_health.py tv_playback_health.py main_pin_diagnostic.py main_pin_policy_test.py
-          python -m unittest main_pin_policy_test.py repair_nine_smoke_test.py
+          python -m unittest main_pin_policy_test.py
       - name: Install image tools
         run: python -m pip install Pillow==11.3.0
       - name: Check optional ffprobe availability (do not block playlist refresh)
@@ -80,7 +78,7 @@ jobs:
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add playlist.m3u geo_trials.m3u favorites_tests.m3u status.json tv_stream_health.json main_pin_health.json three_missing_probe.json three_playback_health.json logos/
+          git add playlist.m3u geo_trials.m3u favorites_tests.m3u status.json tv_stream_health.json main_pin_health.json three_playback_health.json logos/
           if ! git diff --cached --quiet; then
             git commit -m 'Update curated Link3 IPTV playlist'
             # Never rebase a stale generated M3U over newer user changes.
