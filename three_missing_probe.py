@@ -1317,6 +1317,46 @@ CANDIDATES = [
         ]
     }
 
+
+    # 2026-12-03 fresh public-list discoveries (read-only; not user-failed URLs).
+    # Sonic Hindi: Jio ID 815, independently named in public playlists.
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
+        "evidence": "Fresh public JEO-IPTV-Playlist-By-Techedubyte M3U lists this exact endpoint as Sonic Hindi; compare Jio ID 815 with SM-IPTV public list.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/hmripon66/JEO-IPTV-Playlist-By-Techedubyte: exact URL labelled Sonic Hindi with official Jio logo",
+            "github.com/sm-monirulislam/SM-IPTV: Jio ID 815 explicitly labelled Sonic Hindi"
+        ],
+        "source_network_note": "Resolve media host and segments; require globally routed non-BDIX origin."
+    },
+    # Sonic Bangla: public Jio 1345 relay (not the BDIX Balaji host).
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://sflex07.fun:443/07/jio/app/ts_live_1345.m3u8",
+        "evidence": "Fresh public Jio playlist gist identifies ID 1345 as Sonic Bangla with official Jio logo; independently cross-check with published Jio 1345 listings.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/Dev-Gaminger010/jio.m3a: exact Jio ID 1345 Sonic Bangla endpoint and official logo",
+            "github.com/niptv/tvtelugu.github.io/playlist/jio.html: exact Jio ID 1345 Sonic Bangla/Bengali mapping"
+        ],
+        "source_network_note": "Resolve media host and segments; require globally routed non-BDIX origin."
+    },
+    # Disney Channel India HD (not Disney Junior); public listing labels 1080p.
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://103.250.28.74:8000/play/a01k/index.m3u8",
+        "evidence": "Fresh public ZeiTeria playlist explicitly labels this exact feed Disney Channel (India) HD (1080p); independently verify station identity, Hindi speech and >=720p rendition.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/ZeiTeria/68851fb02bbb95525d89ff0ff0afceae/playlist.m3u: exact URL labelled Disney Channel (India) HD (1080p)",
+            "iptvshub.net/channels/stations/in/disneychannel: DisneyChannel.in HD feed identity and Hindi as an HD audio language"
+        ],
+        "source_network_note": "Resolve media host and segments; require globally routed non-BDIX origin."
+    },
+
 ]
 
 def is_media_fragment(data):
