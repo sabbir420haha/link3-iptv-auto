@@ -1315,7 +1315,7 @@ CANDIDATES = [
             "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvskystream: Disney Hindi (2), exact Play.mv /1.m3u8 URL",
             "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvfree: Disney Channel variants from same provider"
         ]
-    }
+    },
 
 
     # 2026-12-03 fresh public-list discoveries (read-only; not user-failed URLs).
