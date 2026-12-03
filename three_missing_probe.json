@@ -1,6 +1,6 @@
 {
-  "skipped_duplicate_or_user_failed": 24,
-  "checked_utc": "2026-12-02T19:16:48.528697+00:00",
+  "skipped_duplicate_or_user_failed": 26,
+  "checked_utc": "2026-12-03T05:35:45.917634+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 208,
   "verified_media_candidates": 2,
@@ -158,7 +158,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "manifest_hosts": [
+        "ccntv.anytv.live"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -280,7 +283,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -1468,7 +1471,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "manifest_hosts": [
+        "redmi.allinonereborn.xyz"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2160,7 +2166,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2526,7 +2532,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>",
+      "manifest_hosts": [
+        "mini1.allinonereborn.xyz"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3434,7 +3443,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 523: <none>",
+      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, ID 167551, RANAPK player header",
@@ -3472,7 +3481,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 113] No route to host>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/whytechofficial/FliXtended: Disney Channel India HD",
@@ -4490,7 +4499,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error _ssl.c:994: The handshake operation timed out>",
+      "manifest_hosts": [
+        "mini1.allinonereborn.xyz"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/sohelkhan812421/boss/SOHELKHAN2025IPTV.m3u: exact URL labelled Sonic Bangla ID 1345",
@@ -4640,7 +4652,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 113] No route to host>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/KaneenApp/NeuroSources/playlist/b1otto-Kids.m3u: exact endpoint /live/815.m3u8 labelled SONIC in Hindi kids group",
@@ -4677,7 +4689,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 113] No route to host>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "notes.io/euScX: exact endpoint /live/1345.m3u8 labelled Sonic Bangla, tvg-language Bengali",
@@ -5647,7 +5659,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpjshbek79.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpkcgt6sxs.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6550,7 +6562,7 @@
       ],
       "min_height": 720,
       "source_network_note": "Resolve manifest and media-segment hosts; require globally routed non-BDIX ASN evidence before publication.",
-      "manifest_ok": false,
+      "manifest_ok": true,
       "media_segment_verified": false,
       "advertised_max_height": 0,
       "verified_video_height": 0,
@@ -6569,21 +6581,34 @@
       "speech_language_verified": false,
       "language_evidence_conflict": false,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
         "104.21.18.119",
         "172.67.181.206",
         "2606:4700:3033::6815:1277",
         "2606:4700:3034::ac43:b5ce"
       ],
-      "error": "ValueError: No readable HLS data: The read operation timed out",
-      "metadata_language_mismatch": false,
+      "manifest_hosts": [
+        "stream.kliv.in"
+      ],
+      "media_segment_hosts": [
+        "stream.kliv.in"
+      ],
+      "media_segment_host_ips": {
+        "stream.kliv.in": [
+          "104.21.18.119",
+          "172.67.181.206",
+          "2606:4700:3033::6815:1277",
+          "2606:4700:3034::ac43:b5ce"
+        ]
+      },
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials/It's-Unique-Hexa-MoAj-STREAMZ-PLAY.M3U: OPPLEX/Tata channel ID 167551 labelled DISNEY HD",
         "github.com/rbhanwala/tv/tv.html: independent channel ID 167551 mapping labelled Disney Channel India, separate from Disney Junior",
         "github.com/Mehedihasandipu31/Mehediiptv/FreeIptv.m3u: independent OPPLEX ID 167551 mapping labelled Disney HD",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India EPG identity and official Disney logo"
       ],
+      "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
     {
@@ -6620,8 +6645,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -6681,15 +6706,15 @@
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
         "195.201.128.179",
-        "2600:9000:a612:55d9:1b82:e963:5969:d2c7",
         "2a01:4f8:1c1e:d6f1::1",
         "2a01:4f9:c013:29f7::1",
+        "2a01:4ff:1f0:dd50::1",
         "2a01:4ff:f0:5f41::1",
         "2a01:4ff:f0:a884::1",
         "46.62.237.138",
         "5.161.230.87",
         "5.161.47.86",
-        "76.223.91.20"
+        "5.78.156.59"
       ],
       "manifest_hosts": [
         "xfireflix.fun"
@@ -6739,15 +6764,15 @@
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
         "195.201.128.179",
-        "2600:9000:a612:55d9:1b82:e963:5969:d2c7",
         "2a01:4f8:1c1e:d6f1::1",
         "2a01:4f9:c013:29f7::1",
+        "2a01:4ff:1f0:dd50::1",
         "2a01:4ff:f0:5f41::1",
         "2a01:4ff:f0:a884::1",
         "46.62.237.138",
         "5.161.230.87",
         "5.161.47.86",
-        "76.223.91.20"
+        "5.78.156.59"
       ],
       "manifest_hosts": [
         "xfireflix.fun"
@@ -6845,8 +6870,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -6892,8 +6917,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.3",
-        "64.29.17.3"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -6940,15 +6965,15 @@
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
         "195.201.128.179",
-        "2600:9000:a612:55d9:1b82:e963:5969:d2c7",
         "2a01:4f8:1c1e:d6f1::1",
         "2a01:4f9:c013:29f7::1",
+        "2a01:4ff:1f0:dd50::1",
         "2a01:4ff:f0:5f41::1",
         "2a01:4ff:f0:a884::1",
         "46.62.237.138",
         "5.161.230.87",
         "5.161.47.86",
-        "76.223.91.20"
+        "5.78.156.59"
       ],
       "manifest_hosts": [
         "allinonereborn.online"
@@ -7433,7 +7458,7 @@
         "42.0.7.134",
         "42.0.7.135"
       ],
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno 113] No route to host>",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Shetara/ab/Web-Tv: BingeBD Sonic feed with official Sonic logo",
