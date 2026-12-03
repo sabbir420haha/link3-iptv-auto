@@ -1292,7 +1292,31 @@ CANDIDATES = [
             "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India EPG identity"
         ],
         "source_network_note": "Resolve manifest and media hosts; require globally routed non-BDIX ASN evidence before publication."
+    },,
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://feed.play.mv/live/10005200/QjZ4g9TmAa/master.m3u8",
+        "evidence": "Multiple independent public M3U sources label the exact Play.mv feed Disney Channel (Hindi); one source also labels Disney Channel HD. Require actual India channel identity, Hindi audio, >=720p master and readable media segment.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/tipslab/indian-bangla-iptv/premium-fhd.m3u: Disney Channel (Hindi), exact Play.mv URL",
+            "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvfree: Disnep Channel exact Play.mv URL",
+            "github.com/365tv/365tv.github.io/scripts/m3ugrabber.py: Disney Channel HD exact Play.mv URL, UA specified"
+        ]
     },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "https://feed.play.mv/live/10005200/QjZ4g9TmAa/1.m3u8",
+        "evidence": "Independent public M3U lists label this Play.mv rendition Disney Hindi; test only if it advertises >=720p and audio/identity checks confirm Disney Channel India, not Junior.",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "identity_sources": [
+            "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvskystream: Disney Hindi (2), exact Play.mv /1.m3u8 URL",
+            "github.com/Sonuiptvnew/Sonuiptvnew/Sonuiptvfree: Disney Channel variants from same provider"
+        ]
+    }
+
 ]
 
 def is_media_fragment(data):
