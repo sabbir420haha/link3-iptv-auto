@@ -292,6 +292,8 @@ EXTRA_CANDIDATES = {
         "http://103.162.136.235:4500/play/a01k/index.m3u8",
         "http://4ce5e2d62ee2c10e43c709f9b87c44d5.streamhost.cc/m3u8/Kids/4415aa98f2f6f59.m3u8",
         "https://robi.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+        # Fresh public playlist lead (2026-12-03); audit-only pending segment/audio/Link3 checks.
+        "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
     ],
     "Sonic Bangla": [
         # 2026-11-23 fresh public GitHub sources; audit only, no publication without verified segment and audio.
@@ -372,6 +374,7 @@ EXTRA_CANDIDATES = {
         "https://edge01.iptv.digijadoo.net/live/sonic/chunks.m3u8",
         "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
         "http://live.balajibroadband.com:3500/live/1345.m3u8",
+
     ],
     "Sony MAX HD": [
         "https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8",
