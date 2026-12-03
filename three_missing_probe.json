@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 26,
-  "checked_utc": "2026-12-03T11:32:55.211798+00:00",
+  "checked_utc": "2026-12-03T17:47:46.366591+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 211,
   "verified_media_candidates": 2,
@@ -1768,7 +1768,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "manifest_hosts": [
+        "hey-lookme.shop"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -1798,7 +1801,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "manifest_hosts": [
+        "hey-lookme.shop"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3707,7 +3713,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/sashagor786/iptv10.m3u8: Sonic_Bangla Jio relay",
@@ -5493,7 +5499,7 @@
       ],
       "manifest_ok": true,
       "media_segment_verified": false,
-      "advertised_max_height": 576,
+      "advertised_max_height": 1080,
       "verified_video_height": 0,
       "advertised_audio_languages": [],
       "ffprobe_audio_languages": [],
@@ -5659,7 +5665,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp7ev6zymj.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpx5e0wedu.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6226,7 +6232,7 @@
       "resolved_ips": [
         "202.65.129.194"
       ],
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/m3u-iptv/live/index.m3u: exact HTTP endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
@@ -6268,7 +6274,7 @@
       "resolved_ips": [
         "202.65.129.194"
       ],
-      "error": "ValueError: No readable HLS data: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
+      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/m3u-iptv/live/index.m3u: DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
@@ -6645,8 +6651,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -6870,8 +6876,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.131",
-        "64.29.17.131"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -6917,8 +6923,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
