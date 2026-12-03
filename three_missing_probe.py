@@ -1292,7 +1292,7 @@ CANDIDATES = [
             "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India EPG identity"
         ],
         "source_network_note": "Resolve manifest and media hosts; require globally routed non-BDIX ASN evidence before publication."
-    },,
+    },
     {
         "channel": "Disney HD Hindi",
         "url": "https://feed.play.mv/live/10005200/QjZ4g9TmAa/master.m3u8",
