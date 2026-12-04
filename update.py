@@ -300,6 +300,12 @@ EXTRA_CANDIDATES = {
         "https://robi.iptv.digijadoo.net/live/sonic/chunks.m3u8",
         # Fresh public playlist lead (2026-12-03); audit-only pending segment/audio/Link3 checks.
         "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
+        # New 2026-12-04 public JEO IPTV collection; exact channel label Sonic Hindi, HLS endpoint ID 815.
+        # Audit only; source is third-party, no rights or Link3 playback inferred.
+        "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
+        # New 2026-12-04 public channel index lists Nickelodeon Sonic Hindi explicitly.
+        "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
+
     ],
     "Sonic Bangla": [
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
@@ -382,6 +388,9 @@ EXTRA_CANDIDATES = {
         "https://edge01.iptv.digijadoo.net/live/sonic/chunks.m3u8",
         "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
         "http://live.balajibroadband.com:3500/live/1345.m3u8",
+        # New 2026-12-04 public uTvBD listing explicitly labels Nick Sonic Bangla.
+        "https://bracnet.iptv.jadoodigital.com/live/sonic/chunks.m3u8",
+
 
     ],
     "Sony MAX HD": [
