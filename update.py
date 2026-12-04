@@ -101,6 +101,8 @@ EXTRA_CANDIDATES = {
         "https://ccntv.anytv.live/discoverybangla/index.m3u8",
     ],
     "Disney HD Hindi": [
+        # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
+        "http://66.102.126.10:8000/play/a013/index.m3u8",
         # 2026-11-20 public GitHub-listed candidate, audit only; not Link3-confirmed.
         "https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/19741.ts",
         # 2026-10-31 GitHub labels Disney Channel India; strict HD + media audit only.
@@ -211,6 +213,10 @@ EXTRA_CANDIDATES = {
         "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
     ],
     "Sonic Hindi": [
+        # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
+        "http://tv.cloudcdn.me/live.ts?channelId=40476&uid=13603&deviceMac=00:1A:79:64:B4:A6",
+        # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
+        "http://14.102.123.50:5001/live/1341.m3u8",
         # Publicly listed candidate found 2026-11-24; audit only pending segment and identity verification.
         "https://basic.t-tvbd.xyz:8880/play/F1dKljmCfGHGcvtooUiLoBm_-1Gy5V690IhOf8ea8HE/ts",
         # 2026-11-23 fresh public GitHub sources; audit only, no publication without verified segment and audio.
@@ -296,6 +302,8 @@ EXTRA_CANDIDATES = {
         "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
     ],
     "Sonic Bangla": [
+        # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
+        "http://103.204.43.87:8080/live/1/1/274.m3u8",
         # 2026-11-23 fresh public GitHub sources; audit only, no publication without verified segment and audio.
 
 
