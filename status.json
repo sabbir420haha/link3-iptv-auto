@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04T08:04:21.804386+00:00",
+  "updated_utc": "2026-12-04T11:30:41.317731+00:00",
   "channels": 78,
   "target_channels": 99,
   "groups": {
@@ -1240,7 +1240,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
+      "url": "https://hey-lookme.shop/live.php?id=1345",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1249,16 +1249,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
-      "manifest_ok": true,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Bangla",
-      "url": "http://103.204.43.87:8080/live/1/1/274.m3u8",
+      "url": "https://jio.instream.ml/jio.php?c=Sonic_Bangla&q=600&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1267,7 +1258,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://playyonogames.in/live.php?id=1345&extension=.m3u8",
+      "url": "http://198.195.239.50:8095/sonic/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1276,7 +1267,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://cdn.nayeemparvez.workers.dev/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8",
+      "url": "https://sflex07.fun:443/07/jio/app/ts_live_1345.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1285,7 +1276,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://live.dinesh29.com.np/stream/jiotv/sonicbangla/master.m3u8",
+      "url": "https://app-re.sm-monirul-islam-rs.workers.dev/sonic-bangla/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1294,7 +1285,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://ott.bingebd.com/live/ngrp:APNTn-asdt-t1asnd2a-sWgtsrhQW_AQTY1025_sonicPQRT_98sdfhs0_f36erxty_forsgst63_DH/chunklist.m3u8",
+      "url": "https://stream.ottplus.live/live/sonic_bangla_abr/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1303,7 +1294,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://103.135.208.14/live/ibox/bd/58.m3u8",
+      "url": "http://103.182.170.32:8888/play/a02s",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1312,7 +1303,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://live.dinesh29.com.np/stream/jiotvplus/sonicbangla/master.m3u8",
+      "url": "https://stream.amrbd.com/Sonic/tracks-v1a1/mono.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1321,7 +1312,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://techiesneh.in1.bitmana.io/snehapi/jioapi/snehjioxx.php?c=Sonic_Bangla&q=800&e=junk.m3u8",
+      "url": "https://playyonogames.in/live.php?id=1345&format=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1330,7 +1321,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://bracnet.iptv.jadoodigital.com:443/live/sonic/chunks.m3u8",
+      "url": "https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1339,7 +1330,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://jiotv.nayeemparvez.workers.dev/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8",
+      "url": "http://103.68.28.58:5001/live/1345.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1348,7 +1339,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://mhdtv.co.in/jio/app/live/1345/Sonic_Bangla/index.m3u8",
+      "url": "https://colorsscreen.com/live.php?id=1345&extension=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1357,7 +1348,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://fifabangladesh.live/@RANAPKX73/stream.m3u8?id=1345&e=.m3u8",
+      "url": "https://madanitv.assadikb.workers.dev/live.php?id=1345&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1366,7 +1357,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://tamilultra.tv/api/jiotv.m3u8?id=1345",
+      "url": "http://103.135.253.32:8080/SONIC-BANGLA/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1375,9 +1366,18 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://iptvcable.netlify.app/Altogether-007/Cartoon/SONIC.m3u8",
-      "manifest_ok": true,
-      "segment_ok": true,
+      "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=1345",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Bangla",
+      "url": "http://103.180.212.191:3500/live/1345.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
       "manifest_height": 0,
       "identity_audio_verified_by_runner": false,
       "published_as_replacement": false
@@ -2302,7 +2302,7 @@
     "note": "Official artwork is used when a valid source exists; otherwise a distinct custom channel identity mark is generated."
   },
   "bd_geo_trials": {
-    "updated_utc": "2026-12-04T08:04:29.754956+00:00",
+    "updated_utc": "2026-12-04T11:30:46.755681+00:00",
     "channel_count": 26,
     "entries": 475,
     "by_name": {
