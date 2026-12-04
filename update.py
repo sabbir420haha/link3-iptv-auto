@@ -213,6 +213,9 @@ EXTRA_CANDIDATES = {
         "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
     ],
     "Sonic Hindi": [
+        # Fresh public GitHub playlist (JEO-IPTV-Playlist-By-Techedubyte, observed 2026-12-04);
+        # credential/token-based getm3u8 endpoint; probe only, identity/audio/segment required.
+        "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
         "http://tv.cloudcdn.me/live.ts?channelId=40476&uid=13603&deviceMac=00:1A:79:64:B4:A6",
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
@@ -308,6 +311,9 @@ EXTRA_CANDIDATES = {
 
     ],
     "Sonic Bangla": [
+        # Fresh public non-BDIX GitHub list (safayatul-islam/IPTV, observed 2026-12-04);
+        # opaque per-user credential URL; probe only, never assume access or rights.
+        "http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRJM1JpT1oyT3hMcDREcDZWakNSL0h3OStURUZ4OWhiVUhnN1VaR1RMejBpQlp6dDBGd2MrS3VWYWZMdVNwNDdvYzUvMEdCQlg5SjZpLytQbmEyOVVMRXIzTk5oUExCMStxNDgvZ2FpUnlOdVUzdkVLbVdTRTYwVlhTWHFwYWRIK3Q3aWRyRldXV2t1eEhYV0ZTOWJhZDFLd01aMmxtTkN6UXJRaTZJZFcyQlp4b21CMU9xL2pXb0xPdUVBUzhRVm5nPT0",
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
         "http://103.204.43.87:8080/live/1/1/274.m3u8",
         # 2026-11-23 fresh public GitHub sources; audit only, no publication without verified segment and audio.
