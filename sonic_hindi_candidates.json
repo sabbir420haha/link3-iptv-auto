@@ -693,20 +693,6 @@
       "remote_probe": "GitHub Actions 2026-10-30T19:20:11.602868+00:00: manifest fetch <urlopen error timed out>; two-fetch decode not verified"
     },
     {
-      "id": "S111",
-      "url": "http://119.156.26.155:8000/play/a05y/index.m3u8",
-      "source": "Public IPTV listing; Sonic; Hindi unconfirmed",
-      "feed": "Sonic India; language unverified",
-      "remote_probe": "GitHub Actions 2026-10-30T19:20:11.602884+00:00: manifest fetch <urlopen error timed out>; two-fetch decode not verified"
-    },
-    {
-      "id": "S112",
-      "url": "https://reshort.in/autoq.php?c=sonic_Hindi",
-      "source": "theForg8/SomethingOrdinary LightningBD2.txt; explicit Sonic Hindi",
-      "feed": "Sonic India; language unverified",
-      "remote_probe": "GitHub Actions 2026-10-30T19:20:11.602888+00:00: DNS error [Errno -2] Name or service not known; two-fetch decode not verified"
-    },
-    {
       "id": "S113",
       "url": "http://14.102.123.50:5001/live/815.m3u8",
       "source": "ItsIsmailRobin/SkyBDIPTV index.html; explicitly Sonic Hindi, tvg-language Hindi, Jio channel 815",
@@ -910,18 +896,6 @@
       "source": "Xybernaut-tech/binge-play playlist/voot.m3u",
       "feed": "Sonic Hindi source label; stream and audio unverified",
       "remote_probe": "GitHub Actions 41546138639: DNS [Errno -2] Name or service not known"
-    },
-    {
-      "id": "S111",
-      "url": "https://wxca.cf/j/Sonic_Hindi/master.m3u8",
-      "source": "Able TV public JioTV language playlist; Hindi kids group",
-      "feed": "Sonic Hindi"
-    },
-    {
-      "id": "S112",
-      "url": "http://xcv70.fyi:8080/live/adil2912/adil1229/34011.ts",
-      "source": "13balvinder/Bs June 2026 archive: tvg-language hin, Sonic channel ID/logo",
-      "feed": "Sonic Hindi"
     }
   ]
 }
