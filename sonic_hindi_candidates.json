@@ -910,6 +910,18 @@
       "source": "Xybernaut-tech/binge-play playlist/voot.m3u",
       "feed": "Sonic Hindi source label; stream and audio unverified",
       "remote_probe": "GitHub Actions 41546138639: DNS [Errno -2] Name or service not known"
+    },
+    {
+      "id": "S111",
+      "url": "https://wxca.cf/j/Sonic_Hindi/master.m3u8",
+      "source": "Able TV public JioTV language playlist; Hindi kids group",
+      "feed": "Sonic Hindi"
+    },
+    {
+      "id": "S112",
+      "url": "http://xcv70.fyi:8080/live/adil2912/adil1229/34011.ts",
+      "source": "13balvinder/Bs June 2026 archive: tvg-language hin, Sonic channel ID/logo",
+      "feed": "Sonic Hindi"
     }
   ]
 }
