@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-05T23:30:33.922032+00:00",
+  "checked_utc": "2026-12-05T23:31:27.031341+00:00",
   "notes": "Video frames and audio presence do not prove Bengali spoken language, animated content, stable 24/7 availability or rights. All user added feeds stay TEST only.",
   "results": [
     {
@@ -276,6 +276,25 @@
       "distinct": 0,
       "audio": false,
       "error": "[Errno 110] Connection timed out: 'http://103.204.43.87:8080/live/1/1/274.m3u8'"
+    },
+    {
+      "program": "Disney HD Hindi",
+      "label": "Disney Channel India C0408 public JPR feed",
+      "url": "http://iptvcasomsapi.jprdigital.in/x-media/C0408/master.m3u8",
+      "category": "Disney Channel India; Hindi feed claim; identity and audio require validation",
+      "eligible": true,
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "iptv-org/iptv issue #854 comment dated 2026-03-13: public C0408 feed reported working; Disney Channel Hindi request context"
+      ],
+      "source": "Fresh 2026 public issue comment. Not Disney Junior by requested identity; must validate logo/channel identity, Hindi audio metadata and >=720p before considering.",
+      "opened": false,
+      "moving_video": false,
+      "frames": 0,
+      "distinct": 0,
+      "audio": false,
+      "error": "[Errno 875574520] Server returned 404 Not Found: 'http://iptvcasomsapi.jprdigital.in/x-media/C0408/master.m3u8'"
     }
   ]
 }
