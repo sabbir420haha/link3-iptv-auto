@@ -37,9 +37,9 @@ class RepairNineSmokeTests(unittest.TestCase):
         )
         cleaned = repair_probe.remove_old_repair_entries(simulated)
         self.assertEqual(cleaned.rstrip(), preserved_prefix)
-        self.assertIn("Duronto TV REPAIR TEST 01", cleaned)
-        self.assertIn("Independent TV REPAIR TEST 01", cleaned)
-        self.assertIn("ATN Bangla AUTO TEST 01", cleaned)
+        self.assertIn("Duronto TV ALT TEST 01", cleaned)
+        self.assertIn("Independent TV ALT TEST 01", cleaned)
+        self.assertIn("ATN Bangla ALT TEST 01", cleaned)
         self.assertIn("Channel 24 AUTO TEST 03", cleaned)
         self.assertIn("Somoy TV AUTO TEST 02", cleaned)
 
