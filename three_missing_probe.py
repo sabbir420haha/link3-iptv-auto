@@ -50,6 +50,11 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
+    # 2026-12-05: fresh non-BDIX public GitHub playlist discovery.
+    # SnehJio public kids M3U explicitly maps Jio IDs 815/1345 to Sonic Hindi/Bangla.
+    # Read-only probe only; no credentials, token refresh, DRM or geo bypass.
+    {"channel":"Sonic Hindi","url":"https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=sonic_Hindi&q=800&e=junk.m3u8","evidence":"2026-12-05 github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8 explicitly labels Sonic Hindi, Jio ID 815; audio and media must be independently checked","expected_audio":"hi"},
+    {"channel":"Sonic Bangla","url":"https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=Sonic_Bangla&q=800&e=junk.m3u8","evidence":"2026-12-05 github.com/arshdeep1112/Indian-IPTV channels/iptv_kids.m3u8 explicitly labels Sonic Bangla, Jio ID 1345; Bengali audio and media must be independently checked","expected_audio":"bn"},
     # 2026-11-03: independent public GitHub listings, non-BDIX-oriented HTTPS
     # candidates. Do NOT publish without actual media and channel/audio proof.
     {"channel":"Sonic Hindi","url":"https://madplay.live/hls/jiotv/stream.php?id=815&e=.m3u8",
