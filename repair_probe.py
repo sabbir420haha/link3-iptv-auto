@@ -323,7 +323,7 @@ def existing_nine_test_candidates(text: str) -> dict[str, list[dict]]:
         target = next((
             target for target in REMAINING_TARGETS
             if label.startswith(target + " REPAIR TEST ")
-            or label.startswith(target + " AUTO TEST ")
+            or label.startswith(target + " AUTO TEST ") or label.startswith(target + " ALT TEST ")
         ), None)
         if target is None:
             continue
