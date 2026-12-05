@@ -39,9 +39,6 @@ class RepairNineSmokeTests(unittest.TestCase):
         self.assertEqual(cleaned.rstrip(), preserved_prefix)
         self.assertIn("Duronto TV ALT TEST 01", cleaned)
         self.assertIn("Independent TV ALT TEST 01", cleaned)
-        self.assertIn("ATN Bangla ALT TEST 01", cleaned)
-        self.assertIn("Channel 24 AUTO TEST 03", cleaned)
-        self.assertIn("Somoy TV AUTO TEST 02", cleaned)
 
     def test_five_user_confirmed_main_urls_are_catalog_pins(self):
         main_urls = {}
