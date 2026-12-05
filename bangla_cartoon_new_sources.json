@@ -165,6 +165,19 @@
         "Shariar-Ahamed/online-tv-streaming-platform channels.m3u: ID 1345 Sonic Bangla"
       ],
       "source": "Fresh public playlist with official Jio channel ID/logo; non-BDIX host; verify current availability."
+    },
+    {
+      "program": "Disney HD Hindi",
+      "label": "Disney Channel India C0408 public JPR feed",
+      "url": "http://iptvcasomsapi.jprdigital.in/x-media/C0408/master.m3u8",
+      "category": "Disney Channel India; Hindi feed claim; identity and audio require validation",
+      "eligible": true,
+      "expected_audio": "hi",
+      "min_height": 720,
+      "identity_sources": [
+        "iptv-org/iptv issue #854 comment dated 2026-03-13: public C0408 feed reported working; Disney Channel Hindi request context"
+      ],
+      "source": "Fresh 2026 public issue comment. Not Disney Junior by requested identity; must validate logo/channel identity, Hindi audio metadata and >=720p before considering."
     }
   ]
 }
