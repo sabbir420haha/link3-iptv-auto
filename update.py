@@ -101,6 +101,8 @@ EXTRA_CANDIDATES = {
         "https://ccntv.anytv.live/discoverybangla/index.m3u8",
     ],
     "Disney HD Hindi": [
+        # Fresh public directory lead (91 Live, 2026-12-05) explicitly labels Disney Channel India; audit only, not yet HD/audio verified.
+        "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
         "http://66.102.126.10:8000/play/a013/index.m3u8",
         # 2026-11-20 public GitHub-listed candidate, audit only; not Link3-confirmed.
@@ -213,6 +215,8 @@ EXTRA_CANDIDATES = {
         "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
     ],
     "Sonic Hindi": [
+        # Fresh public Telegram listing (2026-12-05) explicitly names Nickelodeon Sonic Hindi; read-only HLS audit.
+        "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
         # Fresh public GitHub playlist (JEO-IPTV-Playlist-By-Techedubyte, observed 2026-12-04);
         # credential/token-based getm3u8 endpoint; probe only, identity/audio/segment required.
         "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
@@ -311,6 +315,9 @@ EXTRA_CANDIDATES = {
 
     ],
     "Sonic Bangla": [
+        # Fresh public IPTV listing (2026-12-05) labels channel ID 1345 Sonic Bangla; test only, source is not a Link3 confirmation.
+        "http://103.140.254.2:3500/live/1345.m3u8",
+        "http://14.102.123.50:5001/live/1345.m3u",
         # Fresh public non-BDIX GitHub list (safayatul-islam/IPTV, observed 2026-12-04);
         # opaque per-user credential URL; probe only, never assume access or rights.
         "http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRJM1JpT1oyT3hMcDREcDZWakNSL0h3OStURUZ4OWhiVUhnN1VaR1RMejBpQlp6dDBGd2MrS3VWYWZMdVNwNDdvYzUvMEdCQlg5SjZpLytQbmEyOVVMRXIzTk5oUExCMStxNDgvZ2FpUnlOdVUzdkVLbVdTRTYwVlhTWHFwYWRIK3Q3aWRyRldXV2t1eEhYV0ZTOWJhZDFLd01aMmxtTkN6UXJRaTZJZFcyQlp4b21CMU9xL2pXb0xPdUVBUzhRVm5nPT0",
