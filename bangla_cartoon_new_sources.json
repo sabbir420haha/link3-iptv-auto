@@ -129,6 +129,42 @@
         "Zahidsdlbd/jio mix.m3u8: Jio Sonic Hindi ID 815, official Sonic Hindi logo"
       ],
       "source": "Public Jio universal M3U stream; non-BDIX Nepal-hosted relay. Verify Hindi audio metadata; do not infer from channel name alone."
+    },
+    {
+      "program": "Sonic Bangla",
+      "label": "Sonic Bangla Jio worker relay",
+      "url": "https://jio.instream.ml/jio.php?c=Sonic_Bangla&q=600&e=.m3u8",
+      "category": "Bengali cartoon channel",
+      "eligible": true,
+      "expected_audio": "bn",
+      "identity_sources": [
+        "bhatiavinod88/jio-tv-and-sony-tv: Sonic Bangla, Jio logo and Jio Bangla grouping"
+      ],
+      "source": "Fresh public playlist discovery; Jio Sonic Bangla named feed; independent from prior tested relays."
+    },
+    {
+      "program": "Sonic Bangla",
+      "label": "Sonic Bangla wxca Jio relay",
+      "url": "https://wxca.cf/j/Sonic_Bangla/master.m3u8",
+      "category": "Bengali cartoon channel",
+      "eligible": true,
+      "expected_audio": "bn",
+      "identity_sources": [
+        "Able TV public JioTV language playlist: Bengali group, Sonic Bangla"
+      ],
+      "source": "Fresh public language-specific Jio playlist; non-BDIX relay."
+    },
+    {
+      "program": "Sonic Bangla",
+      "label": "Sonic Bangla 103.204.43.87",
+      "url": "http://103.204.43.87:8080/live/1/1/274.m3u8",
+      "category": "Bengali cartoon channel",
+      "eligible": true,
+      "expected_audio": "bn",
+      "identity_sources": [
+        "Shariar-Ahamed/online-tv-streaming-platform channels.m3u: ID 1345 Sonic Bangla"
+      ],
+      "source": "Fresh public playlist with official Jio channel ID/logo; non-BDIX host; verify current availability."
     }
   ]
 }
