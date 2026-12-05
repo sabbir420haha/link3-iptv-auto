@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-04T21:03:04.245056+00:00",
+  "checked_utc": "2026-12-05T08:05:53.975385+00:00",
   "scope": "GitHub network ONLY; not Link3/mobile/TV",
   "relay_active": false,
   "changed_playlist": false,
@@ -10,7 +10,7 @@
       "status": "advancing_on_github",
       "successful_polls": 9,
       "attempted_polls": 9,
-      "observed_changes": 5,
+      "observed_changes": 7,
       "media_sequence_regressions": 0,
       "old_segment_replays": 0,
       "max_stalled_observation_seconds": 8.0,
@@ -18,73 +18,73 @@
       "media_host": "tvsen6.aynaott.com",
       "samples": [
         {
-          "at_seconds": 1.4,
-          "seq": 297010,
-          "latest_segment_fingerprint": "704ccd60d3afcb20",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 9.4,
-          "seq": 297010,
-          "latest_segment_fingerprint": "704ccd60d3afcb20",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 17.4,
-          "seq": 297011,
-          "latest_segment_fingerprint": "50111f5c56dc46c7",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 25.4,
-          "seq": 297012,
-          "latest_segment_fingerprint": "ad124310c805df86",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 33.4,
-          "seq": 297013,
-          "latest_segment_fingerprint": "2af9ada96c074140",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 41.4,
-          "seq": 297013,
-          "latest_segment_fingerprint": "2af9ada96c074140",
-          "target_duration_seconds": 11,
-          "media_host": "tvsen6.aynaott.com",
-          "ok": true
-        },
-        {
-          "at_seconds": 49.4,
-          "seq": 297014,
-          "latest_segment_fingerprint": "a22e6cd74f2ccc44",
+          "at_seconds": 1.5,
+          "seq": 301335,
+          "latest_segment_fingerprint": "31c467c52b21fae4",
           "target_duration_seconds": 10,
           "media_host": "tvsen6.aynaott.com",
           "ok": true
         },
         {
-          "at_seconds": 57.4,
-          "seq": 297015,
-          "latest_segment_fingerprint": "aedd91b63eddedf6",
+          "at_seconds": 9.5,
+          "seq": 301336,
+          "latest_segment_fingerprint": "c098210172a6e5d9",
           "target_duration_seconds": 10,
           "media_host": "tvsen6.aynaott.com",
           "ok": true
         },
         {
-          "at_seconds": 65.4,
-          "seq": 297015,
-          "latest_segment_fingerprint": "aedd91b63eddedf6",
+          "at_seconds": 17.5,
+          "seq": 301337,
+          "latest_segment_fingerprint": "a70048ec5791f2c9",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 25.5,
+          "seq": 301338,
+          "latest_segment_fingerprint": "7bfe564c39720308",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 33.5,
+          "seq": 301339,
+          "latest_segment_fingerprint": "4d9d250adb987238",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 41.5,
+          "seq": 301340,
+          "latest_segment_fingerprint": "15f97fce03e95e7e",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 49.5,
+          "seq": 301340,
+          "latest_segment_fingerprint": "15f97fce03e95e7e",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 57.5,
+          "seq": 301341,
+          "latest_segment_fingerprint": "fad8006d5b2cfd7c",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
+        },
+        {
+          "at_seconds": 65.5,
+          "seq": 301343,
+          "latest_segment_fingerprint": "7d23b3400e00bfc6",
           "target_duration_seconds": 10,
           "media_host": "tvsen6.aynaott.com",
           "ok": true
@@ -105,47 +105,47 @@
       "media_host": null,
       "samples": [
         {
-          "at_seconds": 1.2,
+          "at_seconds": 0.9,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 9.6,
+          "at_seconds": 8.9,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 17.1,
+          "at_seconds": 17.2,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 25.1,
+          "at_seconds": 24.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 33.1,
+          "at_seconds": 32.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 41.1,
+          "at_seconds": 40.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 49.6,
+          "at_seconds": 48.9,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 57.1,
+          "at_seconds": 56.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 65.6,
+          "at_seconds": 65.0,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         }
@@ -166,72 +166,72 @@
       "samples": [
         {
           "at_seconds": 0.1,
-          "seq": 281888,
-          "latest_segment_fingerprint": "3a549b793eb6752e",
+          "seq": 158,
+          "latest_segment_fingerprint": "3c17f36d73d58e83",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 8.1,
-          "seq": 281890,
-          "latest_segment_fingerprint": "708865048c0686a7",
+          "seq": 159,
+          "latest_segment_fingerprint": "5bd3aaa7aa2402d7",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 16.1,
-          "seq": 281891,
-          "latest_segment_fingerprint": "d737a08c27bce203",
+          "seq": 161,
+          "latest_segment_fingerprint": "f21d6c7e13a51c19",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 24.1,
-          "seq": 281894,
-          "latest_segment_fingerprint": "092f408c6a6080e3",
+          "seq": 164,
+          "latest_segment_fingerprint": "db794b2980c1177a",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 32.1,
-          "seq": 281896,
-          "latest_segment_fingerprint": "3a2d6e9641a75db3",
+          "seq": 165,
+          "latest_segment_fingerprint": "0650126bcb9aeef2",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 40.1,
-          "seq": 281897,
-          "latest_segment_fingerprint": "5369354d009473b9",
+          "seq": 167,
+          "latest_segment_fingerprint": "347e52240b2e94fb",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 48.1,
-          "seq": 281900,
-          "latest_segment_fingerprint": "7138bd4d7589c22d",
+          "seq": 170,
+          "latest_segment_fingerprint": "5772952421f4358e",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 56.1,
-          "seq": 281902,
-          "latest_segment_fingerprint": "7a54f4689e312a42",
+          "seq": 171,
+          "latest_segment_fingerprint": "ac49e232f797c5b9",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 64.1,
-          "seq": 281903,
-          "latest_segment_fingerprint": "1bb306ce292b0f49",
+          "seq": 173,
+          "latest_segment_fingerprint": "fd6fff5c649acd0d",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
