@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T20:44:41.104930+00:00",
+  "updated_utc": "2026-12-06T23:28:23.337151+00:00",
   "channels": 78,
   "target_channels": 99,
   "groups": {
@@ -1247,6 +1247,15 @@
     },
     {
       "name": "Sonic Bangla",
+      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
+      "manifest_ok": true,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Bangla",
       "url": "http://103.140.254.2:3500/live/1345.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
@@ -1379,15 +1388,6 @@
       "manifest_height": 0,
       "identity_audio_verified_by_runner": false,
       "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Bangla",
-      "url": "https://tamilultra.tv/api/jiotv.m3u8?id=1345",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
     }
   ],
   "sources": [
@@ -1483,12 +1483,12 @@
     },
     {
       "source": "updated-Hindi-streams",
-      "count": 318,
+      "count": 307,
       "error": null
     },
     {
       "source": "updated-Hindi-top",
-      "count": 126,
+      "count": 173,
       "error": null
     },
     {
@@ -2309,7 +2309,7 @@
     "note": "Official artwork is used when a valid source exists; otherwise a distinct custom channel identity mark is generated."
   },
   "bd_geo_trials": {
-    "updated_utc": "2026-12-06T20:44:44.681928+00:00",
+    "updated_utc": "2026-12-06T23:28:28.684812+00:00",
     "channel_count": 26,
     "entries": 475,
     "by_name": {

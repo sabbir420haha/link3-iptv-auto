@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-06T20:46:39.963450+00:00",
+  "checked_utc": "2026-12-06T23:30:22.684861+00:00",
   "scope": "GitHub network ONLY; not Link3/mobile/TV",
   "relay_active": false,
   "changed_playlist": false,
@@ -7,60 +7,87 @@
   "streams": [
     {
       "name": "Channel 24",
-      "status": "manifest_unreachable",
-      "successful_polls": 0,
+      "status": "advancing_on_github",
+      "successful_polls": 9,
       "attempted_polls": 9,
-      "observed_changes": 0,
+      "observed_changes": 7,
       "media_sequence_regressions": 0,
       "old_segment_replays": 0,
-      "max_stalled_observation_seconds": 0.0,
-      "target_duration_seconds": null,
-      "media_host": null,
+      "max_stalled_observation_seconds": 8.1,
+      "target_duration_seconds": 10,
+      "media_host": "tvsen6.aynaott.com",
       "samples": [
         {
-          "at_seconds": 1.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 1.5,
+          "seq": 313989,
+          "latest_segment_fingerprint": "30c56bdb0edc6c45",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 9.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 9.5,
+          "seq": 313990,
+          "latest_segment_fingerprint": "b46be521ad026c3c",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 17.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 17.5,
+          "seq": 313991,
+          "latest_segment_fingerprint": "659255d7db3ca587",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 25.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 25.5,
+          "seq": 313992,
+          "latest_segment_fingerprint": "619b86758d03c341",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 33.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 33.5,
+          "seq": 313993,
+          "latest_segment_fingerprint": "63019f4fa10940d0",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 41.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 41.6,
+          "seq": 313994,
+          "latest_segment_fingerprint": "8fe66ebccde96f31",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 49.6,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 49.5,
+          "seq": 313995,
+          "latest_segment_fingerprint": "dfe51ee5fd5ab193",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 57.6,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 57.5,
+          "seq": 313996,
+          "latest_segment_fingerprint": "d77ec3fa2accac74",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         },
         {
-          "at_seconds": 65.7,
-          "ok": false,
-          "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
+          "at_seconds": 65.6,
+          "seq": 313996,
+          "latest_segment_fingerprint": "d77ec3fa2accac74",
+          "target_duration_seconds": 10,
+          "media_host": "tvsen6.aynaott.com",
+          "ok": true
         }
       ],
       "note": "GitHub vantage point only; no guarantee of IPTV Pro or Link3 playback"
@@ -78,27 +105,27 @@
       "media_host": null,
       "samples": [
         {
-          "at_seconds": 0.9,
+          "at_seconds": 1.0,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 8.9,
+          "at_seconds": 9.1,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 16.8,
+          "at_seconds": 17.1,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 24.9,
+          "at_seconds": 25.1,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 32.9,
+          "at_seconds": 32.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
@@ -108,17 +135,17 @@
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 49.0,
+          "at_seconds": 48.8,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 56.9,
+          "at_seconds": 57.1,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 64.8,
+          "at_seconds": 64.9,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         }
@@ -139,72 +166,72 @@
       "samples": [
         {
           "at_seconds": 0.0,
-          "seq": 33169,
-          "latest_segment_fingerprint": "b050dfa3cdeb61e5",
+          "seq": 35624,
+          "latest_segment_fingerprint": "3a510746a2e6e9f7",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 8.0,
-          "seq": 33171,
-          "latest_segment_fingerprint": "612e9e037f3eb7b5",
+          "seq": 35627,
+          "latest_segment_fingerprint": "b79e88df9b64f923",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 16.0,
-          "seq": 33173,
-          "latest_segment_fingerprint": "72b4621e7bf2cca3",
+          "at_seconds": 16.2,
+          "seq": 35629,
+          "latest_segment_fingerprint": "17110b5150149426",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 24.0,
-          "seq": 33175,
-          "latest_segment_fingerprint": "a2063eed04d8029a",
+          "at_seconds": 24.1,
+          "seq": 35630,
+          "latest_segment_fingerprint": "8bb67f63e3410e6b",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 32.0,
-          "seq": 33177,
-          "latest_segment_fingerprint": "993e7b17c9a7b8cb",
+          "at_seconds": 32.1,
+          "seq": 35633,
+          "latest_segment_fingerprint": "e203a9a49ff60bec",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 40.0,
-          "seq": 33179,
-          "latest_segment_fingerprint": "6193545459cb539d",
+          "at_seconds": 40.1,
+          "seq": 35635,
+          "latest_segment_fingerprint": "98b5d95d91812afe",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 48.0,
-          "seq": 33181,
-          "latest_segment_fingerprint": "94cb69563257e06a",
+          "at_seconds": 48.1,
+          "seq": 35636,
+          "latest_segment_fingerprint": "5c95bf1b909e964d",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 56.0,
-          "seq": 33183,
-          "latest_segment_fingerprint": "7c8f1af56329e741",
+          "at_seconds": 56.1,
+          "seq": 35638,
+          "latest_segment_fingerprint": "f11e32ad004655bb",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 64.0,
-          "seq": 33185,
-          "latest_segment_fingerprint": "93046eeb976a1936",
+          "at_seconds": 64.1,
+          "seq": 35641,
+          "latest_segment_fingerprint": "cfd797fc25cedf7d",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
