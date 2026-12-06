@@ -50,6 +50,8 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
+    # 2026-12-06 fresh 91 Live listing labels this as Disney Channel India; runner audit only.
+    {"channel":"Disney HD Hindi","url":"https://cdn.pishow.tv/ott/live/1243/master.m3u8","evidence":"91 Live overseas kids directory, crawled 2026-12-06, explicitly labels Disney Channel India; confirm actual India Disney Channel, Hindi audio, >=720p and readable media segment before any publication","expected_audio":"hi","min_height":720},
     # 2026-12-05: fresh non-BDIX public GitHub playlist discovery.
     # SnehJio public kids M3U explicitly maps Jio IDs 815/1345 to Sonic Hindi/Bangla.
     # Read-only probe only; no credentials, token refresh, DRM or geo bypass.
