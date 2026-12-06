@@ -1,8 +1,8 @@
 {
   "skipped_duplicate_or_user_failed": 28,
-  "checked_utc": "2026-12-06T06:21:10.416210+00:00",
+  "checked_utc": "2026-12-06T17:38:54.982111+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 212,
+  "candidate_count": 213,
   "verified_media_candidates": 3,
   "speech_checked_candidates": 2,
   "speech_detector": "faster-whisper-base",
@@ -76,8 +76,38 @@
       ],
       "audio_stream_count": 1,
       "identity_evidence_sources": [],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpyah79_r7.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpwmru1xy6.wav'",
       "metadata_language_mismatch": true,
+      "network_verified_non_bdix": false
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://jiotv.nayeemparvez.workers.dev/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/index.m3u8",
+      "evidence": "2026-12-06 GitHub public IPTV listings map Sonic Nickelodeon to Jio stream family; this worker proxy is a distinct host from previously failed direct JioCinema endpoint; verify identity and Hindi audio",
+      "expected_audio": "hi",
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 0,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 526: <none>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
       "network_verified_non_bdix": false
     },
     {
@@ -535,7 +565,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno 111] Connection refused>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -1898,7 +1928,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 508: Loop Detected",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3258,7 +3288,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 522: <none>",
+      "error": "ValueError: No readable HLS data: The read operation timed out",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: exact URL, Sonic Bangla id and official channel logo",
@@ -5743,7 +5773,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpz3efz5q5.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp3rtahjex.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6960,8 +6990,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.3",
-        "64.29.17.3"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7007,8 +7037,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
