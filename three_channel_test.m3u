@@ -263,13 +263,108 @@ https://cdn.appv.jagobd.com:444/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeF
 # GitHub runner manifest + media-segment + live-progress checks passed.
 # NOT Link3 verified. Check actual channel identity, language, quality and playback in IPTV Pro.
 # Only TEST playlist is updated; Main playlist is never modified.
-# SOURCE: SM-IPTV
-# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=0
+# SOURCE: fresh-India-weekly-verified
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
 # UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
 #EXTINF:-1 tvg-id="repair-auto-atn-bangla-01" tvg-name="ATN Bangla RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",ATN Bangla RECHECK 01
-https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8
+https://tvsen5.aynaott.com/atnbangla/index.m3u8
+# SOURCE: https://github.com/rabbyos/rabbyos/blob/81bc074736dc1a568d3abb276b7ddab5e09f4b13/Choda
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-atn-bangla-02" tvg-name="ATN Bangla RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",ATN Bangla RECHECK 02
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8
+# SOURCE: https://github.com/sacuar/MyIPTV/blob/ab22139e04cc3b9cc46fbb6099a683b78a9a5185/play.m3u
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=576
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-atn-bangla-03" tvg-name="ATN Bangla RECHECK 03" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",ATN Bangla RECHECK 03
+https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8
+# SOURCE: https://github.com/sacuar/MyIPTV/blob/ab22139e04cc3b9cc46fbb6099a683b78a9a5185/play.m3u
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=576
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-atn-bangla-04" tvg-name="ATN Bangla RECHECK 04" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",ATN Bangla RECHECK 04
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8
+# SOURCE: iptv-kids
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-cartoon-network-01" tvg-name="Cartoon Network RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Cartoon Network RECHECK 01
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
+# SOURCE: iptv-kids
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-cartoon-network-02" tvg-name="Cartoon Network RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Cartoon Network RECHECK 02
+https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 # SOURCE: iptv-kids
 # RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=0
 # UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
-#EXTINF:-1 tvg-id="repair-auto-cartoon-network-01" tvg-name="Cartoon Network RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Cartoon Network RECHECK 01
-http://158.172.217.18:8000/play/a03a/index.m3u8
+#EXTINF:-1 tvg-id="repair-auto-cartoon-network-03" tvg-name="Cartoon Network RECHECK 03" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Cartoon Network RECHECK 03
+http://176.65.153.40:6002/play/a013/index.m3u8
+# SOURCE: Zaman-Active
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=1080
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-channel-24-01" tvg-name="Channel 24 RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Channel 24 RECHECK 01
+https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+# SOURCE: Zaman-Active
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-channel-24-02" tvg-name="Channel 24 RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Channel 24 RECHECK 02
+https://livestream.telvue.com/lompoccmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
+# SOURCE: iptv-org-india-raw
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=396
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-channel-24-03" tvg-name="Channel 24 RECHECK 03" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Channel 24 RECHECK 03
+https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-duronto-tv-01" tvg-name="Duronto TV RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Duronto TV RECHECK 01
+https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-max-hd-01" tvg-name="Sony MAX HD RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony MAX HD RECHECK 01
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-max-hd-02" tvg-name="Sony MAX HD RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony MAX HD RECHECK 02
+https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
+# SOURCE: iptv-hin
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=0
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-max-hd-03" tvg-name="Sony MAX HD RECHECK 03" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony MAX HD RECHECK 03
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-somoy-tv-01" tvg-name="Somoy TV RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Somoy TV RECHECK 01
+https://tvsen6.aynaott.com/4XcqdovJzbbC9WdJA9gk/index.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=0
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-somoy-tv-02" tvg-name="Somoy TV RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Somoy TV RECHECK 02
+https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8
+# SOURCE: iptv-ben
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=1080
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-aath-01" tvg-name="Sony Aath RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony Aath RECHECK 01
+http://27.124.71.27/Sony_Aath/index.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-aath-02" tvg-name="Sony Aath RECHECK 02" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony Aath RECHECK 02
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
+# SOURCE: iptv-org-india-raw
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=0
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-aath-03" tvg-name="Sony Aath RECHECK 03" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony Aath RECHECK 03
+https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-sony-ten-1-hd-01" tvg-name="Sony Ten 1 HD RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Sony Ten 1 HD RECHECK 01
+https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8
+# SOURCE: SM-IPTV
+# RUNNER CHECK: manifest=PASS; media-segment=PASS; live-progress=PASS; advertised-height=720
+# UNVERIFIED: Link3/IPTV Pro playback and actual audio/channel identity must be checked by the user.
+#EXTINF:-1 tvg-id="repair-auto-independent-tv-01" tvg-name="Independent TV RECHECK 01" tvg-logo="" group-title="TEST CHANNELS - SINGLE GROUP",Independent TV RECHECK 01
+https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8
