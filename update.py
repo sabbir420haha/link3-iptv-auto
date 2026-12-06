@@ -215,6 +215,8 @@ EXTRA_CANDIDATES = {
         "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
     ],
     "Sonic Hindi": [
+        # # Fresh public channel-update post (2026-12-06); explicitly named Nickelodeon Sonic Hindi. HLS-only audit; identity/audio still need independent review.
+        "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
         # Fresh public Telegram listing (2026-12-05) explicitly names Nickelodeon Sonic Hindi; read-only HLS audit.
         "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
         # Fresh public GitHub playlist (JEO-IPTV-Playlist-By-Techedubyte, observed 2026-12-04);
@@ -315,6 +317,8 @@ EXTRA_CANDIDATES = {
 
     ],
     "Sonic Bangla": [
+        # # Fresh public playlist (stable-sports-iptv, observed 2026-12-07) explicitly labels tvg-language Bengali and Sonic Bangla. Probe only; public availability/rights not assumed.
+        "http://live.balajibroadband.com:3500/live/1345.m3u8",
         # Fresh public IPTV listing (2026-12-05) labels channel ID 1345 Sonic Bangla; test only, source is not a Link3 confirmation.
         "http://103.140.254.2:3500/live/1345.m3u8",
         "http://14.102.123.50:5001/live/1345.m3u",
