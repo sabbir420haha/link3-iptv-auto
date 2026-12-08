@@ -711,7 +711,8 @@
       "http://117.102.16.2:34567/play/a09d/index.m3u8",
       "http://103.162.136.235:4500/play/a01g/index.m3u8",
       "http://103.174.5.43:8000/play/a06m/index.m3u8",
-      "https://prox.assadikb.workers.dev/watch/1373JP"
+      "https://prox.assadikb.workers.dev/watch/1373JP",
+      "https://cdn.pishow.tv/ott/live/1243/master.m3u8"
     ],
     "user_reported_wrong_channel": [
       "http://181.119.215.61:8000/play/a0g1/index.m3u8"
