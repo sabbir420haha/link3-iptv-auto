@@ -512,6 +512,19 @@ CANDIDATES = [
        "github.com/infinitytechcmp/msx/m3u/tataplay.m3u: Tata Play ID 11385 labelled Disney Channel Hindi HD; Disney Junior is separate ID 2096"
      ]},
 
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://116.90.120.149:8000/play/a12d/index.m3u8",
+        "evidence": "Fresh 91 Live overseas kids directory (updated 2026-12-08) lists this exact endpoint as Sonic India; IPTVshub Sonic.in EPG identifies Hindi as an available SD-feed audio language. Verify actual Hindi audio and Sonic identity before use.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "1024rd.com/iptv/overseas?cat=kids: exact endpoint labelled Sonic India",
+            "iptvshub.net/channels/stations/in/sonic: Sonic.in SD feed lists Hindi among its audio languages",
+            "github.com/iptv-org/iptv/streams/in.m3u: Sonic.in channel identity"
+        ],
+        "source_network_note": "116.90.120.0/24 is announced by AS23750 GERRYS INFORMATION TECHNOLOGY PVT LTD, Pakistan (IPinfo); outside Bangladesh and not a BDIX prefix.",
+        "network_verified_non_bdix": True
+    },
     {"channel":"Sonic Hindi","url":"http://14.102.123.50:5001/live/815.m3u8",
      "evidence":"Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 815 to Sonic Hindi/Hindi; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
      "expected_audio":"hi",
