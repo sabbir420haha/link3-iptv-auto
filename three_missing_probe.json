@@ -1,58 +1,15 @@
 {
   "skipped_duplicate_or_user_failed": 28,
-  "checked_utc": "2026-12-08T06:18:45.043296+00:00",
+  "checked_utc": "2026-12-08T18:31:17.573318+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 214,
   "verified_media_candidates": 2,
   "speech_checked_candidates": 1,
   "speech_detector": "faster-whisper-base",
   "publish_eligible_candidates": 0,
-  "network_verified_non_bdix_candidates": 3,
+  "network_verified_non_bdix_candidates": 7,
   "publication_authorized": false,
   "candidates": [
-    {
-      "channel": "Disney HD Hindi",
-      "url": "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
-      "evidence": "91 Live overseas kids directory, crawled 2026-12-06, explicitly labels Disney Channel India; confirm actual India Disney Channel, Hindi audio, >=720p and readable media segment before any publication",
-      "expected_audio": "hi",
-      "min_height": 720,
-      "manifest_ok": true,
-      "media_segment_verified": false,
-      "advertised_max_height": 576,
-      "verified_video_height": 576,
-      "advertised_audio_languages": [
-        "eng"
-      ],
-      "ffprobe_audio_languages": [],
-      "decoded_video_height": 0,
-      "video_decode_ok": false,
-      "identity_evidence_count": 0,
-      "channel_identity_verified": false,
-      "hindi_or_bangla_audio_verified": false,
-      "link3_verified": false,
-      "audio_stream_present": false,
-      "speech_language": null,
-      "speech_language_probability": 0.0,
-      "speech_text_chars": 0,
-      "speech_language_verified": false,
-      "language_evidence_conflict": true,
-      "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched. Speech and stream language metadata conflict; manual review required.",
-      "manifest_hosts": [
-        "cdn.pishow.tv"
-      ],
-      "media_segment_hosts": [
-        "cdn.pishow.tv"
-      ],
-      "media_segment_host_ips": {
-        "cdn.pishow.tv": [
-          "202.65.129.194"
-        ]
-      },
-      "identity_evidence_sources": [],
-      "metadata_language_mismatch": true,
-      "network_verified_non_bdix": false
-    },
     {
       "channel": "Sonic Hindi",
       "url": "https://jiotv.nayeemparvez.workers.dev/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/index.m3u8",
@@ -396,7 +353,7 @@
       "evidence": "2026-11-01 github.com/eishakilei-bd08/eitv dormns20.m3u labels Disney HD Tata Play 4; verify India identity, Hindi audio, >=720p HLS and segment",
       "expected_audio": "hi",
       "min_height": 720,
-      "manifest_ok": true,
+      "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
       "verified_video_height": 0,
@@ -415,23 +372,10 @@
       "speech_language_verified": false,
       "language_evidence_conflict": false,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
-      "manifest_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_host_ips": {
-        "vt-ip.vodep39240327.workers.dev": [
-          "104.21.32.5",
-          "172.67.181.230",
-          "2606:4700:3037::6815:2005",
-          "2606:4700:3037::ac43:b5e6"
-        ]
-      },
-      "identity_evidence_sources": [],
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
       "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
       "network_verified_non_bdix": false
     },
     {
@@ -1171,8 +1115,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.195",
-          "64.29.17.195"
+          "216.198.79.67",
+          "64.29.17.67"
         ]
       },
       "identity_evidence_sources": [],
@@ -1213,8 +1157,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.195",
-          "64.29.17.195"
+          "216.198.79.67",
+          "64.29.17.67"
         ]
       },
       "identity_evidence_sources": [],
@@ -3569,6 +3513,8 @@
         "github.com/whytechofficial/FliXtended: Disney Channel India HD",
         "github.com/Xenon-V/iptv: DisneyChannel.in@HD mapping and official Disney Channel HD logo"
       ],
+      "source_network_note": "116.90.120.0/24 is announced by AS23750 GERRYS INFORMATION TECHNOLOGY PVT LTD, Pakistan (IPinfo); outside Bangladesh and not a BDIX prefix.",
+      "network_verified_non_bdix": true,
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -3589,13 +3535,15 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "resolved_ips": [
+        "116.90.120.149"
+      ],
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/whytechofficial/FliXtended: Disney Channel India HD",
         "github.com/Xenon-V/iptv: DisneyChannel.in@HD mapping and official Disney Channel HD logo"
-      ],
-      "network_verified_non_bdix": false
+      ]
     },
     {
       "channel": "Sonic Hindi",
@@ -3704,7 +3652,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, Tata/Jio ID 167551",
@@ -3741,7 +3689,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 815, Sonic Hindi, language Hindi, official Jio logo",
@@ -3778,7 +3726,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 1345, Sonic Bangla, language Bengali, official Jio logo",
@@ -4048,6 +3996,49 @@
     },
     {
       "channel": "Sonic Hindi",
+      "url": "http://116.90.120.149:8000/play/a12d/index.m3u8",
+      "evidence": "Fresh 91 Live overseas kids directory (updated 2026-12-08) lists this exact endpoint as Sonic India; IPTVshub Sonic.in EPG identifies Hindi as an available SD-feed audio language. Verify actual Hindi audio and Sonic identity before use.",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "1024rd.com/iptv/overseas?cat=kids: exact endpoint labelled Sonic India",
+        "iptvshub.net/channels/stations/in/sonic: Sonic.in SD feed lists Hindi among its audio languages",
+        "github.com/iptv-org/iptv/streams/in.m3u: Sonic.in channel identity"
+      ],
+      "source_network_note": "116.90.120.0/24 is announced by AS23750 GERRYS INFORMATION TECHNOLOGY PVT LTD, Pakistan (IPinfo); outside Bangladesh and not a BDIX prefix.",
+      "network_verified_non_bdix": true,
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "resolved_ips": [
+        "116.90.120.149"
+      ],
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "1024rd.com/iptv/overseas?cat=kids: exact endpoint labelled Sonic India",
+        "iptvshub.net/channels/stations/in/sonic: Sonic.in SD feed lists Hindi among its audio languages",
+        "github.com/iptv-org/iptv/streams/in.m3u: Sonic.in channel identity"
+      ]
+    },
+    {
+      "channel": "Sonic Hindi",
       "url": "http://14.102.123.50:5001/live/815.m3u8",
       "evidence": "Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 815 to Sonic Hindi/Hindi; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
       "expected_audio": "hi",
@@ -4057,6 +4048,8 @@
         "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
         "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
       ],
+      "source_network_note": "14.102.123.0/24 is announced by AS133594 World Phone Infrastructure Services Pvt Ltd, India; not a Bangladesh BDIX prefix.",
+      "network_verified_non_bdix": true,
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -4077,6 +4070,9 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "resolved_ips": [
+        "14.102.123.50"
+      ],
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
@@ -4084,8 +4080,7 @@
         "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
         "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
         "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
-      ],
-      "network_verified_non_bdix": false
+      ]
     },
     {
       "channel": "Sonic Bangla",
@@ -4098,6 +4093,8 @@
         "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
         "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
       ],
+      "source_network_note": "14.102.123.0/24 is announced by AS133594 World Phone Infrastructure Services Pvt Ltd, India; not a Bangladesh BDIX prefix.",
+      "network_verified_non_bdix": true,
       "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
@@ -4118,6 +4115,9 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "resolved_ips": [
+        "14.102.123.50"
+      ],
       "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
@@ -4125,8 +4125,7 @@
         "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
         "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
         "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
-      ],
-      "network_verified_non_bdix": false
+      ]
     },
     {
       "channel": "Disney HD Hindi",
@@ -5781,7 +5780,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpgpfy1fvx.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp6szbg0jv.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6773,8 +6772,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -6998,8 +6997,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7045,8 +7044,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
