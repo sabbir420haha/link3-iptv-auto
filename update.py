@@ -101,8 +101,7 @@ EXTRA_CANDIDATES = {
         "https://ccntv.anytv.live/discoverybangla/index.m3u8",
     ],
     "Disney HD Hindi": [
-        # Fresh public directory lead (91 Live, 2026-12-05) explicitly labels Disney Channel India; audit only, not yet HD/audio verified.
-        "https://cdn.pishow.tv/ott/live/1243/master.m3u8",
+        # Removed: iptv-org and independent catalogs identify pishow channel 1243 as Chithiram (576p), not Disney Channel India.
         # Fresh public GitHub playlist lead, audit only; verify identity/audio and media segments.
         "http://66.102.126.10:8000/play/a013/index.m3u8",
         # 2026-11-20 public GitHub-listed candidate, audit only; not Link3-confirmed.
