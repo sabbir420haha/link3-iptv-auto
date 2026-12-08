@@ -50,8 +50,7 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
-    # 2026-12-06 fresh 91 Live listing labels this as Disney Channel India; runner audit only.
-    {"channel":"Disney HD Hindi","url":"https://cdn.pishow.tv/ott/live/1243/master.m3u8","evidence":"91 Live overseas kids directory, crawled 2026-12-06, explicitly labels Disney Channel India; confirm actual India Disney Channel, Hindi audio, >=720p and readable media segment before any publication","expected_audio":"hi","min_height":720},
+    # Removed: public iptv-org catalogs identify pishow channel 1243 as Chithiram (576p), not Disney Channel.
     # 2026-12-06 fresh public Jio proxy mirror candidate; read-only audit only.
     # Separate worker hostname from the previously failed direct JioCinema URL.
     {"channel":"Sonic Hindi","url":"https://jiotv.nayeemparvez.workers.dev/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/index.m3u8",
@@ -356,6 +355,8 @@ CANDIDATES = [
             "github.com/whytechofficial/FliXtended: Disney Channel India HD",
             "github.com/Xenon-V/iptv: DisneyChannel.in@HD mapping and official Disney Channel HD logo",
         ],
+        "source_network_note": "116.90.120.0/24 is announced by AS23750 GERRYS INFORMATION TECHNOLOGY PVT LTD, Pakistan (IPinfo); outside Bangladesh and not a BDIX prefix.",
+        "network_verified_non_bdix": True,
     },
     {
         "channel": "Sonic Hindi",
@@ -519,7 +520,9 @@ CANDIDATES = [
        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 815, Hindi language and Sonic Hindi logo",
        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 815, Hindi language and official Sonic Hindi logo",
        "github.com/ItsIsmailRobin/SkyBDIPTV/index.html: exact URL labelled Sonic Hindi"
-     ]},
+     ],
+     "source_network_note":"14.102.123.0/24 is announced by AS133594 World Phone Infrastructure Services Pvt Ltd, India; not a Bangladesh BDIX prefix.",
+     "network_verified_non_bdix":True},
     {"channel":"Sonic Bangla","url":"http://14.102.123.50:5001/live/1345.m3u8",
      "evidence":"Public JioTV proxy endpoint. Multiple independent public M3U lists map JioTV ID 1345 to Sonic Bangla/Bengali; publish only if the GitHub runner can fetch real HLS segments from the public internet.",
      "expected_audio":"bn",
@@ -528,7 +531,9 @@ CANDIDATES = [
        "github.com/Mrlivetv/Fredlix/jiotv.m3u: exact URL, JioTV ID 1345, Bengali language and Sonic Bangla logo",
        "github.com/Developer-Kishor/livetv/channels.m3u: exact URL, JioTV ID 1345, Bengali language and official Sonic Bangla logo",
        "github.com/kallu11/Indian-channel-/iptv.m3u: exact URL labelled Sonic Bangla"
-     ]},
+     ],
+     "source_network_note":"14.102.123.0/24 is announced by AS133594 World Phone Infrastructure Services Pvt Ltd, India; not a Bangladesh BDIX prefix.",
+     "network_verified_non_bdix":True},
 
     # 2026-12-02 fresh public-list candidates; runner-only audit, never auto-publish.
     {"channel":"Disney HD Hindi","url":"https://allinonereborn.com/oplex.m3u8?id=167551","evidence":"rkbro23 kidz.m3u labels Disney HD ID 167551, separate from Disney Junior","expected_audio":"hi","min_height":720,"identity_sources":["github.com/rkbro23/rk_playlist/kidz.m3u: Disney HD ID 167551, distinct from Disney Junior","github.com/fakeall12398-sketch/JIO_TV/kids.m3u: IN Disney HD ID 167551, separate from Disney Junior","github.com/johirxofficial/johirxofficial.github.io/live/otv_bd_may.m3u: Disney HD ID 167551 with Disney Channel logo"]},
