@@ -1369,6 +1369,19 @@ CANDIDATES = [
         "source_network_note": "Resolve media host and segments; require globally routed non-BDIX origin."
     },
 
+    # 2026-12-08 fresh public-list leads; read-only runner audit, no Main edits.
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://live.dinesh29.com.np/stream/jiotv/sonicbangla/master.m3u8",
+        "evidence": "Fresh public CricZone/BDStreamHub M3U lists this exact endpoint as Sonic Bangla; cross-check Jio channel ID 1345 and Bengali language against independent public Jio catalogues.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/CricZone/BDStreamHub/index.html: exact URL labelled Sonic Bangla",
+            "github.com/Developer-Kishor/livetv/channels.m3u: Jio ID 1345 Sonic Bangla, Bengali, official logo"
+        ],
+        "source_network_note": "Resolve and confirm globally routed non-BDIX origin before publication."
+    },
+
 ]
 
 def is_media_fragment(data):
