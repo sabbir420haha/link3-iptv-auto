@@ -50,6 +50,19 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
+    # Fresh public playlist discoveries from 2026-12-09; audit-only.
+    # JEO public M3U explicitly labels the Jio 815 feed Sonic Hindi.
+    {"channel":"Sonic Hindi","url":"http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
+     "evidence":"2026-12-09 public GitHub playlist hmripon66/JEO-IPTV-Playlist-By-Techedubyte explicitly labels Jio ID 815 Sonic Hindi; public VPS host, identity/audio/segments to verify",
+     "expected_audio":"hi"},
+    # Public IPTV Telegram listing explicitly identifies this as Nickelodeon Sonic Hindi.
+    {"channel":"Sonic Hindi","url":"http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
+     "evidence":"2026-12-09 public channel listing labels Nickelodeon Sonic Hindi; independent identity and Hindi audio still required",
+     "expected_audio":"hi"},
+    # Public GitHub M3U identifies Digijadoo's Sonic channel as Nick Sonic Bangla.
+    {"channel":"Sonic Bangla","url":"https://edge01.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+     "evidence":"2026-12-09 public GitHub playlist omi17/Test labels this endpoint Nick Sonic Bangla; public CDN, Bengali audio and media require checks",
+     "expected_audio":"bn"},
     # Removed: public iptv-org catalogs identify pishow channel 1243 as Chithiram (576p), not Disney Channel.
     # 2026-12-06 fresh public Jio proxy mirror candidate; read-only audit only.
     # Separate worker hostname from the previously failed direct JioCinema URL.
