@@ -1668,6 +1668,43 @@ def verify_speech_language(row, model):
                 pass
 
 
+# Fresh 2026-12-09 public-list endpoints; append to the read-only audit pool.
+CANDIDATES.extend([
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://jc.drmlive-01.workers.dev/815.m3u8",
+        "evidence": "github.com/alopoki/trt21/api/playlist.php: tvg-id 815, tvg-language Hindi, Sonic logo; verify live identity/audio/media independently",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/alopoki/trt21/api/playlist.php: exact URL and Hindi language metadata for Sonic channel ID 815",
+            "github.com/SArun61/IPTV/Jio.m3u: independent channel ID 815 mapping to Sonic Hindi",
+            "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://bracnet.iptv.jadoodigital.com/live/sonic/playlist.m3u8",
+        "evidence": "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: exact public endpoint labelled SONIC; uTvBD public channel listing identifies JadooDigital Sonic service as Nick Sonic Bangla",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: exact JadooDigital Sonic endpoint",
+            "uTvBD public channel listing: JadooDigital Sonic endpoint identified as Nick Sonic Bangla",
+            "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://bracnet.iptv.jadoodigital.com/live/sonic/chunks.m3u8",
+        "evidence": "uTvBD public channel list explicitly labels the JadooDigital Sonic CDN endpoint Nick Sonic Bangla; independently inspect identity and Bengali audio",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "uTvBD public channel listing: exact CDN endpoint identified as Nick Sonic Bangla",
+            "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: JadooDigital Sonic service",
+            "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
+        ]
+    },
+])
+
 def main():
     # Do not repeatedly probe URLs the user already reported as broken or
     # explicitly excluded. Deduplicate independent public-list mirrors too.
