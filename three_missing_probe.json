@@ -1,8 +1,8 @@
 {
   "skipped_duplicate_or_user_failed": 31,
-  "checked_utc": "2026-12-09T06:06:06.798786+00:00",
+  "checked_utc": "2026-12-09T11:29:57.232508+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 214,
+  "candidate_count": 217,
   "verified_media_candidates": 2,
   "speech_checked_candidates": 1,
   "speech_detector": "faster-whisper-base",
@@ -443,7 +443,7 @@
       "evidence": "2026-11-01 github.com/eishakilei-bd08/eitv dormns20.m3u labels Disney HD Tata Play 4; verify India identity, Hindi audio, >=720p HLS and segment",
       "expected_audio": "hi",
       "min_height": 720,
-      "manifest_ok": true,
+      "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
       "verified_video_height": 0,
@@ -462,23 +462,10 @@
       "speech_language_verified": false,
       "language_evidence_conflict": false,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
-      "manifest_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_host_ips": {
-        "vt-ip.vodep39240327.workers.dev": [
-          "104.21.32.5",
-          "172.67.181.230",
-          "2606:4700:3037::6815:2005",
-          "2606:4700:3037::ac43:b5e6"
-        ]
-      },
-      "identity_evidence_sources": [],
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
       "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
       "network_verified_non_bdix": false
     },
     {
@@ -1188,8 +1175,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.131",
-          "64.29.17.131"
+          "216.198.79.3",
+          "64.29.17.3"
         ]
       },
       "identity_evidence_sources": [],
@@ -1230,8 +1217,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.131",
-          "64.29.17.131"
+          "216.198.79.3",
+          "64.29.17.3"
         ]
       },
       "identity_evidence_sources": [],
@@ -3695,7 +3682,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials: Disney HD, Tata/Jio ID 167551",
@@ -3732,7 +3719,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 815, Sonic Hindi, language Hindi, official Jio logo",
@@ -3769,7 +3756,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
+      "error": "ValueError: No readable HLS data: HTTP Error 429: Too Many Requests",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "tvbd/json tv/tv.json: Jio ID 1345, Sonic Bangla, language Bengali, official Jio logo",
@@ -5823,7 +5810,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpasnofg7l.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp0qa0_aih.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6815,8 +6802,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7040,8 +7027,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7087,8 +7074,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7807,6 +7794,123 @@
       "identity_evidence_sources": [
         "github.com/CricZone/BDStreamHub/index.html: exact URL labelled Sonic Bangla",
         "github.com/Developer-Kishor/livetv/channels.m3u: Jio ID 1345 Sonic Bangla, Bengali, official logo"
+      ],
+      "network_verified_non_bdix": false
+    },
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://jc.drmlive-01.workers.dev/815.m3u8",
+      "evidence": "github.com/alopoki/trt21/api/playlist.php: tvg-id 815, tvg-language Hindi, Sonic logo; verify live identity/audio/media independently",
+      "expected_audio": "hi",
+      "identity_sources": [
+        "github.com/alopoki/trt21/api/playlist.php: exact URL and Hindi language metadata for Sonic channel ID 815",
+        "github.com/SArun61/IPTV/Jio.m3u: independent channel ID 815 mapping to Sonic Hindi",
+        "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/alopoki/trt21/api/playlist.php: exact URL and Hindi language metadata for Sonic channel ID 815",
+        "github.com/SArun61/IPTV/Jio.m3u: independent channel ID 815 mapping to Sonic Hindi",
+        "iptv-org channel metadata for Sonic.in: India channel and Hindi language"
+      ],
+      "network_verified_non_bdix": false
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://bracnet.iptv.jadoodigital.com/live/sonic/playlist.m3u8",
+      "evidence": "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: exact public endpoint labelled SONIC; uTvBD public channel listing identifies JadooDigital Sonic service as Nick Sonic Bangla",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: exact JadooDigital Sonic endpoint",
+        "uTvBD public channel listing: JadooDigital Sonic endpoint identified as Nick Sonic Bangla",
+        "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: exact JadooDigital Sonic endpoint",
+        "uTvBD public channel listing: JadooDigital Sonic endpoint identified as Nick Sonic Bangla",
+        "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
+      ],
+      "network_verified_non_bdix": false
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "https://bracnet.iptv.jadoodigital.com/live/sonic/chunks.m3u8",
+      "evidence": "uTvBD public channel list explicitly labels the JadooDigital Sonic CDN endpoint Nick Sonic Bangla; independently inspect identity and Bengali audio",
+      "expected_audio": "bn",
+      "identity_sources": [
+        "uTvBD public channel listing: exact CDN endpoint identified as Nick Sonic Bangla",
+        "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: JadooDigital Sonic service",
+        "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
+      ],
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 3,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [
+        "uTvBD public channel listing: exact CDN endpoint identified as Nick Sonic Bangla",
+        "github.com/fahadskt/IPTV-Playlists/Old/Bangladesh IPTV: JadooDigital Sonic service",
+        "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: independent Sonic Bangla identity and Bengali service mapping"
       ],
       "network_verified_non_bdix": false
     }
