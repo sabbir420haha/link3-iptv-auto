@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 31,
-  "checked_utc": "2026-12-09T11:29:57.232508+00:00",
+  "checked_utc": "2026-12-09T17:32:18.243161+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 217,
   "verified_media_candidates": 2,
@@ -5810,7 +5810,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp0qa0_aih.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpnvq_woib.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6802,8 +6802,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7027,8 +7027,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7074,8 +7074,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.131",
-        "64.29.17.131"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
