@@ -1804,3 +1804,46 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Fresh public GitHub playlist discoveries on 2026-12-09; read-only audit.
+# The Jio API mirrors below are non-BDIX-oriented public relays, but their
+# current network reachability and audio must be independently verified.
+CANDIDATES.extend([
+    {
+        "channel": "Sonic Hindi",
+        "url": "https://sports247.eu.org/api/app/live.php?id=815&e=.m3u8",
+        "evidence": "2026-12-09 public GitHub Jio playlist explicitly maps ID 815 to Sonic Hindi; test live stream, spoken Hindi and media",
+        "expected_audio": "hi",
+        "source_network_note": "Public third-party Jio relay; resolve host/IP and assess non-BDIX reachability",
+        "identity_sources": [
+            "github.com/hmripon66/JEO-IPTV-Playlist-By-Techedubyte: Sonic Hindi Jio ID 815",
+            "github.com/nepalicana/iptv/Jio FHD.m3u8: Sonic Hindi Jio ID 815",
+            "github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9/jio.m3u: Jio 815 channel family mapping"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
+        "evidence": "2026-12-09 public GitHub Jio playlist explicitly maps ID 1345 to Sonic Bangla and Bengali language; verify live media and audio",
+        "expected_audio": "bn",
+        "source_network_note": "Public third-party Jio relay; resolve host/IP and assess non-BDIX reachability",
+        "identity_sources": [
+            "github.com/bipuldey19/583ab22d8fc340e1e9e1ca8cf11659e9/jio.m3u: Sonic Bangla ID 1345, Bengali",
+            "github.com/Saniavijay/ec5ada120e37deaa85fefda040b4ab46/All indian channel link: Sonic Bangla ID 1345, Bengali",
+            "github.com/sm-monirulislam/SM-IPTV/iptv_bd.m3u: Sonic Bangla ID 1345"
+        ]
+    },
+    {
+        "channel": "Disney HD Hindi",
+        "url": "http://66.102.126.10:8000/play/a013/index.m3u8",
+        "evidence": "2026-12-09 multiple independent public GitHub lists identify this exact endpoint as Disney Channel India HD (1080p), not Junior; Hindi audio and live media require verification",
+        "expected_audio": "hi",
+        "min_height": 720,
+        "source_network_note": "Public endpoint from independent India-channel playlists; resolve host/IP and assess non-BDIX reachability",
+        "identity_sources": [
+            "github.com/Xenon-V/iptv/india_us.m3u8: DisneyChannel.in@HD, Disney Channel HD 1080p",
+            "github.com/omkaarsavant/iptv/iptv.m3u: Disney Channel India HD 1080p",
+            "github.com/Chandirasegaran/live-tv/channels.m3u: Disney Channel India HD, explicitly separate from Disney Junior"
+        ]
+    }
+])
