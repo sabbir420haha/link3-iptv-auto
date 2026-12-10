@@ -214,6 +214,11 @@ EXTRA_CANDIDATES = {
         "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
     ],
     "Sonic Hindi": [
+        # Fresh public iptv_2026 India M3U (2026-12-11): explicitly tvg-id Sonic.in; source labels 576p. Probe only; language variant and identity/audio still require confirmation.
+        "http://103.229.254.25:7001/play/a0dl/index.m3u8",
+        # Same public M3U lists a second Sonic feed (576p); independent endpoint probe only.
+        "http://103.72.101.252:8080/live/815.m3u8",
+
         # # Fresh public channel-update post (2026-12-06); explicitly named Nickelodeon Sonic Hindi. HLS-only audit; identity/audio still need independent review.
         "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
         # Fresh public Telegram listing (2026-12-05) explicitly names Nickelodeon Sonic Hindi; read-only HLS audit.
@@ -316,6 +321,11 @@ EXTRA_CANDIDATES = {
 
     ],
     "Sonic Bangla": [
+        # Fresh public masumbill/bdiptv mix.m3u explicitly labels Sonic Bangla; non-BDIX GitHub source list. Probe only; playback/audio still need checks.
+        "http://103.182.170.32:8888/play/a02s",
+        # Fresh public safayatul-islam/IPTV list labels Sonic Bangla; opaque per-user URL, probe only.
+        "http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRJM1JpT1oyT3hMcDREcDZWakNSL0h3OStURUZ4OWhiVUhnN1VaR1RMejBpQlp6dDBGd2MrS3VWYWZMdVNwNDdvYzUvMEdCQlg5SjZpLytQbmEyOVVMRXIzTk5oUExCMStxNDgvZ2FpUnlOdVUzdkVLbVdTRTYwVlhTWHFwYWRIK3Q3aWRyRldXV2t1eEhYV0ZTOWJhZDFLd01aMmxtTkN6UXJRaTZJZFcyQlp4b21CMU9xL2pXb0xPdUVBUzhRVm5nPT0",
+
         # # Fresh public playlist (stable-sports-iptv, observed 2026-12-07) explicitly labels tvg-language Bengali and Sonic Bangla. Probe only; public availability/rights not assumed.
         "http://live.balajibroadband.com:3500/live/1345.m3u8",
         # Fresh public IPTV listing (2026-12-05) labels channel ID 1345 Sonic Bangla; test only, source is not a Link3 confirmation.
