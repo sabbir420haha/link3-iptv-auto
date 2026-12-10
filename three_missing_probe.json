@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 33,
-  "checked_utc": "2026-12-10T11:30:25.675835+00:00",
+  "checked_utc": "2026-12-10T23:29:46.562628+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 218,
   "verified_media_candidates": 2,
@@ -1175,8 +1175,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.3",
-          "64.29.17.3"
+          "216.198.79.131",
+          "64.29.17.131"
         ]
       },
       "identity_evidence_sources": [],
@@ -1217,8 +1217,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.3",
-          "64.29.17.3"
+          "216.198.79.131",
+          "64.29.17.131"
         ]
       },
       "identity_evidence_sources": [],
@@ -5645,7 +5645,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Arsks12/stalker/mixed.m3u: exact endpoint labelled DISNEY CHANNEL INDIA; Disney Junior is a separate ID",
@@ -5682,7 +5682,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -3] Temporary failure in name resolution>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Arsks12/stalker/mixed.m3u: exact endpoint labelled SONIC HINDI",
@@ -5882,7 +5882,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp0jelf8uj.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp0mpblgw_.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6874,8 +6874,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7146,8 +7146,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.131",
-        "64.29.17.131"
+        "216.198.79.3",
+        "64.29.17.3"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
