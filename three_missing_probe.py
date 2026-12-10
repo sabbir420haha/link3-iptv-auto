@@ -343,6 +343,33 @@ CANDIDATES = [
     {"channel":"Sonic Hindi","url":"https://keralamaxtv.com/vt/stream.m3u8?id=Sonic_Nickelodeon","evidence":"github.com/freedish2024/personal-project.sr Allinkids.Com, labeled Sonic; Hindi not independently confirmed","expected_audio":"hi"},
     {"channel":"Sonic Bangla","url":"https://mhdtv.co.in/jio/app/live/1345/Sonic_Bangla/index.m3u8","evidence":"github.com/Hasibfy37/Iptv Final.m3u, explicitly Sonic Bangla 1345","expected_audio":"bn"},
 
+    # 2026-12-10 fresh public overseas-kids listing: Sonic India (not Disney Junior/Nick Jr.).
+    # Endpoint is in a Pakistan ASN, outside Bangladesh BDIX; Hindi audio must still be verified.
+    {"channel":"Sonic Hindi","url":"http://116.90.120.149:8000/play/a12e/index.m3u8",
+     "evidence":"1024rd.com/iptv/overseas?cat=kids labels this exact URL Sonic India; iptvshub Sonic.in EPG lists Hindi among available audio languages; iptv-org confirms Sonic.in identity. Confirm actual Hindi track with ffprobe/speech.",
+     "expected_audio":"hi",
+     "identity_sources":[
+       "1024rd.com/iptv/overseas?cat=kids: exact endpoint labelled Sonic India",
+       "iptvshub.net/channels/stations/in/sonic: Sonic.in audio languages include Hindi",
+       "github.com/iptv-org/iptv/streams/in.m3u: Sonic.in identity"
+     ]},
+    # 2026-12-10 fresh public GitHub playlist lead for Disney Channel India HD.
+    # Hindi audio and >=720p must be independently confirmed; never substitute Disney Junior.
+    {"channel":"Disney HD Hindi","url":"http://116.90.120.149:8000/play/a11r/index.m3u8",
+     "evidence":"github.com/whytechofficial/FliXtended assets/live_tv/ganga.m3u labels Disney Channel India HD with DisneyChannelIndiaHD.ta@HD; Hindi audio and >=720p must be independently confirmed.",
+     "expected_audio":"hi","min_height":720,
+     "identity_sources":[
+       "github.com/whytechofficial/FliXtended/assets/live_tv/ganga.m3u: Disney Channel India HD tvg-id",
+       "github.com/Xenon-V/iptv: DisneyChannel.in@HD identity and official channel logo"
+     ]},
+    # 2026-12-10 new path for public JioTV+ Sonic Bangla. Earlier /jiotvplus/ route timed out.
+    {"channel":"Sonic Bangla","url":"https://live.dinesh29.com.np/stream/jiotv/sonicbangla/master.m3u8",
+     "evidence":"Independent public JioTV+ channel catalogues label Sonic Bangla ID 1345 with official logo; this /jiotv/ route is distinct from the /jiotvplus/ path.",
+     "expected_audio":"bn",
+     "identity_sources":[
+       "github.com/channeliptv0/IPTV/Master/jiotvplus.m3u.m3u8: Jio Sonic Bangla ID 1345 and official logo",
+       "github.com/MohitSK/merateevee/dinesh29-assorted: Sonic Bangla channel identity"
+     ]},
     # 2026-12-02 run: fresh public non-BDIX-oriented endpoints plus the existing
     # user-confirmed Disney Main pin as a quality/identity baseline.
     {
