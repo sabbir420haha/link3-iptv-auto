@@ -49,7 +49,12 @@ update_module.request_headers = _candidate_request_headers
 request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
-CANDIDATES = [
+CANDIDATES = [    # 2026-12-12 fresh public catalogue lead; Disney Channel India (not Junior).
+    # Require decoded video >=720p and Hindi audio before any consideration.
+    {"channel":"Disney HD Hindi","url":"http://116.90.120.149:8000/play/a124/index.m3u8",
+     "evidence":"91 Live overseas kids catalogue, refreshed 2026-11-17, lists exact endpoint as Disney Channel India; resolution, Hindi audio and stream identity still unverified",
+     "expected_audio":"hi","min_height":720},
+
     # Fresh public playlist discoveries from 2026-12-09; audit-only.
     # JEO public M3U explicitly labels the Jio 815 feed Sonic Hindi.
     {"channel":"Sonic Hindi","url":"http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
