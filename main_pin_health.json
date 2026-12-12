@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-12T09:48:35.869417+00:00",
+  "checked_utc": "2026-12-12T22:41:45.398645+00:00",
   "scope": "GitHub runner only; not Link3 Broadband or IPTV Pro",
   "main_playlist_changed": false,
   "channels_expected": [
@@ -116,7 +116,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 4.5,
+      "elapsed_seconds": 4.4,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -132,7 +132,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 5.1,
+      "elapsed_seconds": 5.0,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -173,7 +173,7 @@
       "name": "Duronto TV",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: <urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.6
+      "elapsed_seconds": 0.5
     },
     {
       "name": "Hungama Backup",
@@ -185,13 +185,13 @@
       "name": "Sony MAX HD",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: HTTP Error 404: Not Found",
-      "elapsed_seconds": 1.6
+      "elapsed_seconds": 1.7
     },
     {
       "name": "Nat Geo HD Bangla",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: <urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.6
+      "elapsed_seconds": 0.5
     },
     {
       "name": "Nick Bangla",
@@ -203,7 +203,7 @@
       "name": "Sony Aath",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: HTTP Error 404: Not Found",
-      "elapsed_seconds": 1.6
+      "elapsed_seconds": 1.7
     },
     {
       "name": "Sony Ten 1 HD",
@@ -215,7 +215,7 @@
       "name": "Sony Ten 3 HD",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: <urlopen error [Errno 111] Connection refused>",
-      "elapsed_seconds": 0.6
+      "elapsed_seconds": 0.5
     },
     {
       "name": "Independent TV",
