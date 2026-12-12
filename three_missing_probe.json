@@ -1,8 +1,8 @@
 {
   "skipped_duplicate_or_user_failed": 36,
-  "checked_utc": "2026-12-12T05:29:58.030431+00:00",
+  "checked_utc": "2026-12-12T11:29:50.566289+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 220,
+  "candidate_count": 221,
   "verified_media_candidates": 3,
   "speech_checked_candidates": 1,
   "speech_detector": "faster-whisper-base",
@@ -10,6 +10,37 @@
   "network_verified_non_bdix_candidates": 6,
   "publication_authorized": false,
   "candidates": [
+    {
+      "channel": "Disney HD Hindi",
+      "url": "http://116.90.120.149:8000/play/a124/index.m3u8",
+      "evidence": "91 Live overseas kids catalogue, refreshed 2026-11-17, lists exact endpoint as Disney Channel India; resolution, Hindi audio and stream identity still unverified",
+      "expected_audio": "hi",
+      "min_height": 720,
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 0,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
+      "network_verified_non_bdix": false
+    },
     {
       "channel": "Sonic Hindi",
       "url": "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
@@ -1175,8 +1206,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.67",
-          "64.29.17.67"
+          "216.198.79.131",
+          "64.29.17.131"
         ]
       },
       "identity_evidence_sources": [],
@@ -1217,8 +1248,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.67",
-          "64.29.17.67"
+          "216.198.79.131",
+          "64.29.17.131"
         ]
       },
       "identity_evidence_sources": [],
@@ -5877,7 +5908,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp8dv8iyzm.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpg7jxsc7f.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6858,8 +6889,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7083,8 +7114,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
