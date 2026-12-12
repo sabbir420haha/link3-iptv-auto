@@ -1829,8 +1829,6 @@ def main():
     print("Three-channel candidate diagnostics complete:", report["verified_media_candidates"],
           "media candidates of", len(results), "(not published)")
 
-if __name__ == "__main__":
-    main()
 
 # Fresh public GitHub playlist discoveries on 2026-12-09; read-only audit.
 # The Jio API mirrors below are non-BDIX-oriented public relays, but their
@@ -1874,3 +1872,33 @@ CANDIDATES.extend([
         ]
     }
 ])
+
+
+# Freshly discovered public-list candidates (2026-12-12); runner audit only.
+# These are separate public endpoints and have not been user-reported as failed.
+CANDIDATES.extend([
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://techmaxlive.ml/live.php?c=sonic_Hindi&q=1200&e=junk.m3u8",
+        "evidence": "Public GitHub playlist rudrow/iptv (shima) explicitly labels this endpoint Sonic Hindi; independently corroborated as Jio ID 815 Hindi by arshdeep1112/Indian-IPTV; verify manifest, media and spoken Hindi.",
+        "expected_audio": "hi",
+        "identity_sources": [
+            "github.com/rudrow/iptv/shima: Sonic Hindi endpoint label",
+            "github.com/arshdeep1112/Indian-IPTV/channels/iptv_kids.m3u8: Sonic Hindi, Jio ID 815"
+        ]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-BD/sonic_bangla_242fda89.m3u8",
+        "evidence": "Public GitHub LiveTVCollector StreamLinks-BD playlist labels the GitHub Pages HLS mirror Sonic Bangla; independently corroborated by joyesh24/ip.m3u and Shadmanislam/bdiptv playlist labels; verify actual feed and Bengali audio.",
+        "expected_audio": "bn",
+        "identity_sources": [
+            "github.com/bugsfreeweb/LiveTVCollector/BugsfreeStreams/Output/StreamLinks-BD.m3u: Sonic Bangla label and GitHub Pages HLS URL",
+            "github.com/joyesh24/ip.m3u: Sonic Bangla channel label",
+            "github.com/Shadmanislam/bdiptv/BD IPTV.m3u: Nick Sonic Bangla label"
+        ]
+    }
+])
+
+if __name__ == "__main__":
+    main()
