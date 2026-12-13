@@ -1,8 +1,8 @@
 {
   "skipped_duplicate_or_user_failed": 39,
-  "checked_utc": "2026-12-13T17:29:44.096452+00:00",
+  "checked_utc": "2026-12-13T23:29:16.520158+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 222,
+  "candidate_count": 223,
   "verified_media_candidates": 3,
   "speech_checked_candidates": 1,
   "speech_detector": "faster-whisper-base",
@@ -10,6 +10,36 @@
   "network_verified_non_bdix_candidates": 6,
   "publication_authorized": false,
   "candidates": [
+    {
+      "channel": "Sonic Hindi",
+      "url": "http://103.72.101.252:8080/live/815.m3u8",
+      "evidence": "Freshly indexed public India playlist ttmttm/iptv_2026/streams/in.m3u labels channel 815 as Sonic (576p); JioTV channel ID 815 is independently listed as Sonic Hindi; exact Hindi audio and media still require checks",
+      "expected_audio": "hi",
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 0,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
+      "network_verified_non_bdix": false
+    },
     {
       "channel": "Sonic Hindi",
       "url": "https://jio.instream.ml/jio.php?c=sonic_Hindi&q=600&e=.m3u8",
@@ -534,7 +564,7 @@
       "evidence": "2026-11-01 github.com/eishakilei-bd08/eitv dormns20.m3u labels Disney HD Tata Play 4; verify India identity, Hindi audio, >=720p HLS and segment",
       "expected_audio": "hi",
       "min_height": 720,
-      "manifest_ok": false,
+      "manifest_ok": true,
       "media_segment_verified": false,
       "advertised_max_height": 0,
       "verified_video_height": 0,
@@ -553,10 +583,23 @@
       "speech_language_verified": false,
       "language_evidence_conflict": false,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
-      "metadata_language_mismatch": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
+      "manifest_hosts": [
+        "vt-ip.vodep39240327.workers.dev"
+      ],
+      "media_segment_hosts": [
+        "vt-ip.vodep39240327.workers.dev"
+      ],
+      "media_segment_host_ips": {
+        "vt-ip.vodep39240327.workers.dev": [
+          "104.21.32.5",
+          "172.67.181.230",
+          "2606:4700:3037::6815:2005",
+          "2606:4700:3037::ac43:b5e6"
+        ]
+      },
       "identity_evidence_sources": [],
+      "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
     {
@@ -5143,7 +5186,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/jibon5259/Iptv/play.m3u: exact URL labelled Sonic [BANGLA]",
@@ -5181,7 +5224,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: HTTP Error 400: Bad Request",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: exact URL labelled Sonic Bangla",
@@ -5941,7 +5984,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmphb543qvv.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmptfqvbepk.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6922,8 +6965,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.131",
+        "64.29.17.131"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7147,8 +7190,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
@@ -7194,8 +7237,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
