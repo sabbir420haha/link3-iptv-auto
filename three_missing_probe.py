@@ -1913,5 +1913,26 @@ CANDIDATES.extend([
     }
 ])
 
+# Newly found independent India-hosted Jio catalogue endpoints (2026-12-13).
+# notes.io/euScX labels both channel IDs and languages; host metadata identifies
+# 103.140.254.2 as SG Broadband Internet Pvt Ltd, India (not a Bangladesh BDIX range).
+# Read-only candidate tests only; do not infer stream identity from playlist labels.
+CANDIDATES.extend([
+    {
+        "channel": "Sonic Hindi",
+        "url": "http://103.140.254.2:3500/live/815.m3u8",
+        "evidence": "Public M3U at notes.io/euScX explicitly labels ID 815 Sonic Hindi and tvg-language Hindi; India-hosted SG Broadband endpoint; verify actual HLS media and spoken Hindi.",
+        "expected_audio": "hi",
+        "identity_sources": ["https://notes.io/euScX (Sonic Hindi, ID 815, language Hindi)", "https://streamtest.in/logs/http-103-140-254-2-3500-live-182-m3u8 (host provider/location: SG Broadband, India)"]
+    },
+    {
+        "channel": "Sonic Bangla",
+        "url": "http://103.140.254.2:3500/live/1345.m3u8",
+        "evidence": "Public M3U at notes.io/euScX explicitly labels ID 1345 Sonic Bangla and tvg-language Bengali; India-hosted SG Broadband endpoint; verify actual HLS media and spoken Bengali.",
+        "expected_audio": "bn",
+        "identity_sources": ["https://notes.io/euScX (Sonic Bangla, ID 1345, language Bengali)", "https://streamtest.in/logs/http-103-140-254-2-3500-live-291-m3u8 (host provider/location: SG Broadband, India)"]
+    }
+])
+
 if __name__ == "__main__":
     main()
