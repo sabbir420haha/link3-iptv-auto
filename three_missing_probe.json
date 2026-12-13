@@ -1,8 +1,8 @@
 {
-  "skipped_duplicate_or_user_failed": 36,
-  "checked_utc": "2026-12-12T11:29:50.566289+00:00",
+  "skipped_duplicate_or_user_failed": 37,
+  "checked_utc": "2026-12-13T11:29:11.630850+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
-  "candidate_count": 221,
+  "candidate_count": 222,
   "verified_media_candidates": 3,
   "speech_checked_candidates": 1,
   "speech_detector": "faster-whisper-base",
@@ -10,6 +10,71 @@
   "network_verified_non_bdix_candidates": 6,
   "publication_authorized": false,
   "candidates": [
+    {
+      "channel": "Sonic Hindi",
+      "url": "https://jio.instream.ml/jio.php?c=sonic_Hindi&q=600&e=.m3u8",
+      "evidence": "Public GitHub playlist bhatiavinod88/jio-tv-and-sony-tv labels this exact Jio channel key Sonic Hindi; HLS, spoken Hindi and media still require runner checks",
+      "expected_audio": "hi",
+      "manifest_ok": false,
+      "media_segment_verified": false,
+      "advertised_max_height": 0,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 0,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": false,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
+      "network_verified_non_bdix": false
+    },
+    {
+      "channel": "Sonic Bangla",
+      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
+      "evidence": "Public GitHub IPTV Classic gist labels Balaji Broadband channel 1345 Sonic Bangla; separate ISP-hosted endpoint, Bengali audio and usable segments require checks",
+      "expected_audio": "bn",
+      "manifest_ok": true,
+      "media_segment_verified": false,
+      "advertised_max_height": 540,
+      "verified_video_height": 0,
+      "advertised_audio_languages": [
+        "bn"
+      ],
+      "ffprobe_audio_languages": [],
+      "decoded_video_height": 0,
+      "video_decode_ok": false,
+      "identity_evidence_count": 0,
+      "channel_identity_verified": false,
+      "hindi_or_bangla_audio_verified": true,
+      "link3_verified": false,
+      "audio_stream_present": false,
+      "speech_language": null,
+      "speech_language_probability": 0.0,
+      "speech_text_chars": 0,
+      "speech_language_verified": false,
+      "language_evidence_conflict": false,
+      "publish_eligible": false,
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "manifest_hosts": [
+        "live.balajibroadband.com"
+      ],
+      "error": "ValueError: filtered remote URL",
+      "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
+      "network_verified_non_bdix": false
+    },
     {
       "channel": "Disney HD Hindi",
       "url": "http://116.90.120.149:8000/play/a124/index.m3u8",
@@ -2032,36 +2097,6 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
-      "metadata_language_mismatch": false,
-      "identity_evidence_sources": [],
-      "network_verified_non_bdix": false
-    },
-    {
-      "channel": "Sonic Bangla",
-      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
-      "evidence": "github.com/sm-monirulislam/SM-IPTV Combined_Live_TV.m3u, 2026-10-27 explicitly Sonic Bangla, India-hosted ISP; non-BDIX not proven",
-      "expected_audio": "bn",
-      "manifest_ok": false,
-      "media_segment_verified": false,
-      "advertised_max_height": 0,
-      "verified_video_height": 0,
-      "advertised_audio_languages": [],
-      "ffprobe_audio_languages": [],
-      "decoded_video_height": 0,
-      "video_decode_ok": false,
-      "identity_evidence_count": 0,
-      "channel_identity_verified": false,
-      "hindi_or_bangla_audio_verified": false,
-      "link3_verified": false,
-      "audio_stream_present": false,
-      "speech_language": null,
-      "speech_language_probability": 0.0,
-      "speech_text_chars": 0,
-      "speech_language_verified": false,
-      "language_evidence_conflict": false,
-      "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -5110,7 +5145,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: <urlopen error [Errno -2] Name or service not known>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/jibon5259/Iptv/play.m3u: exact URL labelled Sonic [BANGLA]",
@@ -5148,7 +5183,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
+      "error": "ValueError: No readable HLS data: HTTP Error 400: Bad Request",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/fahadskt/IPTV-Playlists/Old/Abdalla: exact URL labelled Sonic Bangla",
@@ -5908,7 +5943,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpg7jxsc7f.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmp61ou9cc3.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6712,17 +6747,25 @@
         "github.com/theForg8/SomethingOrdinary/Check.m3u: independent Jio ID 815 Sonic Hindi/Hindi mapping"
       ],
       "source_network_note": "Balaji Broadband is a Mumbai, India ISP (AS134047); verify live subdomain resolves within its India ASN before publication.",
-      "manifest_ok": false,
+      "manifest_ok": true,
       "media_segment_verified": false,
-      "advertised_max_height": 0,
+      "advertised_max_height": 360,
       "verified_video_height": 0,
-      "advertised_audio_languages": [],
+      "advertised_audio_languages": [
+        "bn",
+        "hi",
+        "kn",
+        "ml",
+        "mr",
+        "ta",
+        "te"
+      ],
       "ffprobe_audio_languages": [],
       "decoded_video_height": 0,
       "video_decode_ok": false,
       "identity_evidence_count": 3,
-      "channel_identity_verified": false,
-      "hindi_or_bangla_audio_verified": false,
+      "channel_identity_verified": true,
+      "hindi_or_bangla_audio_verified": true,
       "link3_verified": false,
       "audio_stream_present": false,
       "speech_language": null,
@@ -6735,7 +6778,10 @@
       "resolved_ips": [
         "103.27.48.83"
       ],
-      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error",
+      "manifest_hosts": [
+        "live.balajibroadband.com"
+      ],
+      "error": "ValueError: filtered remote URL",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials/It's-Unique-Hexa-MoAj-STREAMZ-PLAY.M3U: exact URL listed under 112.SONIC",
@@ -6889,8 +6935,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.131",
-        "64.29.17.131"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7114,8 +7160,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.67",
-        "64.29.17.67"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
