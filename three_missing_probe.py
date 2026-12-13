@@ -50,6 +50,11 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
+    # 2026-12-14 fresh public India M3U lead; read-only audit only.
+    {"channel":"Sonic Hindi","url":"http://103.72.101.252:8080/live/815.m3u8",
+     "evidence":"Freshly indexed public India playlist ttmttm/iptv_2026/streams/in.m3u labels channel 815 as Sonic (576p); JioTV channel ID 815 is independently listed as Sonic Hindi; exact Hindi audio and media still require checks",
+     "expected_audio":"hi"},
+
     # 2026-12-13 fresh public-list leads; runner audit only.
     {"channel":"Sonic Hindi","url":"https://jio.instream.ml/jio.php?c=sonic_Hindi&q=600&e=.m3u8",
      "evidence":"Public GitHub playlist bhatiavinod88/jio-tv-and-sony-tv labels this exact Jio channel key Sonic Hindi; HLS, spoken Hindi and media still require runner checks",
