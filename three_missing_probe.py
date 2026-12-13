@@ -49,7 +49,15 @@ update_module.request_headers = _candidate_request_headers
 request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
-CANDIDATES = [    # 2026-12-12 fresh public catalogue lead; Disney Channel India (not Junior).
+CANDIDATES = [
+    # 2026-12-13 fresh public-list leads; runner audit only.
+    {"channel":"Sonic Hindi","url":"https://jio.instream.ml/jio.php?c=sonic_Hindi&q=600&e=.m3u8",
+     "evidence":"Public GitHub playlist bhatiavinod88/jio-tv-and-sony-tv labels this exact Jio channel key Sonic Hindi; HLS, spoken Hindi and media still require runner checks",
+     "expected_audio":"hi"},
+    {"channel":"Sonic Bangla","url":"http://live.balajibroadband.com:3500/live/1345.m3u8",
+     "evidence":"Public GitHub IPTV Classic gist labels Balaji Broadband channel 1345 Sonic Bangla; separate ISP-hosted endpoint, Bengali audio and usable segments require checks",
+     "expected_audio":"bn"},
+    # 2026-12-12 fresh public catalogue lead; Disney Channel India (not Junior).
     # Require decoded video >=720p and Hindi audio before any consideration.
     {"channel":"Disney HD Hindi","url":"http://116.90.120.149:8000/play/a124/index.m3u8",
      "evidence":"91 Live overseas kids catalogue, refreshed 2026-11-17, lists exact endpoint as Disney Channel India; resolution, Hindi audio and stream identity still unverified",
