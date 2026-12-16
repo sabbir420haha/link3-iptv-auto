@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15T14:11:59.405105+00:00",
+  "updated_utc": "2026-12-16T08:43:55.235200+00:00",
   "channels": 78,
   "target_channels": 99,
   "groups": {
@@ -13,7 +13,7 @@
     "07 | Documentaries": 2,
     "08 | Hindi Entertainment": 1
   },
-  "remote_manifests_probed": 332,
+  "remote_manifests_probed": 334,
   "media_segments_probed": 6,
   "experimental_unverified": 0,
   "backup_streams": [],
@@ -896,6 +896,15 @@
   "missing_target_candidate_audit": [
     {
       "name": "Sony Yay",
+      "url": "https://cloudplay-sonyliv.pages.dev/yay.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sony Yay",
       "url": "https://pubads.g.doubleclick.net/ssai/event/40H5HfwWTZadFGYkBTqagg/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
@@ -949,8 +958,125 @@
       "published_as_replacement": false
     },
     {
-      "name": "Sony Yay",
-      "url": "https://cloudplay-sonyliv.pages.dev/yay.m3u8",
+      "name": "Disney HD Hindi",
+      "url": "http://88.212.15.19/live/test_disney/playlist.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://app-re.sm-monirul-islam-rs.workers.dev/disney-hd-hindi/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://stream.ottplus.live/live/disney_channel_hd_abr/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://stream.ottplus.live/live/disney_hd_abr/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://app-re.sm-monirul-islam-rs.workers.dev/Disny-Channel-Hindi/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://raw.githubusercontent.com/Hasanmahmud000/Yt/main/Disney_Channel_HD.index.m3u8",
+      "manifest_ok": true,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "http://139.23.241.38:8088/602/tracks-v1a1/mono.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "http://ott.artmott.com/DisneyChannel/tracks-v1a1/mono.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://live.dinesh29.com.np/stream/jiotvplus/disneychannel/master.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "http://116.90.120.151:8000/play/a0hp/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "http://4ce5e2d62ee2c10e43c709f9b87c44d5.streamhost.cc/m3u8/Kids/8f3e6367117c923.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/19741.ts",
+      "manifest_ok": true,
+      "segment_ok": true,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "http://45.249.187.238:8081/hls/live0.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Disney HD Hindi",
+      "url": "https://sonamul3535.vercel.app/Disney.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -976,8 +1102,8 @@
       "published_as_replacement": false
     },
     {
-      "name": "Disney HD Hindi",
-      "url": "http://stream-7b694ce7e.nmbs.top/m3u/Kids/c86abe8bd6.m3u8",
+      "name": "Sonic Hindi",
+      "url": "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -985,8 +1111,8 @@
       "published_as_replacement": false
     },
     {
-      "name": "Disney HD Hindi",
-      "url": "https://fifabd.xyz/KIDxRANAPK/play.m3u8?id=167551",
+      "name": "Sonic Hindi",
+      "url": "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -994,98 +1120,17 @@
       "published_as_replacement": false
     },
     {
-      "name": "Disney HD Hindi",
-      "url": "https://fifabd.xyz/KID/play.m3u8?id=167551",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://allinonereborn.com/oplex.m3u8?id=167551",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://allinonereborn.com/oplx11.m3u8?id=167551",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://allinonereborn.com/opplex1991.m3u8?id=167551",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://www.redbooks.site/x11.php?id=167551.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "http://51.75.127.199:3141/disneychannel/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://s1.itcnbd.live/Disney-D/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://s1.itcnbd.live/Disney-D/tracks-v1a1/mono.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://stream.kliv.in/ROPX/opp233/167551.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "https://hls-coolxtream.vercel.app/channel/167551&format=.m3u8",
+      "name": "Sonic Hindi",
+      "url": "http://tv.cloudcdn.me/live.ts?channelId=40476&uid=13603&deviceMac=00:1A:79:64:B4:A6",
       "manifest_ok": true,
-      "segment_ok": false,
+      "segment_ok": true,
       "manifest_height": 0,
       "identity_audio_verified_by_runner": false,
       "published_as_replacement": false
     },
     {
-      "name": "Disney HD Hindi",
-      "url": "http://103.167.255.18:8085/play/a0kq/index.m3u8",
+      "name": "Sonic Hindi",
+      "url": "http://14.102.123.50:5001/live/1341.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1093,9 +1138,45 @@
       "published_as_replacement": false
     },
     {
-      "name": "Disney HD Hindi",
-      "url": "https://shahakshay938.github.io/backups/streams/2026-05-09/disneychannel-in-sd.m3u8",
-      "manifest_ok": true,
+      "name": "Sonic Hindi",
+      "url": "https://basic.t-tvbd.xyz:8880/play/F1dKljmCfGHGcvtooUiLoBm_-1Gy5V690IhOf8ea8HE/ts",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://jc.drmlive-01.workers.dev/815.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://jio.drmlive.net/jio/bpk-tv/sonic_Hindi_MOB/Fallback/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://live.drmlive-02.workers.dev/jc/815.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://drmlive.in/voot/web/815.m3u8",
+      "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
       "identity_audio_verified_by_runner": false,
@@ -1165,8 +1246,8 @@
       "published_as_replacement": false
     },
     {
-      "name": "Sonic Hindi",
-      "url": "https://keralamaxtv.com/vt/stream.m3u8?id=Sonic_Nickelodeon",
+      "name": "Sonic Bangla",
+      "url": "https://live.dinesh29.com.np/stream/jiotv/sonicbangla/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1174,71 +1255,8 @@
       "published_as_replacement": false
     },
     {
-      "name": "Sonic Hindi",
-      "url": "https://admin.himel-op.top/Join-Telegram-@HimelOP_Official/tiptop-op.m3u8?id=1134",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://admin.himel-op.top/Join-Telegram-@HimelOP_Official/tiptop-himu.m3u8?id=1134",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://tamilultra.tv/api/jiotv.m3u8?id=815",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://jio.drmlive.au/jio/bpk-tv/sonic_Hindi_MOB/Fallback/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "http://70.39.83.58:8278/sonichindikdin/playlist.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://fifabangladesh2-xyz-ekkj.spidy.online/VHOD/NEW/go.php?id=Sonic_Nickelodeon_voot_MOB",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://serverbackupchannel.xyz/jiotvchannel/autoq.php?c=sonic_Hindi&e=.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "https://mini1.allinonereborn.xyz/jiotv-ww192/app/ts_live_815.m3u8",
+      "name": "Sonic Bangla",
+      "url": "https://ott.bingebd.com/live/ngrp:APNTn-asdt-t1asnd2a-sWgtsrhQW_AQTY1025_sonicPQRT_98sdfhs0_f36erxty_forsgst63_DH/chunklist.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1370,24 +1388,6 @@
       "manifest_height": 0,
       "identity_audio_verified_by_runner": false,
       "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Bangla",
-      "url": "https://serverbackupchannel.xyz/jiotvchannel/app/live/1345/Sonic_Bangla/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Bangla",
-      "url": "https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=Sonic_Bangla&q=800&e=junk.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
     }
   ],
   "sources": [
@@ -1413,22 +1413,22 @@
     },
     {
       "source": "iptv-kids",
-      "count": 454,
+      "count": 455,
       "error": null
     },
     {
       "source": "iptv-sports",
-      "count": 530,
+      "count": 531,
       "error": null
     },
     {
       "source": "iptv-entertainment",
-      "count": 904,
+      "count": 905,
       "error": null
     },
     {
       "source": "iptv-documentary",
-      "count": 239,
+      "count": 243,
       "error": null
     },
     {
@@ -1438,7 +1438,7 @@
     },
     {
       "source": "SM-IPTV",
-      "count": 1526,
+      "count": 1487,
       "error": null
     },
     {
@@ -2212,15 +2212,15 @@
     "logo_count": 78,
     "methods": {
       "current-broadcaster": 48,
-      "text-fallback": 23,
-      "verified-recent-provider-logo": 7
+      "text-fallback": 24,
+      "verified-recent-provider-logo": 6
     },
     "note": "Text fallback logos are custom labels, not official broadcaster logos."
   },
   "local_logos": {
     "total": 78,
-    "from_image_sources": 73,
-    "custom_logo_artwork": 5,
+    "from_image_sources": 72,
+    "custom_logo_artwork": 6,
     "clear_name_fallbacks": 0,
     "brand_channels": [
       "Zee Bangla HD",
@@ -2270,7 +2270,6 @@
       "Channel S",
       "Deshe Bideshe TV",
       "Islamic TV",
-      "Iqra Bangla",
       "Mohona TV",
       "NRB TV",
       "Star Jalsha",
@@ -2300,6 +2299,7 @@
     "custom_logo_channels": [
       "NAN TV",
       "Enter TV",
+      "Iqra Bangla",
       "Thikana TV",
       "Bangla Plus",
       "Sports First TV"
@@ -2309,7 +2309,7 @@
     "note": "Official artwork is used when a valid source exists; otherwise a distinct custom channel identity mark is generated."
   },
   "bd_geo_trials": {
-    "updated_utc": "2026-12-15T14:12:04.151020+00:00",
+    "updated_utc": "2026-12-16T08:44:00.928440+00:00",
     "channel_count": 26,
     "entries": 475,
     "by_name": {
