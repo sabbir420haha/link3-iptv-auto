@@ -50,21 +50,6 @@ request_headers = _candidate_request_headers
 
 OUT = Path(__file__).with_name("three_missing_probe.json")
 CANDIDATES = [
-    # 2026-12-16: newly surfaced independent public Jio catalogue endpoints.
-    # The source M3U explicitly labels Disney Channel HD (not Disney Junior),
-    # Sonic Hindi (Jio 815, Hindi), and Sonic Bangla (Jio 1345, Bengali).
-    # Read-only runner audit only; Disney must prove >=720p + Hindi; Sonic feeds
-    # must yield matching media/audio. No Link3 playback or rights inference.
-    {"channel":"Disney HD Hindi","url":"http://iptvcasomsapi.jprdigital.in/x-media/C0451/master.m3u8",
-     "evidence":"Public GitHub gist ibrahimpasha/india_all.m3u labels exact endpoint Disney Channel HD; distinct from Disney Junior; India identity, Hindi audio and >=720p must be independently verified",
-     "expected_audio":"hi","min_height":720},
-    {"channel":"Sonic Hindi","url":"https://sports247.eu.org/api/app/live.php?id=815&e=.m3u8",
-     "evidence":"Public GitHub Jio playlist bipuldey19/jio.m3u labels Jio ID 815 Sonic Hindi and tvg-language Hindi; runner must verify usable media and actual Hindi audio",
-     "expected_audio":"hi"},
-    {"channel":"Sonic Bangla","url":"https://sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
-     "evidence":"Public GitHub Jio playlist Saniavijay/ec5ada120e37deaa85fefda040b4ab46 labels Jio ID 1345 Sonic Bangla and tvg-language Bengali; runner must verify usable media and Bengali audio",
-     "expected_audio":"bn"},
-
     # 2026-12-14 fresh public India M3U lead; read-only audit only.
     {"channel":"Sonic Hindi","url":"http://103.72.101.252:8080/live/815.m3u8",
      "evidence":"Freshly indexed public India playlist ttmttm/iptv_2026/streams/in.m3u labels channel 815 as Sonic (576p); JioTV channel ID 815 is independently listed as Sonic Hindi; exact Hindi audio and media still require checks",
