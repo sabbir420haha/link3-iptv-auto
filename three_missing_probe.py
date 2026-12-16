@@ -68,6 +68,12 @@ CANDIDATES = [
      "evidence":"91 Live overseas kids catalogue, refreshed 2026-11-17, lists exact endpoint as Disney Channel India; resolution, Hindi audio and stream identity still unverified",
      "expected_audio":"hi","min_height":720},
 
+    # 2026-12-17 public GitHub playlist discovery; read-only audit only.
+    # Source explicitly labels the Jio channel key as Sonic Bangla; current media
+    # and Bengali audio remain unverified and must pass the runner checks.
+    {"channel":"Sonic Bangla","url":"https://jio.instream.ml/jio.php?c=Sonic_Bangla&q=600&e=.m3u8",
+     "evidence":"Public GitHub playlist bhatiavinod88/jio-tv-and-sony-tv explicitly labels Sonic Bangla and this Jio channel key; current media and Bengali audio unverified",
+     "expected_audio":"bn"},
     # Fresh public playlist discoveries from 2026-12-09; audit-only.
     # JEO public M3U explicitly labels the Jio 815 feed Sonic Hindi.
     {"channel":"Sonic Hindi","url":"http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
