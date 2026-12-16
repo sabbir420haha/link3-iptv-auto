@@ -1,6 +1,6 @@
 {
   "skipped_duplicate_or_user_failed": 39,
-  "checked_utc": "2026-12-13T23:29:16.520158+00:00",
+  "checked_utc": "2026-12-16T17:30:58.826473+00:00",
   "scope": "GitHub Actions network, NOT Link3. Source identity and audio-language evidence are not viewer confirmation.",
   "candidate_count": 223,
   "verified_media_candidates": 3,
@@ -95,7 +95,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -336,10 +336,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -459,10 +456,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "ccntv.anytv.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -564,7 +558,7 @@
       "evidence": "2026-11-01 github.com/eishakilei-bd08/eitv dormns20.m3u labels Disney HD Tata Play 4; verify India identity, Hindi audio, >=720p HLS and segment",
       "expected_audio": "hi",
       "min_height": 720,
-      "manifest_ok": true,
+      "manifest_ok": false,
       "media_segment_verified": false,
       "advertised_max_height": 0,
       "verified_video_height": 0,
@@ -583,23 +577,10 @@
       "speech_language_verified": false,
       "language_evidence_conflict": false,
       "publish_eligible": false,
-      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
-      "manifest_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_hosts": [
-        "vt-ip.vodep39240327.workers.dev"
-      ],
-      "media_segment_host_ips": {
-        "vt-ip.vodep39240327.workers.dev": [
-          "104.21.32.5",
-          "172.67.181.230",
-          "2606:4700:3037::6815:2005",
-          "2606:4700:3037::ac43:b5e6"
-        ]
-      },
-      "identity_evidence_sources": [],
+      "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
+      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
       "metadata_language_mismatch": false,
+      "identity_evidence_sources": [],
       "network_verified_non_bdix": false
     },
     {
@@ -1312,8 +1293,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.131",
-          "64.29.17.131"
+          "216.198.79.67",
+          "64.29.17.67"
         ]
       },
       "identity_evidence_sources": [],
@@ -1354,8 +1335,8 @@
       ],
       "media_segment_host_ips": {
         "filoox.vercel.app": [
-          "216.198.79.131",
-          "64.29.17.131"
+          "216.198.79.67",
+          "64.29.17.67"
         ]
       },
       "identity_evidence_sources": [],
@@ -1780,10 +1761,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "redmi.allinonereborn.xyz"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2077,7 +2055,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: HTTP Error 403: Forbidden",
+      "error": "ValueError: No readable HLS data: HTTP Error 508: Loop Detected",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2776,10 +2754,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "mini1.allinonereborn.xyz"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2904,10 +2879,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -2937,10 +2909,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3070,10 +3039,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3134,7 +3100,10 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "error": "ValueError: No readable HLS data: Remote end closed connection without response",
+      "manifest_hosts": [
+        "stream-7b694ce7e.nmbs.top"
+      ],
+      "error": "No HLS manifest",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [],
       "network_verified_non_bdix": false
@@ -3815,10 +3784,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix: public Jio ID 1345 relay",
@@ -4810,10 +4776,7 @@
       "language_evidence_conflict": false,
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
-      "manifest_hosts": [
-        "mini1.allinonereborn.xyz"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/sohelkhan812421/boss/SOHELKHAN2025IPTV.m3u: exact URL labelled Sonic Bangla ID 1345",
@@ -5984,7 +5947,7 @@
         "github.com/m3u-iptv/live/index.m3u: exact endpoint, DISNEY CHANNEL HD, India channel ID and separate Disney JR entry",
         "github.com/Valon888/radio-app/data/countries/in.json: independent DisneyChannel.in@HD India channel metadata and official Disney Channel logo (its listed stream URL is a different source)"
       ],
-      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmptfqvbepk.wav'",
+      "speech_error": "InvalidDataError: [Errno 1094995529] Invalid data found when processing input: '/tmp/tmpje1oksgf.wav'",
       "metadata_language_mismatch": false,
       "network_verified_non_bdix": false
     },
@@ -6107,10 +6070,7 @@
       "resolved_ips": [
         "103.224.182.216"
       ],
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix/playlist.html: public Jio ID 815 Sonic Hindi relay",
@@ -6151,10 +6111,7 @@
       "resolved_ips": [
         "103.224.182.216"
       ],
-      "manifest_hosts": [
-        "madplay.live"
-      ],
-      "error": "No HLS manifest",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/Mrlivetv/Fredlix/playlist.html: public Jio ID 1345 Sonic Bangla relay",
@@ -6811,7 +6768,7 @@
       "resolved_ips": [
         "103.27.48.83"
       ],
-      "error": "ValueError: No readable HLS data: HTTP Error 500: Internal Server Error",
+      "error": "ValueError: No readable HLS data: <urlopen error timed out>",
       "metadata_language_mismatch": false,
       "identity_evidence_sources": [
         "github.com/moajzim47/moajzimofficials/It's-Unique-Hexa-MoAj-STREAMZ-PLAY.M3U: exact URL listed under 112.SONIC",
@@ -6965,8 +6922,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback. Disney HD >=720p requirement not verified. No valid MPEG-TS/fMP4 fragment fetched.",
       "resolved_ips": [
-        "216.198.79.131",
-        "64.29.17.131"
+        "216.198.79.195",
+        "64.29.17.195"
       ],
       "manifest_hosts": [
         "hls-coolxtream.vercel.app"
@@ -7237,8 +7194,8 @@
       "publish_eligible": false,
       "note": "GitHub runner-only test. Playlist is unchanged; this does not establish Link3 playback.",
       "resolved_ips": [
-        "216.198.79.195",
-        "64.29.17.195"
+        "216.198.79.67",
+        "64.29.17.67"
       ],
       "error": "ValueError: No readable HLS data: HTTP Error 451: Unavailable For Legal Reasons",
       "metadata_language_mismatch": false,
