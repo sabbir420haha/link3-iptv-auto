@@ -68,6 +68,8 @@ https://drk6xq0vhn.gpcdn.net/live/bijoy_tv_abr/index.m3u8
 https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8
 #EXTINF:-1 tvg-name="News 21 Bangla TV" tvg-logo="https://raw.githubusercontent.com/sabbir420haha/link3-iptv-auto/main/logos/news-21-bangla-tv.png?v=complete-channel-logos-20261125" group-title="01 | BD News",News 21 Bangla TV
 http://103.190.133.68:1935/news21live/live/playlist.m3u8
+#EXTINF:-1 tvg-name="BTV" tvg-logo="https://raw.githubusercontent.com/sabbir420haha/link3-iptv-auto/main/logos/btv.png?v=complete-channel-logos-20261125" group-title="02 | BD General & Entertainment",BTV
+http://85.11.189.178:8080/bTV/index.m3u8
 #EXTINF:-1 tvg-name="BTV Chattogram" tvg-logo="https://raw.githubusercontent.com/sabbir420haha/link3-iptv-auto/main/logos/btv-chattogram.png?v=complete-channel-logos-20261125" group-title="02 | BD General & Entertainment",BTV Chattogram
 https://tvsen6.aynaott.com/TjGR1GcxKetHNVcMVxbq/index.m3u8
 #EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://raw.githubusercontent.com/sabbir420haha/link3-iptv-auto/main/logos/boishakhi-tv.png?v=complete-channel-logos-20261125" group-title="02 | BD General & Entertainment",Boishakhi TV
