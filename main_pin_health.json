@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-17T06:09:56.141286+00:00",
+  "checked_utc": "2026-12-17T10:28:52.764045+00:00",
   "scope": "GitHub runner only; not Link3 Broadband or IPTV Pro",
   "main_playlist_changed": false,
   "channels_expected": [
@@ -132,7 +132,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 5.1,
+      "elapsed_seconds": 5.6,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     },
     {
@@ -164,7 +164,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 5.0,
+      "elapsed_seconds": 5.4,
       "source_note": "Current Main URL, read-only check from GitHub runner; not Link3"
     }
   ],
@@ -221,7 +221,7 @@
       "name": "Independent TV",
       "status": "UNREACHABLE_FROM_GITHUB",
       "error": "ValueError:No readable HLS data: HTTP Error 404: Not Found",
-      "elapsed_seconds": 2.0
+      "elapsed_seconds": 2.1
     }
   ],
   "interpretation": "A GitHub failure identifies an origin/DNS/HTTP issue visible from GitHub. A GitHub pass does not prove Link3 access or IPTV Pro playback. No playlist URL is changed."
