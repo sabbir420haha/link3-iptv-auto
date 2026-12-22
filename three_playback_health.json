@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-22T00:52:37.918983+00:00",
+  "checked_utc": "2026-12-22T14:25:54.157846+00:00",
   "scope": "GitHub network ONLY; not Link3/mobile/TV",
   "relay_active": false,
   "changed_playlist": false,
@@ -18,47 +18,47 @@
       "media_host": null,
       "samples": [
         {
-          "at_seconds": 1.4,
+          "at_seconds": 1.8,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 9.4,
+          "at_seconds": 9.8,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 17.4,
+          "at_seconds": 17.7,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 25.5,
+          "at_seconds": 25.8,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 33.4,
+          "at_seconds": 33.8,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 41.5,
+          "at_seconds": 41.7,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 49.4,
+          "at_seconds": 51.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 57.4,
+          "at_seconds": 57.7,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 65.4,
+          "at_seconds": 65.8,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         }
@@ -80,47 +80,47 @@
         {
           "at_seconds": 1.3,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 9.7,
+          "at_seconds": 9.2,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 17.1,
+          "at_seconds": 17.2,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 25.6,
+          "at_seconds": 25.3,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 33.6,
+          "at_seconds": 33.5,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 41.7,
+          "at_seconds": 41.4,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
-          "at_seconds": 49.9,
+          "at_seconds": 49.2,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
           "at_seconds": 57.3,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         },
         {
           "at_seconds": 65.1,
           "ok": false,
-          "error": "ValueError: HLS manifest unavailable to GitHub"
+          "error": "ValueError: No readable HLS data: HTTP Error 526: <none>"
         }
       ],
       "note": "GitHub vantage point only; no guarantee of IPTV Pro or Link3 playback"
@@ -139,72 +139,72 @@
       "samples": [
         {
           "at_seconds": 0.1,
-          "seq": 360832,
-          "latest_segment_fingerprint": "cc10c0027c96c5bd",
+          "seq": 6020,
+          "latest_segment_fingerprint": "90d82dfc2e3ee13f",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 8.1,
-          "seq": 360834,
-          "latest_segment_fingerprint": "e12fedc8c0c3ef5a",
+          "seq": 6021,
+          "latest_segment_fingerprint": "6047a8ece6097022",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 16.1,
-          "seq": 360836,
-          "latest_segment_fingerprint": "c1b0f5ba4f1c1dbf",
+          "seq": 6024,
+          "latest_segment_fingerprint": "13aae5213fa08e3b",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 24.1,
-          "seq": 360838,
-          "latest_segment_fingerprint": "5f8a1004e1218c1e",
+          "seq": 6026,
+          "latest_segment_fingerprint": "3777989178b1e3ca",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 32.1,
-          "seq": 360840,
-          "latest_segment_fingerprint": "c4513bafcf109a38",
+          "seq": 6027,
+          "latest_segment_fingerprint": "631298ca6f3a3431",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 40.1,
-          "seq": 360842,
-          "latest_segment_fingerprint": "006920ea543071f0",
+          "seq": 6030,
+          "latest_segment_fingerprint": "b10948ef7a57548e",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 48.1,
-          "seq": 360844,
-          "latest_segment_fingerprint": "a3b18403d5967b87",
+          "seq": 6032,
+          "latest_segment_fingerprint": "21ecfecf7632a930",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 56.1,
-          "seq": 360846,
-          "latest_segment_fingerprint": "1e9e571fe91a8bdc",
+          "seq": 6033,
+          "latest_segment_fingerprint": "2bcef2329caddac2",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
           "at_seconds": 64.1,
-          "seq": 360848,
-          "latest_segment_fingerprint": "f2fc40bbcfc1d17b",
+          "seq": 6036,
+          "latest_segment_fingerprint": "52a3db5666be2425",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
