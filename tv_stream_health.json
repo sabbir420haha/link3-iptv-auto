@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-22T23:20:38.228449+00:00",
+  "checked_utc": "2026-12-23T06:18:18.484544+00:00",
   "checked": 15,
   "manifest_reachable": 3,
   "two_segment_checks_passed": 3,
@@ -14,8 +14,8 @@
     {
       "name": "Zee Bangla",
       "status": "advanced",
-      "first_sequence": 14052,
-      "second_sequence": 14057,
+      "first_sequence": 20318,
+      "second_sequence": 20322,
       "elapsed_seconds": 18.0,
       "note": "Source manifest progress only; not a test of IPTV Pro decoder"
     },
@@ -29,13 +29,13 @@
       "name": "Discovery Bangla",
       "status": "unreachable_from_github",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
-      "elapsed_seconds": 0.4
+      "elapsed_seconds": 0.1
     },
     {
       "name": "Hungama",
       "status": "unreachable_from_github",
       "error": "ValueError: No readable HLS data: HTTP Error 526: <none>",
-      "elapsed_seconds": 2.1
+      "elapsed_seconds": 0.7
     },
     {
       "name": "Jamuna TV",
@@ -53,7 +53,7 @@
       "name": "Sony Yay",
       "status": "unreachable_from_github",
       "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found",
-      "elapsed_seconds": 1.7
+      "elapsed_seconds": 1.6
     }
   ],
   "live_progress_advanced": 1,
@@ -75,7 +75,7 @@
       "manifest_ok": true,
       "segment_check_1": true,
       "segment_check_2": true,
-      "elapsed_seconds": 2.3,
+      "elapsed_seconds": 2.2,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -85,7 +85,7 @@
       "manifest_ok": true,
       "segment_check_1": true,
       "segment_check_2": true,
-      "elapsed_seconds": 4.4,
+      "elapsed_seconds": 4.8,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -95,7 +95,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 3.6,
+      "elapsed_seconds": 3.7,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -135,7 +135,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.2,
+      "elapsed_seconds": 2.1,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -145,7 +145,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.6,
+      "elapsed_seconds": 2.4,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -195,7 +195,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 3.7,
+      "elapsed_seconds": 3.6,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
