@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-27T16:59:22.566426+00:00",
+  "checked_utc": "2026-12-27T22:24:08.186500+00:00",
   "scope": "GitHub runner only; not Link3 or IPTV Pro",
   "targets": [
     "ATN Bangla",
@@ -810,29 +810,29 @@
     "ATN Bangla": {
       "candidates": 32,
       "checked": 32,
-      "runner_live_hls_pass": 2,
-      "added_to_test": 2,
+      "runner_live_hls_pass": 1,
+      "added_to_test": 1,
       "note": "Public candidate probe only; Link3 playback still needs user confirmation."
     },
     "Cartoon Network": {
       "candidates": 32,
       "checked": 32,
-      "runner_live_hls_pass": 4,
-      "added_to_test": 4,
+      "runner_live_hls_pass": 2,
+      "added_to_test": 2,
       "note": "Read-only public URL probe; a licensed provider may be required. No authenticated/DRM feed is accessed; Link3 playback is not confirmed."
     },
     "Channel 24": {
-      "candidates": 28,
-      "checked": 28,
-      "runner_live_hls_pass": 3,
-      "added_to_test": 3,
+      "candidates": 27,
+      "checked": 27,
+      "runner_live_hls_pass": 2,
+      "added_to_test": 2,
       "note": "Public candidate probe only; Link3 playback still needs user confirmation."
     },
     "Duronto TV": {
-      "candidates": 24,
-      "checked": 24,
-      "runner_live_hls_pass": 1,
-      "added_to_test": 1,
+      "candidates": 23,
+      "checked": 23,
+      "runner_live_hls_pass": 0,
+      "added_to_test": 0,
       "note": "Public candidate probe only; Link3 playback still needs user confirmation."
     },
     "Hungama Backup": {
@@ -843,10 +843,10 @@
       "note": "Read-only public URL probe; a licensed provider may be required. No authenticated/DRM feed is accessed; Link3 playback is not confirmed."
     },
     "Sony MAX HD": {
-      "candidates": 29,
-      "checked": 29,
-      "runner_live_hls_pass": 3,
-      "added_to_test": 3,
+      "candidates": 26,
+      "checked": 26,
+      "runner_live_hls_pass": 0,
+      "added_to_test": 0,
       "note": "Read-only public URL probe; a licensed provider may be required. No authenticated/DRM feed is accessed; Link3 playback is not confirmed."
     },
     "Nat Geo HD Bangla": {
@@ -871,17 +871,17 @@
       "note": "Public candidate probe only; Link3 playback still needs user confirmation."
     },
     "Sony Aath": {
-      "candidates": 20,
-      "checked": 20,
-      "runner_live_hls_pass": 3,
-      "added_to_test": 3,
+      "candidates": 17,
+      "checked": 17,
+      "runner_live_hls_pass": 0,
+      "added_to_test": 0,
       "note": "Read-only public URL probe; a licensed provider may be required. No authenticated/DRM feed is accessed; Link3 playback is not confirmed."
     },
     "Sony Ten 1 HD": {
-      "candidates": 18,
-      "checked": 18,
-      "runner_live_hls_pass": 1,
-      "added_to_test": 1,
+      "candidates": 17,
+      "checked": 17,
+      "runner_live_hls_pass": 0,
+      "added_to_test": 0,
       "note": "Read-only public URL probe; a licensed provider may be required. No authenticated/DRM feed is accessed; Link3 playback is not confirmed."
     },
     "Sony Ten 3 HD": {
@@ -900,29 +900,9 @@
     }
   },
   "source_fetches": {
-    "iptv-sports": {
-      "ok": true,
-      "entries": 540,
-      "error": null
-    },
-    "iptv-hin": {
-      "ok": true,
-      "entries": 345,
-      "error": null
-    },
     "iptv-bd": {
       "ok": true,
       "entries": 38,
-      "error": null
-    },
-    "iptv-in": {
-      "ok": true,
-      "entries": 832,
-      "error": null
-    },
-    "iptv-documentary": {
-      "ok": true,
-      "entries": 239,
       "error": null
     },
     "iptv-ben": {
@@ -930,9 +910,24 @@
       "entries": 94,
       "error": null
     },
-    "iptv-entertainment": {
+    "iptv-sports": {
       "ok": true,
-      "entries": 937,
+      "entries": 540,
+      "error": null
+    },
+    "iptv-kids": {
+      "ok": true,
+      "entries": 457,
+      "error": null
+    },
+    "iptv-in": {
+      "ok": true,
+      "entries": 832,
+      "error": null
+    },
+    "iptv-hin": {
+      "ok": true,
+      "entries": 345,
       "error": null
     },
     "fresh-Bangladesh-genre": {
@@ -940,19 +935,29 @@
       "entries": 0,
       "error": "HTTP Error 404: Not Found"
     },
-    "iptv-kids": {
-      "ok": true,
-      "entries": 457,
-      "error": null
-    },
     "SM-IPTV": {
       "ok": true,
-      "entries": 1416,
+      "entries": 1439,
+      "error": null
+    },
+    "iptv-documentary": {
+      "ok": true,
+      "entries": 239,
+      "error": null
+    },
+    "Zaman-Active": {
+      "ok": true,
+      "entries": 11331,
       "error": null
     },
     "indian-kids-special": {
       "ok": true,
       "entries": 37,
+      "error": null
+    },
+    "iptv-org-india-raw": {
+      "ok": true,
+      "entries": 1832,
       "error": null
     },
     "public-SonyLIV-candidates": {
@@ -965,34 +970,9 @@
       "entries": 267,
       "error": null
     },
-    "Zaman-Active": {
-      "ok": true,
-      "entries": 11732,
-      "error": null
-    },
-    "iptv-org-india-raw": {
-      "ok": true,
-      "entries": 1832,
-      "error": null
-    },
-    "public-Indian-family-candidates": {
-      "ok": true,
-      "entries": 64,
-      "error": null
-    },
-    "fresh-India-weekly-verified": {
-      "ok": true,
-      "entries": 891,
-      "error": null
-    },
     "fresh-India-public-geo": {
       "ok": true,
       "entries": 180,
-      "error": null
-    },
-    "recent-BD-India": {
-      "ok": true,
-      "entries": 86,
       "error": null
     },
     "Bengali-public-collection": {
@@ -1000,14 +980,24 @@
       "entries": 104,
       "error": null
     },
+    "fresh-India-weekly-verified": {
+      "ok": true,
+      "entries": 891,
+      "error": null
+    },
+    "public-Indian-family-candidates": {
+      "ok": true,
+      "entries": 64,
+      "error": null
+    },
+    "iptv-entertainment": {
+      "ok": true,
+      "entries": 937,
+      "error": null
+    },
     "updated-Hindi-top": {
       "ok": true,
       "entries": 162,
-      "error": null
-    },
-    "regional-sports-2026": {
-      "ok": true,
-      "entries": 74,
       "error": null
     },
     "public-cartoon-2026": {
@@ -1015,9 +1005,19 @@
       "entries": 134,
       "error": null
     },
+    "recent-BD-India": {
+      "ok": true,
+      "entries": 86,
+      "error": null
+    },
     "2026-India-experimental": {
       "ok": true,
       "entries": 736,
+      "error": null
+    },
+    "regional-sports-2026": {
+      "ok": true,
+      "entries": 74,
       "error": null
     }
   },
@@ -1044,8 +1044,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://d1e7rcqq4o2ma.cloudfront.net/bpk-tv/1722/output/index.m3u8",
-        "source": "https://github.com/mrkaday/kaday/blob/9fe48fc0b83e4e1a1eedd8bf5cdbacb0ae2ff08a/tata.m3u8",
+        "url": "https://tempsignature.jagobd.com:444/cZVydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZT00U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnbd-8-org.stream/chunks.m3u8",
+        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/Jagobd",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1054,8 +1054,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://tempsignature.jagobd.com:444/cZVydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZT00U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnbd-8-org.stream/chunks.m3u8",
-        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/Jagobd",
+        "url": "https://d1e7rcqq4o2ma.cloudfront.net/bpk-tv/1722/output/index.m3u8",
+        "source": "https://github.com/mrkaday/kaday/blob/9fe48fc0b83e4e1a1eedd8bf5cdbacb0ae2ff08a/tata.m3u8",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1084,6 +1084,16 @@
         "status": "manifest_failed"
       },
       {
+        "url": "https://app.ncare.live/live-orgin/atnbd-8-org.stream/playlist.m3u8",
+        "source": "https://github.com/Miraz6755/My-tv/blob/51859defc59083c5e27c143f9c0925508d685bd1/mytv.m3u8",
+        "title": "ATN Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
         "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=atn_bangla",
         "source": "public-Indian-family-candidates",
         "title": "ATN Bangla",
@@ -1104,28 +1114,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://bd.jagobd.com:444/c2VydmVyX4RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnbd-8-org.stream/live-orgin/atnbd-8-org.stream/chunks.m3u8",
-        "source": "https://github.com/zawad1804/iptvpublic/blob/48d25372779783f97230adb5cd2fb08eeb428235/a.m3u8",
-        "title": "ATN Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://app.ncare.live/live-orgin/atnbd-8-org.stream/playlist.m3u8",
-        "source": "https://github.com/Miraz6755/My-tv/blob/51859defc59083c5e27c143f9c0925508d685bd1/mytv.m3u8",
-        "title": "ATN Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "http://iptvbd.jagobd.com:1931/live-orgin/atnbd-8-org.stream/chunks.m3u8",
-        "source": "https://github.com/monetareq/iptv1/blob/33323bfb3eda093c7bd7c64221de1435f7c954df/iptv2",
+        "url": "https://livess.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
+        "source": "https://github.com/freedish2024/personal-project.sr/blob/329ea35074a5377c36e27fd3e4d4fd198fd38e7e/Abc bangla",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1144,8 +1134,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://livess.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-        "source": "https://github.com/freedish2024/personal-project.sr/blob/329ea35074a5377c36e27fd3e4d4fd198fd38e7e/Abc bangla",
+        "url": "http://iptvbd.jagobd.com:1931/live-orgin/atnbd-8-org.stream/chunks.m3u8",
+        "source": "https://github.com/monetareq/iptv1/blob/33323bfb3eda093c7bd7c64221de1435f7c954df/iptv2",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1164,7 +1154,17 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8",
+        "url": "https://bd.jagobd.com:444/c2VydmVyX4RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnbd-8-org.stream/live-orgin/atnbd-8-org.stream/chunks.m3u8",
+        "source": "https://github.com/zawad1804/iptvpublic/blob/48d25372779783f97230adb5cd2fb08eeb428235/a.m3u8",
+        "title": "ATN Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://38.96.178.201/live/ATNBangla/index.m3u8",
         "source": "https://github.com/mrkaday/kaday/blob/9fe48fc0b83e4e1a1eedd8bf5cdbacb0ae2ff08a/tata.m3u8",
         "title": "ATN Bangla",
         "manifest_ok": false,
@@ -1184,8 +1184,18 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://38.96.178.201/live/ATNBangla/index.m3u8",
-        "source": "https://github.com/mrkaday/kaday/blob/9fe48fc0b83e4e1a1eedd8bf5cdbacb0ae2ff08a/tata.m3u8",
+        "url": "http://appcdn.jagobd.com:1934/c5V6ydmVyX3RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/atnbanglauk-off.stream/live-orgin/atnbanglauk-off.stream/chunks.m3u8",
+        "source": "Zaman-Active",
+        "title": "ATN Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://103.205.133.21/hls/atnbangla.m3u8",
+        "source": "https://github.com/imranemon1/emon/blob/71dbcda09ccbc09efd474ae3cbe2272b2390a17f/3rd.m3u8",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1214,16 +1224,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://103.205.133.21/hls/atnbangla.m3u8",
-        "source": "https://github.com/imranemon1/emon/blob/71dbcda09ccbc09efd474ae3cbe2272b2390a17f/3rd.m3u8",
-        "title": "ATN Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
         "source": "iptv-bd",
         "title": "ATN Bangla (720p)",
@@ -1244,26 +1244,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8",
-        "source": "https://github.com/sacuar/MyIPTV/blob/ab22139e04cc3b9cc46fbb6099a683b78a9a5185/play.m3u",
-        "title": "ATN Bangla",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 576,
-        "status": "runner_live_hls_pass"
-      },
-      {
-        "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8",
-        "source": "https://github.com/sacuar/MyIPTV/blob/ab22139e04cc3b9cc46fbb6099a683b78a9a5185/play.m3u",
-        "title": "ATN Bangla",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 576,
-        "status": "runner_live_hls_pass"
-      },
-      {
         "url": "https://livess.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/chunks.m3u8",
         "source": "https://github.com/Sumon2021/Sumon-IPTV/blob/1f277e9673396dc5b32db3966395515147d8f19d/Carnival Internet",
         "title": "ATN Bangla",
@@ -1274,8 +1254,28 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://itpolly.iptv.digijadoo.net/live/atn_bangla/chunks.m3u8",
-        "source": "https://github.com/rana00iptv/rana_iptv/blob/dad7061fc45ab80bcd0cdd74a5bcf44e1f984f9d/Bangladeshi",
+        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbd-8-org.stream/playlist.m3u8",
+        "source": "https://github.com/mrkaday/kaday/blob/9fe48fc0b83e4e1a1eedd8bf5cdbacb0ae2ff08a/tata.m3u8",
+        "title": "ATN Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/atnbd-8-org.stream/tracks-v1a1/mono.m3u8",
+        "source": "SM-IPTV",
+        "title": "ATN Bangla_4",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://103.81.104.118/hls/stream17.m3u8",
+        "source": "https://github.com/arunprajapati249/iptv/blob/429d32f852132a6d4b90fef18f56ec5ae2efba2c/in.m3u8",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1294,8 +1294,18 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://103.81.104.118/hls/stream17.m3u8",
-        "source": "https://github.com/arunprajapati249/iptv/blob/429d32f852132a6d4b90fef18f56ec5ae2efba2c/in.m3u8",
+        "url": "http://tv.dugdugilive.com:8080/0ne$ky23/AtnBangla/tracks-v1a1/mono.m3u8",
+        "source": "https://github.com/rabbyos/rabbyos/blob/81bc074736dc1a568d3abb276b7ddab5e09f4b13/Bdix",
+        "title": "ATN Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://itpolly.iptv.digijadoo.net/live/atn_bangla/chunks.m3u8",
+        "source": "https://github.com/rana00iptv/rana_iptv/blob/dad7061fc45ab80bcd0cdd74a5bcf44e1f984f9d/Bangladeshi",
         "title": "ATN Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1314,26 +1324,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://tv.dugdugilive.com:8080/0ne$ky23/AtnBangla/tracks-v1a1/mono.m3u8",
-        "source": "https://github.com/rabbyos/rabbyos/blob/81bc074736dc1a568d3abb276b7ddab5e09f4b13/Bdix",
-        "title": "ATN Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "http://12.1.1.1:8082/ATN-Bangla/index.m3u8",
-        "source": "public-SonyLIV-candidates",
-        "title": "ATN Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://bdsatv24.000webhostapp.com/bdaynaa.php?ic=9&e=.m3u8",
         "source": "https://github.com/PrattoySaha/IPTV/blob/670ffe6818857befadbec939e1b65219de2322aa/OrangeTv",
         "title": "ATN Bangla",
@@ -1342,9 +1332,29 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
+      },
+      {
+        "url": "https://tvsen5.aynaott.com/xftyxmxymnmAF/index.m3u8",
+        "source": "SM-IPTV",
+        "title": "ATN Bangla",
+        "manifest_ok": true,
+        "segment_ok": true,
+        "live_progress": true,
+        "height": 720,
+        "status": "runner_live_hls_pass"
       }
     ],
     "Cartoon Network": [
+      {
+        "url": "https://amg01448-samsungin-cartoonnw-samsungin-1y8kz.amagi.tv/playlist/amg01448-samsungin-cartoonnw-samsungin/cb553d1e786c648b93d43d63d5ef41a4d3246ad3032e90703dff06c231901d468ca2f9d3f537b63619d714af3f5e2f0e0433db18dd6511b6802eea0e6d287f09cfcceb2ada861317b3c60e383ebb281700ab0941d8380220dcec5759d438b0340446b00a230f338fbe51aa7e55978808821d57b189e5a4fd04706ded294fdfd20ffda8bd0c118d2ff9932372a75e26c7199604e6368ff19702cf69b66cc1168caa08baf212e7868bfa2a50c24d1bb2ccf90b774fb3833797c9936876b879294d1f6fb8c9cbfc4a7292524159fafadfbe37b04a80d165c94c3eb5158014a53e8e79a500a3a11ff3e4fbfe4c452babcd5f590aa5e1a98ba87a62f337b5f39bbd091c93944c2a5fa8718f3a353705d56f1c4b0b9a90d86276/82/640x360_1284800/index.m3u8",
+        "source": "https://github.com/abmabd/freeiptv/blob/f31b53fe7737ecacc5f25621c71a028b8940f9a6/iptv",
+        "title": "Cartoon Network",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
       {
         "url": "https://shls-cartoon-net-prod-dub.shahid.net/out/v1/dc4aa87372374325a66be458f29eab0f/index.m3u8",
         "source": "https://github.com/shiheb/iptv-player/blob/87b8f4a47139f4d4e6c6b7fa04467e4c55658f41/bilty/iptv",
@@ -1356,8 +1366,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://amg01448-samsungin-cartoonnw-samsungin-1y8kz.amagi.tv/playlist/amg01448-samsungin-cartoonnw-samsungin/cb553d1e786c648b93d43d63d5ef41a4d3246ad3032e90703dff06c231901d468ca2f9d3f537b63619d714af3f5e2f0e0433db18dd6511b6802eea0e6d287f09cfcceb2ada861317b3c60e383ebb281700ab0941d8380220dcec5759d438b0340446b00a230f338fbe51aa7e55978808821d57b189e5a4fd04706ded294fdfd20ffda8bd0c118d2ff9932372a75e26c7199604e6368ff19702cf69b66cc1168caa08baf212e7868bfa2a50c24d1bb2ccf90b774fb3833797c9936876b879294d1f6fb8c9cbfc4a7292524159fafadfbe37b04a80d165c94c3eb5158014a53e8e79a500a3a11ff3e4fbfe4c452babcd5f590aa5e1a98ba87a62f337b5f39bbd091c93944c2a5fa8718f3a353705d56f1c4b0b9a90d86276/82/640x360_1284800/index.m3u8",
-        "source": "https://github.com/abmabd/freeiptv/blob/f31b53fe7737ecacc5f25621c71a028b8940f9a6/iptv",
+        "url": "https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8",
+        "source": "Zaman-Active",
         "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1386,9 +1396,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8",
-        "source": "Zaman-Active",
-        "title": "Cartoon Network",
+        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_cartoon_networkPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
+        "source": "Bengali-public-collection",
+        "title": "CN",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -1406,26 +1416,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_cartoon_networkPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
-        "source": "Bengali-public-collection",
-        "title": "CN",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
-        "source": "existing-automated-discovery",
-        "title": "Cartoon Network",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "http://70.39.83.58:8278/cartoonnetworkhindikdin/playlist.m3u8",
         "source": "https://github.com/Kaios3046831/jioiptv/blob/0f7e22e219fdf9f63d5f7797d7ac78b0735ba069/indian iptv 2021",
         "title": "Cartoon Network",
@@ -1436,8 +1426,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://indtv.online/jiotv/Cartoon_Network_Telugu.m3u8",
-        "source": "https://github.com/fahadskt/IPTV-Playlists/blob/99b880872ea2ead1ba01acaf0b5f6314a21c5b32/Old/Jio tv",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
+        "source": "existing-automated-discovery",
         "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1456,8 +1446,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://dpny3.1234.uno:6061/cartoonnetworkindia/index.m3u8",
-        "source": "https://github.com/pk3011/myinof/blob/aa3bb16bed35dadaa7ae2e16aabbf45dcf391ad9/Server1",
+        "url": "http://indtv.online/jiotv/Cartoon_Network_Telugu.m3u8",
+        "source": "https://github.com/fahadskt/IPTV-Playlists/blob/99b880872ea2ead1ba01acaf0b5f6314a21c5b32/Old/Jio tv",
         "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1466,8 +1456,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://tv4.chang55.com/live2/tv4ch20.stream/chunks.m3u8",
-        "source": "https://github.com/edowangge/cable-dth-iptv/blob/a82d9fc6c23ac7e42d6c589ed7998022578937fb/README.md",
+        "url": "http://dpny3.1234.uno:6061/cartoonnetworkindia/index.m3u8",
+        "source": "https://github.com/pk3011/myinof/blob/aa3bb16bed35dadaa7ae2e16aabbf45dcf391ad9/Server1",
         "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1516,9 +1506,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
-        "source": "iptv-kids",
-        "title": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+        "url": "https://tv4.chang55.com/live2/tv4ch20.stream/chunks.m3u8",
+        "source": "https://github.com/edowangge/cable-dth-iptv/blob/a82d9fc6c23ac7e42d6c589ed7998022578937fb/README.md",
+        "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -1536,9 +1526,19 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://117.102.16.2:34567/play/a09b/index.m3u8",
-        "source": "https://github.com/BrosatIPTV/Siaran/blob/eab1a7e53138ab41ab6510da28cbc5aab2b43545/India",
-        "title": "Cartoon Network",
+        "url": "http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8",
+        "source": "iptv-kids",
+        "title": "Cartoon Network MENA (720p)",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8",
+        "source": "iptv-kids",
+        "title": "Cartoon Network Western Europe Sweden (720p)",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -1549,11 +1549,21 @@
         "url": "http://antm.dynu.net:14285/rtp/232.84.1.16:8070",
         "source": "iptv-kids",
         "title": "Cartoon Network Asia Vietnam (720p)",
-        "manifest_ok": true,
-        "segment_ok": true,
+        "manifest_ok": false,
+        "segment_ok": false,
         "live_progress": false,
         "height": 0,
-        "status": "not_live_or_unreadable"
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://117.102.16.2:34567/play/a09b/index.m3u8",
+        "source": "https://github.com/BrosatIPTV/Siaran/blob/eab1a7e53138ab41ab6510da28cbc5aab2b43545/India",
+        "title": "Cartoon Network",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
       },
       {
         "url": "http://198.16.106.62:8278/streams/d/Cn/playlist.m3u8",
@@ -1576,26 +1586,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://45.167.1.138:8000/play/a00w",
-        "source": "iptv-kids",
-        "title": "Cartoon Network Latin America South Pacific (576p)",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": false,
-        "height": 0,
-        "status": "not_live_or_unreadable"
-      },
-      {
-        "url": "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8",
-        "source": "iptv-kids",
-        "title": "like Gecko) Chrome/144.0.0.0 Safari/537.36\" group-title=\"Animation;Kids\",Cartoon Network Asia HD (720p)",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
-      },
-      {
         "url": "http://119.152.240.15:8001/play/a0cr/index.m3u8",
         "source": "https://github.com/rabbyos/rabbyos/blob/81bc074736dc1a568d3abb276b7ddab5e09f4b13/Tplay",
         "title": "Cartoon Network",
@@ -1606,38 +1596,38 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://103.55.144.46:80/hls/cn.m3u8",
-        "source": "https://github.com/monetareq/iptv1/blob/33323bfb3eda093c7bd7c64221de1435f7c954df/iptv2",
-        "title": "Cartoon Network",
-        "manifest_ok": false,
-        "segment_ok": false,
+        "url": "http://45.167.1.138:8000/play/a00w",
+        "source": "iptv-kids",
+        "title": "Cartoon Network Latin America South Pacific (576p)",
+        "manifest_ok": true,
+        "segment_ok": true,
         "live_progress": false,
         "height": 0,
-        "status": "manifest_failed"
+        "status": "not_live_or_unreadable"
       },
       {
-        "url": "http://176.65.153.40:6002/play/a013/index.m3u8",
+        "url": "http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8",
         "source": "iptv-kids",
-        "title": "Cartoon Network (Turkiye)",
+        "title": "Cartoon Network (United Kingdom) (1080p)",
         "manifest_ok": true,
         "segment_ok": true,
         "live_progress": true,
-        "height": 0,
+        "height": 1080,
         "status": "runner_live_hls_pass"
       },
       {
-        "url": "http://158.172.217.18:8000/play/a03a/index.m3u8",
+        "url": "http://212.5.144.156:8080/cartoon/index.m3u8",
         "source": "iptv-kids",
-        "title": "Cartoon Network Latin America South Atlantic (1080p)",
+        "title": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
         "manifest_ok": true,
         "segment_ok": true,
         "live_progress": true,
-        "height": 0,
+        "height": 720,
         "status": "runner_live_hls_pass"
       },
       {
-        "url": "http://otv.ftpbd.net/streams/123/index.m3u8",
-        "source": "existing-automated-discovery",
+        "url": "http://103.55.144.46:80/hls/cn.m3u8",
+        "source": "https://github.com/monetareq/iptv1/blob/33323bfb3eda093c7bd7c64221de1435f7c954df/iptv2",
         "title": "Cartoon Network",
         "manifest_ok": false,
         "segment_ok": false,
@@ -1656,14 +1646,24 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8",
-        "source": "iptv-kids",
-        "title": "Cartoon Network (United States) (1080p)",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 1080,
-        "status": "runner_live_hls_pass"
+        "url": "http://otv.ftpbd.net/streams/123/index.m3u8",
+        "source": "existing-automated-discovery",
+        "title": "Cartoon Network",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://45.249.187.238:8081/hls/new14.m3u8",
+        "source": "Zaman-Active",
+        "title": "Cartoon Network HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
       }
     ],
     "Channel 24": [
@@ -1708,26 +1708,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://ch24cdn.ncare.live/channel24/ch24office/index.m3u8",
-        "source": "GitHub public listing 01 | Ncare Channel24 Office",
-        "title": "Channel 24",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://aynapubluc.vercel.app/api/stream/89247cb9-3c3e-465c-bbc7-d444b0d65424.m3u8",
-        "source": "GitHub public listing 05 | Ayna Vercel API",
-        "title": "Channel 24",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://cdn.appv.jagobd.com:444/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/channel24-sg-e8e.stream/playlist.m3u8",
         "source": "GitHub public listing 10 | JagoBD CDN AppV",
         "title": "Channel 24",
@@ -1758,26 +1738,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8",
-        "source": "Zaman-Active",
-        "title": "Channel 24 (1080p)",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8",
-        "source": "Zaman-Active",
-        "title": "Channels 24",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://app.jagobd.com.bd/live-orgin/channel24-sg-e8e.stream/playlist.m3u8",
         "source": "GitHub public listing 09 | JagoBD App Live",
         "title": "Channel 24",
@@ -1788,9 +1748,39 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8",
+        "url": "https://aynapubluc.vercel.app/api/stream/89247cb9-3c3e-465c-bbc7-d444b0d65424.m3u8",
+        "source": "GitHub public listing 05 | Ayna Vercel API",
+        "title": "Channel 24",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://bozztv.com/rongo/rongo-Channel24HD/index.m3u8",
         "source": "Zaman-Active",
-        "title": "Channel 24 HD",
+        "title": "Channel 24 (1080p)",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://ch24cdn.ncare.live/channel24/ch24office/index.m3u8",
+        "source": "GitHub public listing 01 | Ncare Channel24 Office",
+        "title": "Channel 24",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://live20.bozztv.com/dvrfl06/astv/astv-channel24africa/index.m3u8",
+        "source": "Zaman-Active",
+        "title": "Channels 24",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -1828,19 +1818,19 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
-        "source": "Zaman-Active",
-        "title": "Channel 24",
-        "manifest_ok": true,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "segment_failed"
-      },
-      {
         "url": "http://robi.iptv.digijadoo.net/live/channel_24/chunks.m3u8",
         "source": "GitHub public listing 15 | Digijadoo Robi",
         "title": "Channel 24",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1703/output/index.m3u8",
+        "source": "Zaman-Active",
+        "title": "Channel 24 HD",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -1858,23 +1848,23 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://livestream.telvue.com/santamariactv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+        "url": "https://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8",
         "source": "Zaman-Active",
-        "title": "SMCTV Channel 24 (720p)",
+        "title": "Channel 24",
         "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 1080,
-        "status": "runner_live_hls_pass"
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "segment_failed"
       },
       {
-        "url": "https://livestream.telvue.com/lompoccmttv2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8",
+        "url": "https://segment.yuppcdn.net/110322/channel24/playlist.m3u8",
         "source": "Zaman-Active",
-        "title": "TAP TV Channel 24 (720p)",
+        "title": "24 News",
         "manifest_ok": true,
         "segment_ok": true,
         "live_progress": true,
-        "height": 720,
+        "height": 396,
         "status": "runner_live_hls_pass"
       },
       {
@@ -1938,13 +1928,13 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8",
-        "source": "Zaman-Active",
+        "url": "https://tvsen6.aynaott.com/ebbynsyhdbxcfgxfgj/index.m3u8",
+        "source": "SM-IPTV",
         "title": "Channel 24",
         "manifest_ok": true,
         "segment_ok": true,
         "live_progress": true,
-        "height": 1080,
+        "height": 720,
         "status": "runner_live_hls_pass"
       }
     ],
@@ -1980,19 +1970,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_duronto_tvPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
-        "source": "Bengali-public-collection",
-        "title": "Duronto Tv",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
-        "source": "https://github.com/SojebSikder/iptv-web/blob/3f7d30f50b6a8f33fdb9cc56aadf9297dcdf76f1/data/tv.m3u8",
-        "title": "Duronto TV",
+        "url": "https://trs1.aynaott.com/duronto/index.m3u8",
+        "source": "fresh-India-public-geo",
+        "title": "Duronto TV (720p)",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2010,9 +1990,19 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://trs1.aynaott.com/duronto/index.m3u8",
-        "source": "fresh-India-public-geo",
-        "title": "Duronto TV (720p)",
+        "url": "http://ctgiptv.kitv.live:1935/live/ASNet/asnetwork/12.m3u8",
+        "source": "https://github.com/SojebSikder/iptv-web/blob/3f7d30f50b6a8f33fdb9cc56aadf9297dcdf76f1/data/tv.m3u8",
+        "title": "Duronto TV",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_duronto_tvPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
+        "source": "Bengali-public-collection",
+        "title": "Duronto Tv",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2128,16 +2118,6 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8",
-        "source": "SM-IPTV",
-        "title": "Duronto TV_597",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
       },
       {
         "url": "http://103.107.79.87:8080/CH8108HD01/video.m3u8",
@@ -2272,8 +2252,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://stream-e30453a4b.nmbs.top/m3u/Kids/1f3e9e6679.m3u8",
-        "source": "https://github.com/apurbo26/iptv/blob/43df8802e32eb9fa9818f5d3d72ab6d4a0b29937/jago tv.m3u",
+        "url": "http://xtv.ooo:8080/live/927382370/837382809/150480.m3u8",
+        "source": "https://github.com/labib5556/Labi-h/blob/ef58a735907c6ff70da4e32f68bb532be3b1dcac/watch tv.m3u",
         "title": "Hungama Backup",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2282,8 +2262,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://xtv.ooo:8080/live/927382370/837382809/150480.m3u8",
-        "source": "https://github.com/labib5556/Labi-h/blob/ef58a735907c6ff70da4e32f68bb532be3b1dcac/watch tv.m3u",
+        "url": "http://stream-e30453a4b.nmbs.top/m3u/Kids/1f3e9e6679.m3u8",
+        "source": "https://github.com/apurbo26/iptv/blob/43df8802e32eb9fa9818f5d3d72ab6d4a0b29937/jago tv.m3u",
         "title": "Hungama Backup",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2344,8 +2324,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://isp.top10bhaluka.com/tv/stream.m3u8?id=MASTI&e=.m3u8",
-        "source": "https://github.com/fahadskt/IPTV-Playlists/blob/99b880872ea2ead1ba01acaf0b5f6314a21c5b32/Bdix",
+        "url": "https://legendary-orbit-r44wx4gj9xq6fwxqx-8080.app.github.dev/stream/sony_max_hd/index.m3u8",
+        "source": "https://github.com/Prtstream820894/GitHub/blob/19d22a31f9e45da08ea5cb5afa5dcc318991dc89/UAE.txt",
         "title": "Sony MAX HD",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2354,8 +2334,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://legendary-orbit-r44wx4gj9xq6fwxqx-8080.app.github.dev/stream/sony_max_hd/index.m3u8",
-        "source": "https://github.com/Prtstream820894/GitHub/blob/19d22a31f9e45da08ea5cb5afa5dcc318991dc89/UAE.txt",
+        "url": "https://isp.top10bhaluka.com/tv/stream.m3u8?id=MASTI&e=.m3u8",
+        "source": "https://github.com/fahadskt/IPTV-Playlists/blob/99b880872ea2ead1ba01acaf0b5f6314a21c5b32/Bdix",
         "title": "Sony MAX HD",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2384,26 +2364,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://sm-monirul.top/Toffee/live.php?id=6a65854166f1&e=.m3u8",
-        "source": "https://github.com/badalbd53/Rocket-OTV/blob/62205d0667ab00183841aa4eb0708ce8a786b547/toffee",
-        "title": "Sony MAX HD",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8",
-        "source": "existing-automated-discovery",
-        "title": "Sony MAX HD",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://stream.ottplus.bd/live/max_hd_abr/index.m3u8",
         "source": "existing-automated-discovery",
         "title": "Sony MAX HD",
@@ -2424,9 +2384,19 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://stream.ottplus.bd/live/sony_max_sd_abr/live/sony_max_sd_720/chunks.m3u8",
-        "source": "existing-automated-discovery",
+        "url": "https://sm-monirul.top/Toffee/live.php?id=6a65854166f1&e=.m3u8",
+        "source": "https://github.com/badalbd53/Rocket-OTV/blob/62205d0667ab00183841aa4eb0708ce8a786b547/toffee",
         "title": "Sony MAX HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://stvlive.net:8080/sonymax/tracks-v1a1/mono.m3u8",
+        "source": "Zaman-Active",
+        "title": "SONY MAX HD",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2435,16 +2405,6 @@
       },
       {
         "url": "https://cdn.rangdhanu.live/SonyMaxHD/video.m3u8",
-        "source": "existing-automated-discovery",
-        "title": "Sony MAX HD",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://stream.ottplus.live/live/max_hd_abr/live/max_hd_720/chunks.m3u8",
         "source": "existing-automated-discovery",
         "title": "Sony MAX HD",
         "manifest_ok": false,
@@ -2474,9 +2434,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://master-proxy.wispy-boat-fc77.workers.dev/?url=http://stvlive.net:8080/sonymax/tracks-v1a1/mono.m3u8",
-        "source": "Zaman-Active",
-        "title": "SONY MAX HD",
+        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_max",
+        "source": "public-Indian-family-candidates",
+        "title": "Sony MAX",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2487,16 +2447,6 @@
         "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=set_max_hd",
         "source": "public-Indian-family-candidates",
         "title": "Sony MAX HD",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_max",
-        "source": "public-Indian-family-candidates",
-        "title": "Sony MAX",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2524,6 +2474,26 @@
         "status": "manifest_failed"
       },
       {
+        "url": "https://stream.ottplus.bd/live/sony_max_sd_abr/live/sony_max_sd_720/chunks.m3u8",
+        "source": "existing-automated-discovery",
+        "title": "Sony MAX HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8",
+        "source": "existing-automated-discovery",
+        "title": "Sony MAX HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
         "url": "http://208.86.19.13:81/706.stream/index.m3u8",
         "source": "https://github.com/msfata/MyTV/blob/3cf6e67ef87639a5902c099e06c3ad06132b442f/iptv",
         "title": "Sony MAX HD",
@@ -2536,6 +2506,16 @@
       {
         "url": "http://stream.amrbd.com:8082/Sony-Max/index.m3u8",
         "source": "https://github.com/rudrow/iptv/blob/194bfa7523b3f12fad6085a85f5255f5f789aa30/rudrow",
+        "title": "Sony MAX HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://stream.ottplus.live/live/max_hd_abr/live/max_hd_720/chunks.m3u8",
+        "source": "existing-automated-discovery",
         "title": "Sony MAX HD",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2592,40 +2572,20 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
-        "source": "iptv-hin",
-        "title": "Sony Max (720p)",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 0,
-        "status": "runner_live_hls_pass"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s.m3u8",
-        "source": "SM-IPTV",
-        "title": "Sony Max_498",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8",
-        "source": "SM-IPTV",
-        "title": "Sony Max_497",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
       }
     ],
     "Nat Geo HD Bangla": [],
     "Nick Bangla": [
+      {
+        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_nickelodeonPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
+        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/myiptv.m3u8",
+        "title": "Nick Bangla",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
       {
         "url": "https://tv.googledrivelinks.com/live.php?c=Nick_Bangla&q=1200&e=junk.m3u8",
         "source": "https://github.com/Nafis495/iptv/blob/3d79891811466dc729c208949e7a67161148324f/WOW",
@@ -2639,16 +2599,6 @@
       {
         "url": "https://snehapi.in1.bitmana.io/jioapi/snehjioxx.php?c=Nick_Bangla&q=800&e=junk.m3u8",
         "source": "https://github.com/arshdeep1112/Indian-IPTV/blob/b0735d0c108d4deba9e93dfe1a0293d29a1798dc/channels/iptv_kids.m3u8",
-        "title": "Nick Bangla",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_nickelodeonPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
-        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/myiptv.m3u8",
         "title": "Nick Bangla",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2779,28 +2729,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://s1.itcnbd.live/somoy/index.m3u8",
-        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/SyncQuery.m3u8",
-        "title": "Somoy TV",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://app.ncare.live/live-orgin/somoyt000011226615544544.stream/playlist.m3u8",
         "source": "https://github.com/Miraz6755/My-tv/blob/51859defc59083c5e27c143f9c0925508d685bd1/mytv.m3u8",
-        "title": "Somoy TV",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "https://s1.itcnbd.live/somoy/tracks-v1a1/mono.m3u8",
-        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/SyncQuery.m3u8",
         "title": "Somoy TV",
         "manifest_ok": false,
         "segment_ok": false,
@@ -2819,9 +2749,19 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/1702-audio_113322_eng=113200-video=1692000.m3u8",
-        "source": "Zaman-Active",
-        "title": "Somoy Tv",
+        "url": "https://s1.itcnbd.live/somoy/index.m3u8",
+        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/SyncQuery.m3u8",
+        "title": "Somoy TV",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://s1.itcnbd.live/somoy/tracks-v1a1/mono.m3u8",
+        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/SyncQuery.m3u8",
+        "title": "Somoy TV",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2859,9 +2799,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/1702-audio_113322_eng=113200-video=2202800.m3u8",
+        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/1702-audio_113322_eng=113200-video=1692000.m3u8",
         "source": "Zaman-Active",
-        "title": "Somoy TV",
+        "title": "Somoy Tv",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -2879,6 +2819,16 @@
         "status": "manifest_failed"
       },
       {
+        "url": "https://owrcovcrpy.gpcdn.net/bpk-tv/1702/output/1702-audio_113322_eng=113200-video=2202800.m3u8",
+        "source": "Zaman-Active",
+        "title": "Somoy TV",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
         "url": "https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/422.ts",
         "source": "SM-IPTV",
         "title": "Somoy TV_27",
@@ -2887,16 +2837,6 @@
         "live_progress": false,
         "height": 0,
         "status": "not_live_or_unreadable"
-      },
-      {
-        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8",
-        "source": "Zaman-Active",
-        "title": "Somoy TV",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
       },
       {
         "url": "http://103.175.242.10:8080/55-Andpicture/tracks-v1a1/mono.m3u8",
@@ -2951,6 +2891,26 @@
       {
         "url": "https://itpolly.iptv.digijadoo.net/live/somoy_news/chunks.m3u8",
         "source": "https://github.com/asif017/ip-tv-updated-7-02-20/blob/c2dded4d8ecc5f4fd0f0b06ade63b52e720da3ca/Ip tv new update",
+        "title": "Somoy TV",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://tvsen6.aynaott.com/4XcqdofghuAsds/index.m3u8",
+        "source": "SM-IPTV",
+        "title": "Somoy TV",
+        "manifest_ok": true,
+        "segment_ok": true,
+        "live_progress": false,
+        "height": 0,
+        "status": "no_live_progress"
+      },
+      {
+        "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDDEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFsaWRtaW51aiPhnPTI2/somoyt000011226615544544.stream/playlist.m3u8",
+        "source": "Zaman-Active",
         "title": "Somoy TV",
         "manifest_ok": false,
         "segment_ok": false,
@@ -3017,22 +2977,22 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "http://12.1.1.1:8082/Somoy-TV/index.m3u8",
-        "source": "public-SonyLIV-candidates",
-        "title": "Somoy News",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
       }
     ],
     "Sony Aath": [
       {
         "url": "https://www.drmlive.in/Sonyliv/stream.m3u8?id=sony-aath&e=.m3u8",
         "source": "https://github.com/Ferdos-Live-Tv/Ferdos-Mostsk-Alex-FREDFLIXTEM.m3u8/blob/1b0ec3973edc798e448623afdf336ca0455339ac/Sony live By:drmlive",
+        "title": "Sony Aath",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_sony_aathPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
+        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/myiptv.m3u8",
         "title": "Sony Aath",
         "manifest_ok": false,
         "segment_ok": false,
@@ -3091,16 +3051,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_sony_aathPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
-        "source": "https://github.com/skmasum98/IPTV/blob/31b2c2cbcd01fb3c6e784bebb5b8d8c976378df7/myiptv.m3u8",
-        "title": "Sony Aath",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "https://tvs1.aynaott.com/Sony8/tracks-v1a1/mono.m3u8",
         "source": "https://github.com/sashagor786/iptv/blob/6c906ecdd3ed6d608a3ab3bb866f5d5610b62c62/iptv10.m3u8",
         "title": "Sony Aath",
@@ -3131,8 +3081,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://tv.cloudcdn.me/live.ts?channelId=44150&uid=8164&deviceMac=00:1A:79:17:D4:A1",
-        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/GitIPTV.m3u8",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=44150&uid=13603&deviceMac=00:1A:79:64:B4:A6",
+        "source": "https://github.com/shafiul1050/mytv/blob/9dd3d3e6f280947aca668cf1198d020645b60529/favorite.m3u8",
         "title": "Sony Aath",
         "manifest_ok": true,
         "segment_ok": true,
@@ -3141,8 +3091,8 @@
         "status": "not_live_or_unreadable"
       },
       {
-        "url": "http://tv.cloudcdn.me/live.ts?channelId=44150&uid=13603&deviceMac=00:1A:79:64:B4:A6",
-        "source": "https://github.com/shafiul1050/mytv/blob/9dd3d3e6f280947aca668cf1198d020645b60529/favorite.m3u8",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=44150&uid=8164&deviceMac=00:1A:79:17:D4:A1",
+        "source": "https://github.com/puttyroot/attempt/blob/9ae119797800c34e6e5fbd66b82fa79c3b15e1de/GitIPTV.m3u8",
         "title": "Sony Aath",
         "manifest_ok": true,
         "segment_ok": true,
@@ -3162,23 +3112,13 @@
       },
       {
         "url": "http://27.124.71.27/Sony_Aath/index.m3u8",
-        "source": "iptv-in",
+        "source": "iptv-ben",
         "title": "Sony Aath (1080p)",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "http://isstnjz4.megogo.xyz/iptv/SNZC9Z4RPEYGA3/6641/index.m3u8",
-        "source": "https://github.com/rahulsaha28/ss/blob/9bafb0f50a2148510d4ccd7043410574dd0d92fe/L.m3u8",
-        "title": "Sony Aath",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 0,
-        "status": "runner_live_hls_pass"
       },
       {
         "url": "http://103.165.93.31:8095/sonyAath/index.m3u8",
@@ -3189,16 +3129,6 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w_720/index.m3u8",
-        "source": "SM-IPTV",
-        "title": "Sony Aath_492",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 0,
-        "status": "runner_live_hls_pass"
       },
       {
         "url": "http://223.29.212.14:8080/roarzone/33/index.m3u8",
@@ -3219,16 +3149,6 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8",
-        "source": "SM-IPTV",
-        "title": "Sony Aath_32",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
       }
     ],
     "Sony Ten 1 HD": [
@@ -3253,16 +3173,6 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://dl.dropbox.com/s/96ziqh1ehkhzh81/badminton1.m3u8?dl=0",
-        "source": "existing-automated-discovery",
-        "title": "Sony Ten 1 HD",
-        "manifest_ok": true,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "segment_failed"
-      },
-      {
         "url": "https://sm-monirul.top/Toffee/live.php?id=43dcec1011e7&e=.m3u8",
         "source": "https://github.com/badalbd53/Rocket-OTV/blob/62205d0667ab00183841aa4eb0708ce8a786b547/toffee",
         "title": "Sony Ten 1 HD",
@@ -3273,17 +3183,17 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://feed.play.mv/live/10005200/fMLTkj4OJC/master.m3u8",
+        "url": "https://dl.dropbox.com/s/96ziqh1ehkhzh81/badminton1.m3u8?dl=0",
         "source": "existing-automated-discovery",
         "title": "Sony Ten 1 HD",
-        "manifest_ok": false,
+        "manifest_ok": true,
         "segment_ok": false,
         "live_progress": false,
         "height": 0,
-        "status": "manifest_failed"
+        "status": "segment_failed"
       },
       {
-        "url": "https://stream.ottplus.live/live/ten_1_hd_abr/live/ten_1_hd_720/chunks.m3u8",
+        "url": "https://feed.play.mv/live/10005200/fMLTkj4OJC/master.m3u8",
         "source": "existing-automated-discovery",
         "title": "Sony Ten 1 HD",
         "manifest_ok": false,
@@ -3303,18 +3213,8 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_ten1_hd",
-        "source": "public-Indian-family-candidates",
-        "title": "Sony Sports Ten 1 HD",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
-        "url": "http://AllLiveSportsLinks.hopto.org:80/hls/sonyten1.m3u8",
-        "source": "https://github.com/Efbd/E-fiber/blob/34e42db0d2efa75a19807cd18b78cb79ed7edb03/.net",
+        "url": "https://stream.ottplus.live/live/ten_1_hd_abr/live/ten_1_hd_720/chunks.m3u8",
+        "source": "existing-automated-discovery",
         "title": "Sony Ten 1 HD",
         "manifest_ok": false,
         "segment_ok": false,
@@ -3336,6 +3236,26 @@
         "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_sony_ten_1PQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
         "source": "Bengali-public-collection",
         "title": "Sony Ten 1",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "http://AllLiveSportsLinks.hopto.org:80/hls/sonyten1.m3u8",
+        "source": "https://github.com/Efbd/E-fiber/blob/34e42db0d2efa75a19807cd18b78cb79ed7edb03/.net",
+        "title": "Sony Ten 1 HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_ten1_hd",
+        "source": "public-Indian-family-candidates",
+        "title": "Sony Sports Ten 1 HD",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3401,16 +3321,6 @@
         "live_progress": false,
         "height": 0,
         "status": "manifest_failed"
-      },
-      {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v.m3u8",
-        "source": "SM-IPTV",
-        "title": "Sony Sports Ten 1",
-        "manifest_ok": true,
-        "segment_ok": true,
-        "live_progress": true,
-        "height": 720,
-        "status": "runner_live_hls_pass"
       }
     ],
     "Sony Ten 3 HD": [
@@ -3435,7 +3345,7 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://cloudplay-sonyliv.pages.dev/ten3.m3u8",
+        "url": "https://feed.play.mv/live/10005200/RG2fKR6d9p/master.m3u8",
         "source": "existing-automated-discovery",
         "title": "Sony Ten 3 HD",
         "manifest_ok": false,
@@ -3445,9 +3355,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_ten3_hd",
-        "source": "public-Indian-family-candidates",
-        "title": "Sony Sports Ten 3 HD",
+        "url": "https://cloudplay-sonyliv.pages.dev/ten3.m3u8",
+        "source": "existing-automated-discovery",
+        "title": "Sony Ten 3 HD",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3465,9 +3375,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://feed.play.mv/live/10005200/RG2fKR6d9p/master.m3u8",
-        "source": "existing-automated-discovery",
-        "title": "Sony Ten 3 HD",
+        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
+        "source": "fresh-India-public-geo",
+        "title": "Sony Sports Ten 3 Hindi (1080p)",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3475,9 +3385,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-        "source": "fresh-India-public-geo",
-        "title": "Sony Sports Ten 3 Hindi (1080p)",
+        "url": "https://nitro-x-methods.shop/NITRO-X-TOFFEE/master.m3u8/?id=sony_ten3_hd",
+        "source": "public-Indian-family-candidates",
+        "title": "Sony Sports Ten 3 HD",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3505,6 +3415,16 @@
         "status": "not_live_or_unreadable"
       },
       {
+        "url": "http://103.162.136.235:4500/play/a01d/index.m3u8",
+        "source": "existing-automated-discovery",
+        "title": "Sony Ten 3 HD",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
         "url": "http://sm-monirul.top/RoarZone/play.php?id=ZWRnZTIvc29ueS1zcG9ydHMtMy1oZA==&e=.m3u8",
         "source": "https://github.com/badalbd53/Rocket-OTV/blob/62205d0667ab00183841aa4eb0708ce8a786b547/roarzone",
         "title": "Sony Ten 3 HD",
@@ -3515,9 +3435,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://103.162.136.235:4500/play/a01d/index.m3u8",
-        "source": "existing-automated-discovery",
-        "title": "Sony Ten 3 HD",
+        "url": "http://103.229.254.25:7001/play/a09q/index.m3u8",
+        "source": "2026-India-experimental",
+        "title": "Sony Sports Ten 3 Hindi (576p)",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3533,16 +3453,6 @@
         "live_progress": false,
         "height": 0,
         "status": "not_live_or_unreadable"
-      },
-      {
-        "url": "http://103.229.254.25:7001/play/a09q/index.m3u8",
-        "source": "2026-India-experimental",
-        "title": "Sony Sports Ten 3 Hindi (576p)",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
       },
       {
         "url": "http://tv.dugdugilive.com:8080/0ne$ky23/sonyten3/tracks-v1a1/mono.m3u8",
@@ -3575,9 +3485,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://12.1.1.1:8082/Ten3/index.m3u8",
-        "source": "public-SonyLIV-candidates",
-        "title": "Sony TEN 3",
+        "url": "http://43.231.22.238:8081/hdcrictv/ctg_ten3hd/chunks.m3u8",
+        "source": "Zaman-Active",
+        "title": "154.Sony Ten 3 [Extra]",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3585,9 +3495,9 @@
         "status": "manifest_failed"
       },
       {
-        "url": "http://43.231.22.238:8081/hdcrictv/ctg_ten3hd/chunks.m3u8",
-        "source": "Zaman-Active",
-        "title": "154.Sony Ten 3 [Extra]",
+        "url": "http://12.1.1.1:8082/Ten3/index.m3u8",
+        "source": "public-SonyLIV-candidates",
+        "title": "Sony TEN 3",
         "manifest_ok": false,
         "segment_ok": false,
         "live_progress": false,
@@ -3627,16 +3537,6 @@
         "status": "not_live_or_unreadable"
       },
       {
-        "url": "http://12.1.1.1:8082/Independent-Tv/index.m3u8",
-        "source": "public-SonyLIV-candidates",
-        "title": "Independent TV",
-        "manifest_ok": false,
-        "segment_ok": false,
-        "live_progress": false,
-        "height": 0,
-        "status": "manifest_failed"
-      },
-      {
         "url": "http://103.49.168.172:8081/ebox/bd_independent_tv/chunks.m3u8",
         "source": "Zaman-Active",
         "title": "Independent",
@@ -3647,13 +3547,23 @@
         "status": "manifest_failed"
       },
       {
-        "url": "https://drk6xq0vhn.gpcdn.net/hls/independent_tv.m3u8",
+        "url": "http://12.1.1.1:8082/Independent-Tv/index.m3u8",
+        "source": "public-SonyLIV-candidates",
+        "title": "Independent TV",
+        "manifest_ok": false,
+        "segment_ok": false,
+        "live_progress": false,
+        "height": 0,
+        "status": "manifest_failed"
+      },
+      {
+        "url": "https://tvsen6.aynaott.com/Wef2Vaevlignobggyul/index.m3u8",
         "source": "SM-IPTV",
-        "title": "Independent TV_313",
+        "title": "Independent TV",
         "manifest_ok": true,
         "segment_ok": true,
         "live_progress": true,
-        "height": 720,
+        "height": 410,
         "status": "runner_live_hls_pass"
       }
     ]
