@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-26T22:07:16.428686+00:00",
+  "checked_utc": "2026-12-27T06:03:53.000331+00:00",
   "scope": "GitHub network ONLY; not Link3/mobile/TV",
   "relay_active": false,
   "changed_playlist": false,
@@ -18,47 +18,47 @@
       "media_host": null,
       "samples": [
         {
-          "at_seconds": 1.6,
+          "at_seconds": 1.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 9.7,
+          "at_seconds": 9.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 17.6,
+          "at_seconds": 17.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 25.7,
+          "at_seconds": 25.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 33.6,
+          "at_seconds": 33.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 41.6,
+          "at_seconds": 41.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 49.6,
+          "at_seconds": 49.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 57.7,
+          "at_seconds": 57.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         },
         {
-          "at_seconds": 65.6,
+          "at_seconds": 65.3,
           "ok": false,
           "error": "ValueError: No readable HLS data: HTTP Error 404: Not Found"
         }
@@ -78,47 +78,47 @@
       "media_host": null,
       "samples": [
         {
-          "at_seconds": 1.0,
+          "at_seconds": 2.0,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 8.9,
+          "at_seconds": 9.0,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 16.7,
+          "at_seconds": 18.4,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 25.0,
+          "at_seconds": 25.6,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 32.7,
+          "at_seconds": 33.4,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 40.7,
+          "at_seconds": 41.3,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 48.7,
+          "at_seconds": 50.4,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 56.7,
+          "at_seconds": 57.4,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         },
         {
-          "at_seconds": 64.7,
+          "at_seconds": 65.4,
           "ok": false,
           "error": "ValueError: HLS manifest unavailable to GitHub"
         }
@@ -139,72 +139,72 @@
       "samples": [
         {
           "at_seconds": 0.2,
-          "seq": 56901,
-          "latest_segment_fingerprint": "45be21492cfec572",
+          "seq": 64050,
+          "latest_segment_fingerprint": "da5f6958160af763",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 8.0,
-          "seq": 56903,
-          "latest_segment_fingerprint": "23277679bf54d847",
+          "at_seconds": 8.1,
+          "seq": 64052,
+          "latest_segment_fingerprint": "00c2f9da484143fc",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 16.0,
-          "seq": 56905,
-          "latest_segment_fingerprint": "f7c8b81209637be3",
+          "at_seconds": 16.1,
+          "seq": 64055,
+          "latest_segment_fingerprint": "04e95ef17286b60b",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 24.0,
-          "seq": 56907,
-          "latest_segment_fingerprint": "78b0d3d379bff2fe",
+          "at_seconds": 24.1,
+          "seq": 64056,
+          "latest_segment_fingerprint": "b7ef5033ff03e65e",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 32.0,
-          "seq": 56909,
-          "latest_segment_fingerprint": "58e5db603b2faa9a",
+          "at_seconds": 32.1,
+          "seq": 64058,
+          "latest_segment_fingerprint": "ca70a7369c13aa3c",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 40.0,
-          "seq": 56911,
-          "latest_segment_fingerprint": "bcf66f87a10a20bb",
+          "at_seconds": 40.1,
+          "seq": 64061,
+          "latest_segment_fingerprint": "977bd89c5ea702bc",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 48.0,
-          "seq": 56913,
-          "latest_segment_fingerprint": "fa99e87f4c7edf17",
+          "at_seconds": 48.1,
+          "seq": 64062,
+          "latest_segment_fingerprint": "6c04a6e9e0a8d002",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 56.0,
-          "seq": 56915,
-          "latest_segment_fingerprint": "3b0ede60839a05e8",
+          "at_seconds": 56.1,
+          "seq": 64064,
+          "latest_segment_fingerprint": "f3e3442b89b062a8",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
         },
         {
-          "at_seconds": 64.1,
-          "seq": 56917,
-          "latest_segment_fingerprint": "bef4e6271c620277",
+          "at_seconds": 64.2,
+          "seq": 64067,
+          "latest_segment_fingerprint": "84db4cf4d887520a",
           "target_duration_seconds": 4,
           "media_host": "d1rc86nwwc9fag.cloudfront.net",
           "ok": true
