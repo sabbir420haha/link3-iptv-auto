@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-28T06:59:22.809559+00:00",
+  "checked_utc": "2026-12-28T22:45:03.366008+00:00",
   "checked": 15,
   "manifest_reachable": 4,
   "two_segment_checks_passed": 4,
@@ -14,8 +14,8 @@
     {
       "name": "Zee Bangla",
       "status": "advanced",
-      "first_sequence": 86495,
-      "second_sequence": 86499,
+      "first_sequence": 100680,
+      "second_sequence": 100685,
       "elapsed_seconds": 18.2,
       "note": "Source manifest progress only; not a test of IPTV Pro decoder"
     },
@@ -35,7 +35,7 @@
       "name": "Hungama",
       "status": "unreachable_from_github",
       "error": "ValueError: No HLS playlist from GitHub runner",
-      "elapsed_seconds": 1.2
+      "elapsed_seconds": 2.1
     },
     {
       "name": "Jamuna TV",
@@ -75,7 +75,7 @@
       "manifest_ok": true,
       "segment_check_1": true,
       "segment_check_2": true,
-      "elapsed_seconds": 2.6,
+      "elapsed_seconds": 2.4,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -85,7 +85,7 @@
       "manifest_ok": true,
       "segment_check_1": true,
       "segment_check_2": true,
-      "elapsed_seconds": 5.5,
+      "elapsed_seconds": 3.1,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -105,7 +105,7 @@
       "manifest_ok": true,
       "segment_check_1": true,
       "segment_check_2": true,
-      "elapsed_seconds": 8.8,
+      "elapsed_seconds": 8.1,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
@@ -145,7 +145,7 @@
       "manifest_ok": false,
       "segment_check_1": false,
       "segment_check_2": false,
-      "elapsed_seconds": 2.7,
+      "elapsed_seconds": 2.4,
       "error": null,
       "scope": "GitHub Actions runner; NOT the user's Link3 / TV connection"
     },
