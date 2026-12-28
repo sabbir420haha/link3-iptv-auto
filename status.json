@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T22:29:50.323612+00:00",
+  "updated_utc": "2026-12-28T06:58:39.433149+00:00",
   "channels": 79,
   "target_channels": 99,
   "groups": {
@@ -13,7 +13,7 @@
     "07 | Documentaries": 2,
     "08 | Hindi Entertainment": 1
   },
-  "remote_manifests_probed": 353,
+  "remote_manifests_probed": 354,
   "media_segments_probed": 7,
   "experimental_unverified": 0,
   "backup_streams": [],
@@ -882,6 +882,33 @@
   "missing_target_candidate_audit": [
     {
       "name": "Sony Yay",
+      "url": "http://103.165.93.31:8095/sonyYay/index.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sony Yay",
+      "url": "https://sliv.tgaadi.workers.dev/sonyyaysd.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sony Yay",
+      "url": "https://cloudplay-sonyliv.pages.dev/yay.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sony Yay",
       "url": "https://pubads.g.doubleclick.net/ssai/event/40H5HfwWTZadFGYkBTqagg/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
@@ -910,42 +937,6 @@
     {
       "name": "Sony Yay",
       "url": "http://103.229.254.25:7001/play/a0cl/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sony Yay",
-      "url": "http://103.165.93.31:8095/sonyYay/index.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sony Yay",
-      "url": "https://sliv.tgaadi.workers.dev/sonyyaysd.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sony Yay",
-      "url": "https://cloudplay-sonyliv.pages.dev/yay.m3u8",
-      "manifest_ok": false,
-      "segment_ok": false,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Disney HD Hindi",
-      "url": "http://51.75.127.199:3141/disneychannel/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1088,8 +1079,8 @@
       "published_as_replacement": false
     },
     {
-      "name": "Sonic Hindi",
-      "url": "http://4ce5e2d62ee2c10e43c709f9b87c44d5.streamhost.cc/m3u8/Kids/4415aa98f2f6f59.m3u8",
+      "name": "Disney HD Hindi",
+      "url": "https://live.dinesh29.com.np/stream/jiotvplus/disneychannel/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1098,7 +1089,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://robi.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+      "url": "http://202.70.146.135:8000/play/a02t/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1107,7 +1098,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
+      "url": "https://hey-lookme.shop/live.php?id=815",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1116,7 +1107,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "http://103.229.254.25:7001/play/a0dl/index.m3u8",
+      "url": "https://jio.instream.ml/jio.php?c=sonic_Hindi&q=600&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1125,7 +1116,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "http://103.72.101.252:8080/live/815.m3u8",
+      "url": "https://sflex07.fun:443/07/jio/app/ts_live_815.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1134,7 +1125,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "http://144.217.70.181:9587/hin2/SONIC/tracks-v1a1/mono.m3u8",
+      "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=815",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1143,7 +1134,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "http://hardcore-keldysh.64-227-150-121.plesk.page:80/getm3u8/815/master.m3u8",
+      "url": "https://app-re.sm-monirul-islam-rs.workers.dev/sonic-hindi/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1152,16 +1143,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "http://tv.cloudcdn.me/live.ts?channelId=40476&uid=13603&deviceMac=00:1A:79:64:B4:A6",
-      "manifest_ok": true,
-      "segment_ok": true,
-      "manifest_height": 0,
-      "identity_audio_verified_by_runner": false,
-      "published_as_replacement": false
-    },
-    {
-      "name": "Sonic Hindi",
-      "url": "http://14.102.123.50:5001/live/1341.m3u8",
+      "url": "https://stream.ottplus.live/live/sonic_abr/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1170,7 +1152,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://basic.t-tvbd.xyz:8880/play/F1dKljmCfGHGcvtooUiLoBm_-1Gy5V690IhOf8ea8HE/ts",
+      "url": "http://103.140.254.2:3500/live/815.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1179,7 +1161,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://jc.drmlive-01.workers.dev/815.m3u8",
+      "url": "https://prod-ent-live-gm.jiocinema.com/bpk-tv/Sonic_Nickelodeon_voot_MOB/Fallback/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1188,7 +1170,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://jio.drmlive.net/jio/bpk-tv/sonic_Hindi_MOB/Fallback/index.m3u8",
+      "url": "http://iptvcasomsapi.jprdigital.in/x-media/C0407/master.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1197,7 +1179,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://live.drmlive-02.workers.dev/jc/815.m3u8",
+      "url": "https://stream.amrbd.com/Sonic/tracks-v1a1/mono.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1206,7 +1188,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://drmlive.in/voot/web/815.m3u8",
+      "url": "https://playyonogames.in/live.php?id=815&format=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1215,7 +1197,7 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://live.dinesh29.com.np/stream/jiotv/sonichindi/master.m3u8",
+      "url": "https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1224,7 +1206,25 @@
     },
     {
       "name": "Sonic Hindi",
-      "url": "https://sonamul3535.vercel.app/Sonic-Hindi.m3u8",
+      "url": "http://103.68.28.58:5001/live/815.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://colorsscreen.com/live.php?id=815&extension=.m3u8",
+      "manifest_ok": false,
+      "segment_ok": false,
+      "manifest_height": 0,
+      "identity_audio_verified_by_runner": false,
+      "published_as_replacement": false
+    },
+    {
+      "name": "Sonic Hindi",
+      "url": "https://madanitv.assadikb.workers.dev/live.php?id=815&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1233,7 +1233,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://14.102.123.50:5001/live/1345.m3u8",
+      "url": "https://ott.bingebd.com/live/ngrp:ZXOrtTn-asdt-s78TYU34GTX-03as-f7as-1ffd2-t1682a-sgh32x-zp3e-dsf-3b7aa-ort_621h_sWT564hQW_AQTY1025_sonicPQRT_9653SDE_s9023FGWQ_uiou_f36erxty_fort63_DH/playlist.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1242,7 +1242,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://198.195.239.50:8095/sonic/tracks-v1a1/mono.m3u8",
+      "url": "https://sports247.eu.org/api/app/live.php?id=1345&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1251,7 +1251,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://snehjiotv.in1.bitmana.io/snehjioox.php?c=Sonic_Bangla&q=1200&e=junk.m3u8",
+      "url": "https://hey-lookme.shop/live.php?id=1345",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1260,7 +1260,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://edge01.iptv.digijadoo.net/live/sonic/chunks.m3u8",
+      "url": "https://jio.instream.ml/jio.php?c=Sonic_Bangla&q=600&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1269,7 +1269,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://edge01.iptv.digijadoo.net/live/sonic/playlist.m3u8",
+      "url": "http://198.195.239.50:8095/sonic/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1278,7 +1278,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://bracnet.iptv.jadoodigital.com/live/sonic/chunks.m3u8",
+      "url": "https://sflex07.fun:443/07/jio/app/ts_live_1345.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1287,7 +1287,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://103.182.170.32:8888/play/a02s",
+      "url": "https://app-re.sm-monirul-islam-rs.workers.dev/sonic-bangla/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1296,7 +1296,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRJM1JpT1oyT3hMcDREcDZWakNSL0h3OStURUZ4OWhiVUhnN1VaR1RMejBpQlp6dDBGd2MrS3VWYWZMdVNwNDdvYzUvMEdCQlg5SjZpLytQbmEyOVVMRXIzTk5oUExCMStxNDgvZ2FpUnlOdVUzdkVLbVdTRTYwVlhTWHFwYWRIK3Q3aWRyRldXV2t1eEhYV0ZTOWJhZDFLd01aMmxtTkN6UXJRaTZJZFcyQlp4b21CMU9xL2pXb0xPdUVBUzhRVm5nPT0",
+      "url": "https://stream.ottplus.live/live/sonic_bangla_abr/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1305,7 +1305,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
+      "url": "https://stream.amrbd.com/Sonic/tracks-v1a1/mono.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1314,7 +1314,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://103.140.254.2:3500/live/1345.m3u8",
+      "url": "https://playyonogames.in/live.php?id=1345&format=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1323,7 +1323,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://14.102.123.50:5001/live/1345.m3u",
+      "url": "https://nonprod-sports-cohort.jiocinema.com/bpk-tv/JC_SonicNick/JCHLS/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1332,7 +1332,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "http://103.204.43.87:8080/live/1/1/274.m3u8",
+      "url": "http://103.68.28.58:5001/live/1345.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1341,7 +1341,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://playyonogames.in/live.php?id=1345&extension=.m3u8",
+      "url": "https://colorsscreen.com/live.php?id=1345&extension=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1350,7 +1350,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://cdn.nayeemparvez.workers.dev/bpk-tv/Sonic_Bangla_MOB/Fallback/index.m3u8",
+      "url": "https://madanitv.assadikb.workers.dev/live.php?id=1345&e=.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1359,7 +1359,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://live.dinesh29.com.np/stream/jiotv/sonicbangla/master.m3u8",
+      "url": "http://103.135.253.32:8080/SONIC-BANGLA/index.m3u8",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1368,7 +1368,7 @@
     },
     {
       "name": "Sonic Bangla",
-      "url": "https://ott.bingebd.com/live/ngrp:APNTn-asdt-t1asnd2a-sWgtsrhQW_AQTY1025_sonicPQRT_98sdfhs0_f36erxty_forsgst63_DH/chunklist.m3u8",
+      "url": "https://jioplaylistdown.yecic62314.workers.dev/live.m3u8?id=1345",
       "manifest_ok": false,
       "segment_ok": false,
       "manifest_height": 0,
@@ -1379,42 +1379,42 @@
   "sources": [
     {
       "source": "iptv-bd",
-      "count": 38,
+      "count": 37,
       "error": null
     },
     {
       "source": "iptv-in",
-      "count": 832,
+      "count": 827,
       "error": null
     },
     {
       "source": "iptv-ben",
-      "count": 94,
+      "count": 93,
       "error": null
     },
     {
       "source": "iptv-hin",
-      "count": 345,
+      "count": 341,
       "error": null
     },
     {
       "source": "iptv-kids",
-      "count": 457,
+      "count": 424,
       "error": null
     },
     {
       "source": "iptv-sports",
-      "count": 540,
+      "count": 451,
       "error": null
     },
     {
       "source": "iptv-entertainment",
-      "count": 937,
+      "count": 902,
       "error": null
     },
     {
       "source": "iptv-documentary",
-      "count": 239,
+      "count": 227,
       "error": null
     },
     {
@@ -1424,7 +1424,7 @@
     },
     {
       "source": "SM-IPTV",
-      "count": 1439,
+      "count": 1451,
       "error": null
     },
     {
@@ -1434,7 +1434,7 @@
     },
     {
       "source": "iptv-org-india-raw",
-      "count": 1832,
+      "count": 1825,
       "error": null
     },
     {
@@ -2296,7 +2296,7 @@
     "note": "Official artwork is used when a valid source exists; otherwise a distinct custom channel identity mark is generated."
   },
   "bd_geo_trials": {
-    "updated_utc": "2026-12-27T22:29:54.478933+00:00",
+    "updated_utc": "2026-12-28T06:58:44.445181+00:00",
     "channel_count": 26,
     "entries": 475,
     "by_name": {
